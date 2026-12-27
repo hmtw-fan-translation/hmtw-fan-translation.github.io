@@ -60,7 +60,7 @@ y hasta Ella se revuelve.
 
 ## El desarrollo de la Fase de Campamento
 
-Cuando las aventuras han dejado al gremio maltrecho, abatido y exhausto, sus integrantes sueltan las mochilas y montan el campamento. Durante la Fase de Campamento, todas descansan y se recuperan de las tensiones de la Exploración.
+Cuando las aventuras han dejado al gremio maltrecho, abatido y exhausto, sus integrantes sueltan las mochilas y montan el campamento. Durante la Fase de Campamento, todos descansan y se recuperan de las tensiones de la Exploración.
 
 La Fase de Campamento se desarrolla así:
 
@@ -97,17 +97,17 @@ Comprueba que tienes al menos dos de estas cosas: petate, tienda de campaña u h
 
 ### 1. Acciones de Campamento
 
-Cada aventurera tiene la oportunidad de llevar a cabo una actividad significativa.
+Cada aventurero tiene la oportunidad de llevar a cabo una actividad significativa.
 
 Esta no es una lista exhaustiva de Acciones de Campamento, sino una estructura para resolver las peticiones más habituales. Las DJ y las jugadoras deberían colaborar para ampliar la lista usando estas reglas como plantilla.
 
 #### Camaradería
 
-Elige a una compañera de gremio y ponte a interpretar con ella.
+Elige a un compañero de gremio y ponte a interpretar con él.
 
 - Comparte un recuerdo. Habla de sus misiones. Pregúntale por su infancia; háblale de la tuya.
 - Termina la conversación de forma significativa, para que la mesa sepa que habéis acabado de hablar.
-- Al final de este intercambio, ambas cargáis el Vínculo que tenéis con la otra.
+- Al final de este intercambio, ambos cargáis el Vínculo que tenéis con el otro.
 
 #### Fabricar Flechas
 
@@ -129,7 +129,7 @@ Explora los alrededores del campamento para intentar encontrar alguna presa que 
 
 Monta guardia, patrulla alrededor de la acampada y prepara medidas contra posibles asaltos.
 
-Si una aventurera realiza la acción de Patrullar, durante el paso 3 de la Fase de Campamento (No Hay Descanso para los Malvados) la DJ roba dos veces en la tabla de la Trituradora y, si lo hay, se queda con un resultado que no sea un encuentro aleatorio.
+Si un aventurero realiza la acción de Patrullar, durante el paso 3 de la Fase de Campamento (No Hay Descanso para los Malvados) la DJ roba dos veces en la tabla de la Trituradora y, si lo hay, se queda con un resultado que no sea un encuentro aleatorio.
 
 #### Leer un Libro
 
@@ -165,7 +165,7 @@ Cuando montas el campamento, tienes la oportunidad de llevar a cabo una activida
 - **Leer un Libro:** Hazle a la DJ una pregunta sobre el tema de tu libro.
 - **Descansar y Recuperarse:** Gasta vínculos con carga para curar una dolencia.
 - **Reconocer el Terreno:** Haz una prueba de Pentáculos para obtener pistas sobre las zonas cercanas.
-- **Entrenar:** Tanto tú como tu instructora realizáis esta acción para que puedas aprender un talento de fuera de tu Senda.
+- **Entrenar:** Tanto tú como tu instructor realizáis esta acción para que puedas aprender un talento de fuera de tu Senda.
 - **Actualizar Mapas:** Registra los hexágonos que has explorado para moverte más rápido por esos espacios.
 - **Usar un Objeto:** Tómate tu tiempo para usar un objeto como unas herramientas de hojalatero, un kit de alquimia o una cataplasma.
 - **Usar un Talento:** Tómate tu tiempo para usar uno de tus talentos.
@@ -176,7 +176,7 @@ Cuando montas el campamento, tienes la oportunidad de llevar a cabo una activida
 
 #### Entrenar
 
-Estudia con una compañera de gremio que esté dispuesta y aprende de ella un talento. Para poder entrenar a otras, tu compañera de gremio debe haber dominado la habilidad en cuestión. Esto consume la Acción de Campamento de ambas, y ella no saca nada del intercambio.
+Estudia con un compañero de gremio que esté dispuesto y aprende de él un talento. Para poder entrenar a otros, tu compañero de gremio debe haber dominado la habilidad en cuestión. Esto consume la Acción de Campamento de ambos, y él no saca nada del intercambio.
 
 - Invierte PX en el talento que te está enseñando.
 - Prepara tantos usos de ese talento como PX hayas invertido en él.
@@ -203,7 +203,7 @@ Si tienes un talento que se pueda usar durante la Fase de Campamento (p. ej., Se
 
 ### 2. Partir el pan
 
-Una vez declaradas las Acciones de Campamento, el gremio se sienta a comer en compañía. **Cada aventurera debe consumir 1 ración en este paso o pasará a estar Estresada.** Si la última vez tampoco comiste, empiezas a **estar famélica** (consulta el recuadro).
+Una vez declaradas las Acciones de Campamento, el gremio se sienta a comer en compañía. **Cada aventurero debe consumir 1 ración en este paso o pasará a estar Estresado.** Si la última vez tampoco comiste, empiezas a **estar famélica** (consulta el recuadro).
 
 Cada **compañero animal** debe consumir también **1 pienso.** Los compañeros animales que no comen se debilitan y no se les pueden dar órdenes.
 
@@ -213,11 +213,11 @@ La DJ puede aprovechar este paso para introducir una propuesta de interpretació
 
 ### 3. No hay descanso para los malvados
 
-Mientras las aventureras descansan, el Inframundo sigue con sus siniestros asuntos. La DJ debe robar en la tabla de la Trituradora de la mazmorra en la que estén acampadas las aventureras ([pág. 91](../06a-the-crawl-phase/#p-91)). Los eventos aleatorios, como una tormenta o una niebla que se levanta, darán ambiente a la Fase de Campamento, pero lo más probable es que no impongan ninguna regla especial. Si sale un encuentro aleatorio, un Desafío interrumpe la Fase de Campamento.
+Mientras los aventureros descansan, el Inframundo sigue con sus siniestros asuntos. La DJ debe robar en la tabla de la Trituradora de la mazmorra en la que estén acampados los aventureros ([pág. 91](../06a-the-crawl-phase/#p-91)). Los eventos aleatorios, como una tormenta o una niebla que se levanta, darán ambiente a la Fase de Campamento, pero lo más probable es que no impongan ninguna regla especial. Si sale un encuentro aleatorio, un Desafío interrumpe la Fase de Campamento.
 
-Se da por hecho que las aventureras se turnan para vigilar el campamento mientras descansan. Si se produce un encuentro aleatorio, la DJ debe determinar al azar quién está de guardia. Una forma sencilla de hacerlo es mirar la carta superior de la pila de descartes de Arcanos Menores: el palo que muestra se corresponde con la senda de la aventurera que está de guardia. Si hay varias aventureras de la misma senda, las cartas impares señalan a la jugadora que está a la izquierda de la DJ y las pares, a la que está a su derecha.
+Se da por hecho que los aventureros se turnan para vigilar el campamento mientras descansan. Si se produce un encuentro aleatorio, la DJ debe determinar al azar quién está de guardia. Una forma sencilla de hacerlo es mirar la carta superior de la pila de descartes de Arcanos Menores: el palo que muestra se corresponde con la senda del aventurero que está de guardia. Si hay varios aventureros de la misma senda, las cartas impares señalan a la jugadora que está a la izquierda de la DJ y las pares, a la que está a su derecha.
 
-**La aventurera que está de guardia hace una prueba de Copas.**
+**El aventurero que está de guardia hace una prueba de Copas.**
 
 - Si tiene éxito, da la voz de alarma antes de que el encuentro aleatorio dé con la acampada. El gremio dispone de un breve lapso de tiempo para prepararse.
 - Si la prueba del destino es un fallo, el gremio queda sorprendido.
@@ -228,9 +228,9 @@ Si una de las jugadoras ha realizado la acción de Patrullar, la DJ roba dos vec
 
 Una vez resuelto el Desafío, la Fase de Campamento continúa con el paso 4.
 
-> **Estar famélica**
+> **Estar famélico**
 >
-> En términos generales, una persona puede aguantar unas tres semanas sin comer antes de morir. Supongamos que «morir de hambre» es un caso excepcional en *Su Majestad la Sierpe*. Es mucho más probable que las aventureras anden escasas de raciones durante la Exploración y tengan que soportar unos cuantos días con el estómago vacío.
+> En términos generales, una persona puede aguantar unas tres semanas sin comer antes de morir. Supongamos que «morir de hambre» es un caso excepcional en *Su Majestad la Sierpe*. Es mucho más probable que los aventureros anden escasos de raciones durante la Exploración y tengan que soportar unos cuantos días con el estómago vacío.
 >
 > Si esta es tu segunda Fase de Campamento sin consumir raciones, empiezas a estar famélica. Si estás famélica, **sáltate los pasos 4 y 5 de la Fase de Campamento.** No puedes quemar Vínculos con carga ni recuperar apelaciones al Saber mientras estés famélica.
 
@@ -299,7 +299,7 @@ En cada guardia, el gremio puede realizar una de las siguientes acciones de supe
 
 #### Acción de Campamento
 
-Cada aventurera puede elegir y realizar cualquiera de las Acciones de Campamento que aparecen en las [páginas 137](#p-137)-[139](#p-139).
+Cada aventurero puede elegir y realizar cualquiera de las Acciones de Campamento que aparecen en las [páginas 137](#p-137)-[139](#p-139).
 
 #### Acampar
 

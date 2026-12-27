@@ -38,20 +38,20 @@ Las salas vacías y los senderos de bosque desiertos dan lugar a combates aburri
 
 Durante el paso 1, roba **3 cartas de Desafío** del **mazo de Arcanos Mayores** y **añade:**
 
-- +1 carta por cada tipo de enemigo
-- +1 carta si los enemigos superan en número a los aventureros
-- +1 carta si hay el doble de enemigos que de aventureros
-- +1 carta por cada enemigo que sea físicamente más grande que un humano
-- +2 cartas si hay un enemigo de élite
+- +1 carta por cada tipo de enemiga
+- +1 carta si las enemigas superan en número a las aventureras
+- +1 carta si hay el doble de enemigas que de aventureras
+- +1 carta por cada enemiga que sea físicamente más grande que un humano
+- +2 cartas si hay una enemiga de élite
 - +3 cartas si hay un señor de la mazmorra
 
-(Los enemigos de élite y los señores de la mazmorra se definen en el apéndice C: Moradores de las Profundidades, página 251).
+(Las enemigas de élite y los señores de la mazmorra se definen en el apéndice C: Moradores de las Profundidades, página 251).
 
-**Todas estas cartas adicionales son acumulativas.** Comprueba cuáles corresponden al principio de cada ronda. Por tanto, si el número de enemigos disminuye, robarás menos cartas de Arcanos Mayores.
+**Todas estas cartas adicionales son acumulativas.** Comprueba cuáles corresponden al principio de cada ronda. Por tanto, si el número de enemigas disminuye, robarás menos cartas de Arcanos Mayores.
 
-Por ejemplo, si doce diablillos se enfrentan a cuatro aventureros, el DJ roba 6 cartas del mazo de Arcanos Mayores. El total sale de aquí: 3 cartas iniciales, +1 por el único tipo de enemigo (diablillos), +1 por haber más enemigos que aventureros y +1 por haber el doble de enemigos que de aventureros.
+Por ejemplo, si doce diablillos se enfrentan a cuatro aventureras, el DJ roba 6 cartas del mazo de Arcanos Mayores. El total sale de aquí: 3 cartas iniciales, +1 por el único tipo de enemiga (diablillos), +1 por haber más enemigas que aventureras y +1 por haber el doble de enemigas que de aventureras.
 
-Si, a lo largo del Desafío, los aventureros reducen el número de diablillos a siete, el DJ robará 5 cartas al principio de la siguiente ronda: 3 + 1 por haber un tipo de enemigo (diablillos) y +1 por haber más enemigos que aventureros.
+Si, a lo largo del Desafío, las aventureras reducen el número de diablillos a siete, el DJ robará 5 cartas al principio de la siguiente ronda: 3 + 1 por haber un tipo de enemiga (diablillos) y +1 por haber más enemigas que aventureras.
 
 > **¿Sin cartas?**
 >
@@ -69,23 +69,23 @@ Si, a lo largo del Desafío, los aventureros reducen el número de diablillos a 
 <div id="p-122"></div>
 
 
-### 2. Jugar la Iniciativa para cada enemigo importante
+### 2. Jugar la Iniciativa para cada enemiga importante
 
-Juega bocabajo una carta de Iniciativa de tu mano por cada enemigo o grupo de enemigos.
+Juega bocabajo una carta de Iniciativa de tu mano por cada enemiga o grupo de enemigas.
 
-Los grupos de enemigos iguales comparten una carta de Iniciativa. Por ejemplo, los seis goblins de un grupo deberían actuar todos en el mismo turno de Iniciativa y realizar la acción elegida contra distintos aventureros.
+Los grupos de enemigas iguales comparten una carta de Iniciativa. Por ejemplo, los seis goblins de un grupo deberían actuar todos en el mismo turno de Iniciativa y realizar la acción elegida contra distintas aventureras.
 
-Cada enemigo que tenga una carta de Iniciativa puede tener una Acción de Desafío bocabajo ([pág. 114](../07a-the-challenge-phase/#p-114)).
+Cada enemiga que tenga una carta de Iniciativa puede tener una Acción de Desafío bocabajo ([pág. 114](../07a-the-challenge-phase/#p-114)).
 
-Deja claro qué carta representa la Iniciativa de cada enemigo. Por ejemplo, podrías decir: «La carta de mi izquierda, la que está al lado de la cerveza, es la de los goblins. La de mi derecha es la de su líder orco, Throm».
+Deja claro qué carta representa la Iniciativa de cada enemiga. Por ejemplo, podrías decir: «La carta de mi izquierda, la que está al lado de la cerveza, es la de los goblins. La de mi derecha es la de su líder orco, Throm».
 
-### 3. Acciones de los enemigos
+### 3. Acciones de las enemigas
 
-Cuando la cuenta de Iniciativa llegue al número de la Iniciativa de un enemigo, pon su carta bocarriba y juega el turno de ese personaje.
+Cuando la cuenta de Iniciativa llegue al número de la Iniciativa de una enemiga, pon su carta bocarriba y juega el turno de ese personaje.
 
 Juega una carta de Desafío de tu mano para realizar una acción.
 
-El número del Arcano Mayor es el valor de la carta (p. ej., la Templanza [XIV] tiene un valor de 14). Como los Arcanos Mayores abarcan los valores 1–21, se clasifican en dos tipos de *destino fatal*: **fatalidades menores** y **fatalidades mayores.** Estos tipos dan una idea de la clase de peligros que suponen para los aventureros.
+El número del Arcano Mayor es el valor de la carta (p. ej., la Templanza [XIV] tiene un valor de 14). Como los Arcanos Mayores abarcan los valores 1–21, se clasifican en dos tipos de *destino fatal*: **fatalidades menores** y **fatalidades mayores.** Estos tipos dan una idea de la clase de peligros que suponen para las aventureras.
 
 Los Arcanos Mayores **I-XIV** son **fatalidades menores.**
 
@@ -97,21 +97,21 @@ En el apéndice C: Moradores de las Profundidades hay ejemplos de fatalidades me
 
 Las cartas de fatalidad menor tienen valores de 1–14. Son análogas a los Arcanos Menores (que también tienen valores de 1–14).
 
-**Juega cualquier carta de fatalidad menor para realizar cualquier Acción de Desafío** (Ataque, Correr, Esquivar, etc.). Suma los atributos del enemigo al valor de la acción solo en su turno, como de costumbre.
+**Juega cualquier carta de fatalidad menor para realizar cualquier Acción de Desafío** (Ataque, Correr, Esquivar, etc.). Suma los atributos de la enemiga al valor de la acción solo en su turno, como de costumbre.
 
-También se juega una carta de fatalidad menor para usar las **habilidades de fatalidad menor** de un enemigo. Son poderes especiales o tácticas exclusivos de esa criatura.
+También se juega una carta de fatalidad menor para usar las **habilidades de fatalidad menor** de una enemiga. Son poderes especiales o tácticas exclusivos de esa criatura.
 
-> **Ley de la Turba: muchos enemigos contra los aventureros**
+> **Ley de la Turba: muchas enemigas contra las aventureras**
 >
 > En general, los jugadores van a realizar más acciones que el DJ. En cambio, el DJ hace actuar a sus personajes *en masa*.
 >
-> Si realizas una acción para un grupo, todo el grupo realiza la misma acción: se Mueve a una zona nueva, hace un Ataque, etc. Cada miembro del grupo puede usar esta acción de forma distinta: por ejemplo, si una manada de cinco nolobos ataca al gremio, cada nolobo puede Atacar a un aventurero diferente.
+> Si realizas una acción para un grupo, todo el grupo realiza la misma acción: se Mueve a una zona nueva, hace un Ataque, etc. Cada miembro del grupo puede usar esta acción de forma distinta: por ejemplo, si una manada de cinco nolobos ataca al gremio, cada nolobo puede Atacar a una aventurera diferente.
 >
-> Cuando un grupo se ensaña con un solo aventurero, obtiene los siguientes beneficios:
+> Cuando un grupo se ensaña con una sola aventurera, obtiene los siguientes beneficios:
 >
-> - Si **2+ enemigos** luchan contra el mismo aventurero, tienen **Ventaja** en sus acciones.
-> - Si **4+ enemigos** luchan contra el mismo aventurero, tienen **Ventaja** en sus acciones y sus Ataques infligen daño **Perforante**. La armadura no puede absorber el daño Perforante (consulta la [pág. 125](#p-125)).
-> - Si **8+ enemigos** luchan contra el mismo aventurero, tienen **Ventaja** en sus acciones y sus Ataques infligen daño **Crítico**. El daño Crítico te obliga a marcar Malherido (consulta la [pág. 125](#p-125)).
+> - Si **2+ enemigas** luchan contra la misma aventurera, tienen **Ventaja** en sus acciones.
+> - Si **4+ enemigas** luchan contra la misma aventurera, tienen **Ventaja** en sus acciones y sus Ataques infligen daño **Perforante**. La armadura no puede absorber el daño Perforante (consulta la [pág. 125](#p-125)).
+> - Si **8+ enemigas** luchan contra la misma aventurera, tienen **Ventaja** en sus acciones y sus Ataques infligen daño **Crítico**. El daño Crítico te obliga a marcar Malherido (consulta la [pág. 125](#p-125)).
 
 
 <div id="p-123"></div>
@@ -121,31 +121,31 @@ También se juega una carta de fatalidad menor para usar las **habilidades de fa
 
 Las cartas de fatalidad mayor tienen valores de 15–21.
 
-Juega una fatalidad mayor para activar las **habilidades de fatalidad mayor** de un enemigo. Representan los poderes más potentes de una criatura.
+Juega una fatalidad mayor para activar las **habilidades de fatalidad mayor** de una enemiga. Representan los poderes más potentes de una criatura.
 
 - Si la fatalidad mayor solo afecta al entorno o a ti mismo, se produce en cuanto juegas la carta.
-- Si la fatalidad mayor tiene como objetivo a un aventurero, se juega al mismo tiempo que una carta de fatalidad menor usada como acción de Ataque. Si el Ataque tiene éxito, se produce el efecto de la fatalidad mayor.
+- Si la fatalidad mayor tiene como objetivo a una aventurera, se juega al mismo tiempo que una carta de fatalidad menor usada como acción de Ataque. Si el Ataque tiene éxito, se produce el efecto de la fatalidad mayor.
   - La carta de fatalidad mayor se juega tanto si el Ataque acierta como si no.
 
-Por ejemplo, un dragón tiene una fatalidad mayor llamada «Aliento de Fuego». Para usarla contra un aventurero, usa una carta de fatalidad menor (como el Colgado [XII]) para realizar una acción de Ataque. Al mismo tiempo, juega cualquier carta de fatalidad mayor (como la Estrella [XVII]) para activar Aliento de Fuego. Si el Ataque tiene éxito, el aliento abrasador del dragón achicharra al aventurero, que sufre ese efecto.
+Por ejemplo, un dragón tiene una fatalidad mayor llamada «Aliento de Fuego». Para usarla contra una aventurera, usa una carta de fatalidad menor (como el Colgado [XII]) para realizar una acción de Ataque. Al mismo tiempo, juega cualquier carta de fatalidad mayor (como la Estrella [XVII]) para activar Aliento de Fuego. Si el Ataque tiene éxito, el aliento abrasador del dragón achicharra a la aventurera, que sufre ese efecto.
 
 Normalmente no puedes jugar una carta de fatalidad mayor para realizar Acciones de Desafío como Ataque, Correr, Esquivar, etc. Lo que *sí* puedes hacer es jugar cartas de fatalidad mayor para usar cualquier **acción diversa**, excepto Vigilancia.
 
 Puedes **descartar una fatalidad mayor** para obtener **Ventaja** en otra Acción de Desafío.
 
-Por último, algunos oponentes tienen la capacidad de usar cartas de fatalidad mayor para realizar Acciones de Desafío. Esto representa las capacidades arrolladoras y sobrehumanas de una criatura. Por ejemplo, puede que un gigante sea capaz de usar una fatalidad mayor como la Torre [XVI] para un Ataque con un valor de 16.
+Por último, algunas oponentes tienen la capacidad de usar cartas de fatalidad mayor para realizar Acciones de Desafío. Esto representa las capacidades arrolladoras y sobrehumanas de una criatura. Por ejemplo, puede que un gigante sea capaz de usar una fatalidad mayor como la Torre [XVI] para un Ataque con un valor de 16.
 
 ### 4. Acciones menores
 
-Las cartas de Arcanos Mayores no tienen palos. **Puedes realizar acciones menores con cualquier carta de Arcanos Mayores.** Como de costumbre, usa cartas de fatalidad menor para las Acciones de Desafío, cartas de fatalidad mayor para activar habilidades de fatalidad mayor, etc. Cada enemigo o grupo de enemigos puede realizar *una* acción menor en el turno de otro personaje. Si uno de tus personajes acaba de tener su turno, otros personajes que controles pueden realizar una acción menor.
+Las cartas de Arcanos Mayores no tienen palos. **Puedes realizar acciones menores con cualquier carta de Arcanos Mayores.** Como de costumbre, usa cartas de fatalidad menor para las Acciones de Desafío, cartas de fatalidad mayor para activar habilidades de fatalidad mayor, etc. Cada enemiga o grupo de enemigas puede realizar *una* acción menor en el turno de otro personaje. Si uno de tus personajes acaba de tener su turno, otros personajes que controles pueden realizar una acción menor.
 
 ### 5. Terminar la ronda
 
 Cuando todos los jugadores y todos los personajes del DJ han tenido un turno (y se han resuelto todas las acciones menores de ese turno), la ronda termina.
 
-Evalúa rápidamente cómo está el Desafío en ese momento. Si parece claro que el gremio ha vencido, haz que los enemigos se rindan. Si el gremio está en una mala situación, pregunta a los jugadores si quieren retirarse.
+Evalúa rápidamente cómo está el Desafío en ese momento. Si parece claro que el gremio ha vencido, haz que las enemigas se rindan. Si el gremio está en una mala situación, pregunta a los jugadores si quieren retirarse.
 
-Si el Desafío continúa, las acciones bocabajo de cada enemigo y aventurero se dejan bocabajo. Las cartas de Desafío que te queden en la mano se descartan. Si en esta ronda se robó el Loco (tanto si se jugó como si no), baraja tanto el mazo de Arcanos Menores como el de Arcanos Mayores antes de repartir cartas nuevas.
+Si el Desafío continúa, las acciones bocabajo de cada enemiga y aventurera se dejan bocabajo. Las cartas de Desafío que te queden en la mano se descartan. Si en esta ronda se robó el Loco (tanto si se jugó como si no), baraja tanto el mazo de Arcanos Menores como el de Arcanos Mayores antes de repartir cartas nuevas.
 
 Al empezar la nueva ronda, repite dónde está cada personaje y qué está pasando para que nadie en la mesa se pierda.
 
@@ -155,7 +155,7 @@ Al empezar la nueva ronda, repite dónde está cada personaje y qué está pasan
 
 ## Retirada
 
-No caer en la falacia del coste hundido es una virtud. Si los aventureros deciden cortar por lo sano y retirarse, usa este procedimiento.
+No caer en la falacia del coste hundido es una virtud. Si las aventureras deciden cortar por lo sano y retirarse, usa este procedimiento.
 
 Empieza por determinar si el gremio puede huir de verdad o no.
 
@@ -163,17 +163,17 @@ Empieza por determinar si el gremio puede huir de verdad o no.
   - Por ejemplo, un gremio que corretea a campo abierto no tiene ninguna esperanza de dejar atrás a un dragón volador.
 - Si el monstruo es **lento** o torpe, o está atado a su guarida, lo más probable es que ni siquiera persiga al gremio.
   - Por ejemplo, un elemental de fuego ligado a una chimenea mágica no tiene capacidad para perseguir al gremio. Al gremio le basta con salir de la zona para poner fin a este Desafío.
-- Si la movilidad del enemigo es **más o menos equivalente** a la del gremio, o si el gremio tiene la oportunidad de quitárselo de encima aprovechando un terreno difícil, puede intentar huir con una **prueba de grupo**.
+- Si la movilidad de la enemiga es **más o menos equivalente** a la del gremio, o si el gremio tiene la oportunidad de quitársela de encima aprovechando un terreno difícil, puede intentar huir con una **prueba de grupo**.
 
-Para escapar con éxito, el gremio tiene que hacer una **prueba de grupo de Pentáculos** ([pág. 8](../01-the-basics/#p-8)). Si lo intenta durante un Desafío, cada aventurero tiene que jugar una carta como acción diversa. Después, según las reglas de las pruebas de grupo, el jugador con más Pentáculos y el jugador con menos Pentáculos hacen una prueba del destino cada uno. Si algún aventurero hace algo ingenioso, como volcar una estantería al pasar corriendo, da Ventaja a una de estas pruebas.
+Para escapar con éxito, el gremio tiene que hacer una **prueba de grupo de Pentáculos** ([pág. 8](../01-the-basics/#p-8)). Si lo intenta durante un Desafío, cada aventurera tiene que jugar una carta como acción diversa. Después, según las reglas de las pruebas de grupo, el jugador con más Pentáculos y el jugador con menos Pentáculos hacen una prueba del destino cada uno. Si alguna aventurera hace algo ingenioso, como volcar una estantería al pasar corriendo, da Ventaja a una de estas pruebas.
 
 - Si el gremio obtiene **2 aciertos,** escapa sin problemas.
 - Si el gremio solo obtiene **1 acierto,** el DJ introduce una complicación. Por ejemplo, la criatura perseguidora alcanza y agarra al personaje que va el último en el orden de marcha, o activa una trampa que vuelve peligrosa la ruta de escape más evidente.
-- Si el gremio obtiene **0 aciertos o menos,** el enemigo lo deja acorralado, sin ninguna vía de escape clara.
+- Si el gremio obtiene **0 aciertos o menos,** la enemiga lo deja acorralado, sin ninguna vía de escape clara.
 
 ## Heridas
 
-Cuando un enemigo o un peligro daña a un aventurero, este sufre una Herida. Cuando recibas una Herida, elige una de las siguientes opciones:
+Cuando una enemiga o un peligro daña a una aventurera, esta sufre una Herida. Cuando recibas una Herida, elige una de las siguientes opciones:
 
 - Hacer una Muesca en una pieza de armadura
 - Herir un talento (hasta dos, como máximo)
@@ -213,17 +213,17 @@ Hay dos tipos de ataques que tienen reglas especiales: los de daño Perforante y
 
 Cuando recibas daño Crítico, marca Malherido. Si ya estás Malherido, marca Puertas de la Muerte ([pág. 126](#p-126)). Si ya estás a las Puertas de la Muerte y recibes daño Crítico, mueres.
 
-El daño Crítico contra los enemigos reduce su Salud a 0. Quedan a las Puertas de la Muerte.
+El daño Crítico contra las enemigas reduce su Salud a 0. Quedan a las Puertas de la Muerte.
 
 #### Perforante
 
 Ni la armadura, ni el escudo ni el yelmo pueden absorber el daño Perforante. Un ataque Perforante con éxito siempre causa una Herida.
 
-El daño Perforante contra los enemigos ignora su Defensa y reduce directamente su Salud (consulta más abajo).
+El daño Perforante contra las enemigas ignora su Defensa y reduce directamente su Salud (consulta más abajo).
 
-### Salud y Defensa: llevar la cuenta del daño que reciben los enemigos
+### Salud y Defensa: llevar la cuenta del daño que reciben las enemigas
 
-Como el DJ lleva la cuenta del estado de varios combatientes, anota las Heridas de una forma simplificada. Cada enemigo tiene una puntuación de **Salud y Defensa (SD)**.
+Como el DJ lleva la cuenta del estado de varias combatientes, anota las Heridas de una forma simplificada. Cada enemiga tiene una puntuación de **Salud y Defensa (SD)**.
 
 La **Salud** representa la capacidad de una criatura para absorber el daño. Por ejemplo, un gigante puede aguantar como si nada muchos pinchacitos de los enclenques humanos. Un esqueleto no tiene órganos vitales y hay que hacerlo pedazos a golpes para que deje de moverse.
 
@@ -233,25 +233,25 @@ Una criatura con 3 de Salud y 5 de Defensa se representaría así: **SD: 3/5**
 
 Cuando un personaje del DJ resulta Herido, el DJ reduce sus puntos de Salud o de Defensa.
 
-- Reduce primero la Defensa del enemigo.
-- Cuando no quede Defensa, reduce la Salud del enemigo.
+- Reduce primero la Defensa de la enemiga.
+- Cuando no quede Defensa, reduce la Salud de la enemiga.
 - Los ataques Perforantes ignoran la Defensa y siempre reducen la Salud.
-- Cuando un enemigo llega a 0 de Salud, está a las Puertas de la Muerte.
+- Cuando una enemiga llega a 0 de Salud, está a las Puertas de la Muerte.
   - Algunas criaturas no pasan por las Puertas de la Muerte y quedan destruidas sin más. Por ejemplo, ni una estatua de relojería ni un zombi están vivos, así que simplemente se harían pedazos.
 
 > **Somos cosas frágiles**
 >
-> **Casi todas las armas y casi todos los enemigos infligen 1 Herida.** Un cuchillo te deja tan muerto como un hacha de batalla. Si damos por supuesto que todos los que participan en el combate son luchadores competentes que se emplean a fondo unos contra otros, todas las armas de verdad que haya en la batalla infligirán un daño igual de letal. Si no todos son luchadores competentes, ¿para qué te molestas en montar un Desafío? Deja que los aventureros acaben con el no combatiente y punto.
+> **Casi todas las armas y casi todas las enemigas infligen 1 Herida.** Un cuchillo te deja tan muerto como un hacha de batalla. Si damos por supuesto que todas las que participan en el combate son luchadoras competentes que se emplean a fondo unas contra otras, todas las armas de verdad que haya en la batalla infligirán un daño igual de letal. Si no todas son luchadoras competentes, ¿para qué te molestas en montar un Desafío? Deja que las aventureras acaben con la no combatiente y punto.
 >
-> El DJ debería usar su criterio para plantear el efecto de los distintos tipos de armas. Por ejemplo, algunos enemigos (como los esqueletos) podrían ser completamente inmunes a las armas afiladas, como las dagas; los aventureros necesitarían algo como una maza para aporrear a los esqueletos y descoyuntarles los huesos.
+> El DJ debería usar su criterio para plantear el efecto de los distintos tipos de armas. Por ejemplo, algunas enemigas (como los esqueletos) podrían ser completamente inmunes a las armas afiladas, como las dagas; las aventureras necesitarían algo como una maza para aporrear a los esqueletos y descoyuntarles los huesos.
 >
 > **Propiedades de las armas**
 >
 > **Cada tipo de arma tiene una propiedad especial** que cambia la forma de usarla en combate. Consulta la [página 170](../09c-the-city-phase/#p-170) para ver una lista de las propiedades especiales de las armas.
 >
-> **Quitarle lo de asesino al vagabundo asesino**
+> **Quitarle lo de asesina a la vagabunda asesina**
 >
-> Si un Ataque abate a alguien, quien asesta el golpe de gracia puede optar por perdonarle la vida y dejar a su enemigo incapacitado, inconsciente o reducido, a criterio del DJ.
+> Si un Ataque abate a alguien, quien asesta el golpe de gracia puede optar por perdonarle la vida y dejar a su enemiga incapacitada, inconsciente o reducida, a criterio del DJ.
 
 
 <div id="p-126"></div>
@@ -261,13 +261,13 @@ Cuando un personaje del DJ resulta Herido, el DJ reduce sus puntos de Salud o de
 
 La muerte es extraña en el Inframundo.
 
-En las profundidades, magias poderosas encadenan las almas de los muertos a sus cadáveres. Si nadie las atiende, estas almas se convierten en muertos vivientes aterradores. Si reciben curación, en cambio, hasta los héroes caídos pueden levantarse y volver a vivir. (Intentar comprender qué magias actúan en el Inframundo para que se pueda curar un cuerpo muerto es uno de los principales motivos por los que los aventureros exploran ese reino odioso).
+En las profundidades, magias poderosas encadenan a sus cadáveres las almas de quienes mueren. Si nadie las atiende, estas almas se convierten en muertos vivientes aterradores. Si reciben curación, en cambio, hasta las heroínas caídas pueden levantarse y volver a vivir. (Intentar comprender qué magias actúan en el Inframundo para que se pueda curar un cuerpo muerto es uno de los principales motivos por los que las aventureras exploran ese reino odioso).
 
-Cuando tu aventurero reciba otra Herida después de haber marcado el estado Malherido, marca el estado Puertas de la Muerte. Mientras estás a las Puertas de la Muerte, estás inconsciente y en un estado de cuasimuerte. Después de marcar Puertas de la Muerte, permanecerás ahí durante **una sola guardia**.
+Cuando tu aventurera reciba otra Herida después de haber marcado el estado Malherido, marca el estado Puertas de la Muerte. Mientras estás a las Puertas de la Muerte, estás inconsciente y en un estado de cuasimuerte. Después de marcar Puertas de la Muerte, permanecerás ahí durante **una sola guardia**.
 
 Si no se le administra ninguna curación en el plazo de una guardia, quien esté a las Puertas de la Muerte **morirá**. Si alguien muere, no hay vuelta atrás. La muerte es la última aventura.
 
-- Todo el que muere en el Inframundo **se alza como muerto viviente**: como zombi (si su cuerpo está intacto) o como espectro (si su cuerpo ha quedado destruido). Consulta la página 286 para obtener información sobre los zombis y la página 284 para los espectros.
+- Quien muere en el Inframundo **se alza como muerto viviente**: como zombi (si su cuerpo está intacto) o como espectro (si su cuerpo ha quedado destruido). Consulta la página 286 para obtener información sobre los zombis y la página 284 para los espectros.
 
 Mientras estás a las Puertas de la Muerte, se te puede aplicar una **cataplasma** ([pág. 168](../09c-the-city-phase/#p-168)) para aplazar tu destino fatal. Si te aplican una cataplasma, puedes hacer una prueba de Bastos para sobrevivir. Esta prueba tiene Ventaja si la persona que aplica la cataplasma tiene un Tema médico pertinente.
 
@@ -279,23 +279,23 @@ Mientras estás a las Puertas de la Muerte, cualquier cosa (alquimia, magia o ta
 
 - Si te Curan, recuperas la consciencia, marcas Estresado y eliminas el estado Puertas de la Muerte.
 
-## Nuevos aventureros
+## Nuevas aventureras
 
-Que los aventureros mueran no es un error del juego: es parte de la gracia. Las victorias saben a poco cuando no existe la amenaza del fracaso. Saber que la muerte está en juego hace que cada victoria ganada con esfuerzo sea valiosa.
+Que las aventureras mueran no es un error del juego: es parte de la gracia. Las victorias saben a poco cuando no existe la amenaza del fracaso. Saber que la muerte está en juego hace que cada victoria ganada con esfuerzo sea valiosa.
 
-Si tu aventurero muere, crea uno nuevo para volver a la acción con las reglas de la Llamada a la Aventura de la [página 20](../02a-the-adventurer/#p-20). Estas reglas son rápidas y sencillas a propósito. Sáltate las partes que consisten en contar historias para volver a la partida lo antes posible.
+Si tu aventurera muere, crea una nueva para volver a la acción con las reglas de la Llamada a la Aventura de la [página 20](../02a-the-adventurer/#p-20). Estas reglas son rápidas y sencillas a propósito. Sáltate las partes que consisten en contar historias para volver a la partida lo antes posible.
 
-Si has muerto en mitad de una sesión, el DJ debería encontrar alguna excusa verosímil para añadir a tu nuevo aventurero a la escena en cuanto termines de crearlo. Todos los que están a la mesa deberían ser tolerantes con los saltos lógicos que hagan falta para que esto ocurra, pero, con un poco de maña, no debería estropearle la inmersión a nadie.
+Si has muerto en mitad de una sesión, el DJ debería encontrar alguna excusa verosímil para añadir a tu nueva aventurera a la escena en cuanto termines de crearla. Todos los que están a la mesa deberían ser tolerantes con los saltos lógicos que hagan falta para que esto ocurra, pero, con un poco de maña, no debería estropearle la inmersión a nadie.
 
-Más adelante, tus compañeros de gremio pueden realizar la Acción de Ciudad Celebrar un Funeral para darle a tu nuevo aventurero una parte de los PX de tu aventurero muerto ([pág. 158](../09b-the-city-phase/#p-158)).
+Más adelante, tus compañeras de gremio pueden realizar la Acción de Ciudad Celebrar un Funeral para darle a tu nueva aventurera una parte de los PX de tu aventurera muerta ([pág. 158](../09b-the-city-phase/#p-158)).
 
 > **Creación de personajes ultrarrápida**
 >
-> Aquí tienes una solución si quieres que la creación del aventurero sea aún más rápida en mitad de una sesión:
+> Aquí tienes una solución si quieres que la creación de la aventurera sea aún más rápida en mitad de una sesión:
 >
-> - Elige tu senda, tu estirpe y tu linaje. Anota tu talento de linaje. Elige un talento de tu senda. Ponle nombre a tu aventurero. De momento, deja todo lo demás en blanco.
-> - Cuando surja una pregunta como «¿Tengo cuerda?» o «¿Qué puntuación de Copas tengo?», decide en ese momento cuál es la respuesta. Hasta que se plantee esa pregunta, tu hoja de aventurero existe en una burbuja del principio de incertidumbre de Heisenberg. Cuando la ficción del juego vaya a colapsar la incertidumbre, escribe la respuesta en tu hoja de aventurero.
-> - Cuando termine la sesión y tengas tiempo, acaba de desarrollar a tu aventurero con las reglas normales del capítulo 2.
+> - Elige tu senda, tu estirpe y tu linaje. Anota tu talento de linaje. Elige un talento de tu senda. Ponle nombre a tu aventurera. De momento, deja todo lo demás en blanco.
+> - Cuando surja una pregunta como «¿Tengo cuerda?» o «¿Qué puntuación de Copas tengo?», decide en ese momento cuál es la respuesta. Hasta que se plantee esa pregunta, tu hoja de aventurera existe en una burbuja del principio de incertidumbre de Heisenberg. Cuando la ficción del juego vaya a colapsar la incertidumbre, escribe la respuesta en tu hoja de aventurera.
+> - Cuando termine la sesión y tengas tiempo, acaba de desarrollar a tu aventurera con las reglas normales del capítulo 2.
 
 
 <div id="p-127"></div>
@@ -331,7 +331,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 
 **Daria:** Yo soy orca. ¿Esto lo sabría?
 
-**DJ:** Daria, tú sabrías que los goblins son vuestra primera etapa de la vida. Son conscientes, pero tontos, y se guían mucho más por el instinto. Vamos, que son como aventureros rivales, pero pequeñitos y asilvestrados.
+**DJ:** Daria, tú sabrías que los goblins son vuestra primera etapa de la vida. Son conscientes, pero tontos, y se guían mucho más por el instinto. Vamos, que son como aventureras rivales, pero pequeñitas y asilvestradas.
 
 **Daria:** O sea, que estoy a punto de convertirme en una asesina de bebés. Genial.
 
@@ -351,7 +351,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 
 *A Chirm le tocan estas cartas:* V de Espadas, V de Bastos, As de Copas, Sota de Pentáculos
 
-*El DJ razona que la hoja del péndulo se va a tratar básicamente como un enemigo aparte, así que roba 7 cartas del mazo de Arcanos Mayores: las 3 cartas básicas, +1 carta por cada enemigo (+2 cartas en total), +1 carta porque los enemigos superan en número a los aventureros y +1 carta porque hay el doble de enemigos que de aventureros.*
+*El DJ razona que la hoja del péndulo se va a tratar básicamente como una enemiga aparte, así que roba 7 cartas del mazo de Arcanos Mayores: las 3 cartas básicas, +1 carta por cada enemiga (+2 cartas en total), +1 carta porque las enemigas superan en número a las aventureras y +1 carta porque hay el doble de enemigas que de aventureras.*
 
 *Al DJ le tocan estas cartas:* el Emperador [IV], los Enamorados [VI], el Carro [VII], la Justicia [XI], la Muerte [XIII], la Luna [XVIII], el Sol [XIX]
 
@@ -365,7 +365,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 - *Fergus juega la Sota de Bastos.*
 - *Chirm juega un V de Bastos.*
 
-*El DJ juega 1 carta de Iniciativa por enemigo: una para los goblins y otra para el péndulo. Razona que los goblins son agresivos y estúpidos, así que juega para ellos su carta más baja (el Emperador [IV]). Después juega una carta intermedia, el Carro [VII], para el péndulo, y se guarda las cartas más altas para hacer maldades más adelante.*
+*El DJ juega 1 carta de Iniciativa por enemiga: una para los goblins y otra para el péndulo. Razona que los goblins son agresivos y estúpidos, así que juega para ellos su carta más baja (el Emperador [IV]). Después juega una carta intermedia, el Carro [VII], para el péndulo, y se guarda las cartas más altas para hacer maldades más adelante.*
 
 *A continuación, el DJ empieza a contar en orden ascendente para ver quién realiza la primera acción.*
 
@@ -405,7 +405,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 
 > **Estrategias de Iniciativa**
 >
-> Uno de los beneficios de ir primero es que te permite dejar al descubierto las cartas de Iniciativa más altas si atacas a sus dueños al principio de la ronda. Más adelante en la ronda, podrás tomar decisiones con más información.
+> Uno de los beneficios de ir primero es que te permite dejar al descubierto las cartas de Iniciativa más altas si atacas a sus dueñas al principio de la ronda. Más adelante en la ronda, podrás tomar decisiones con más información.
 
 
 <div id="p-130"></div>
@@ -435,7 +435,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 
 *El DJ le da la vuelta a la Iniciativa de la trampa del péndulo y muestra que es un VII.*
 
-**DJ:** La Iniciativa del péndulo es 7. Fergus, has empatado, pero aquí los empates los gana el atacante. Los dos conseguís pasar el péndulo. Fergus, ¿qué tipo de bomba era?
+**DJ:** La Iniciativa del péndulo es 7. Fergus, has empatado, pero aquí los empates los gana la atacante. Los dos conseguís pasar el péndulo. Fergus, ¿qué tipo de bomba era?
 
 **Fergus:** Es la bomba de saco de araña.
 
@@ -592,7 +592,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 *En la práctica, la mayoría de los Desafíos terminan en cuanto uno de los bandos intenta destrabarse. Si los jugadores quisieran aprovechar que van ganando y el DJ quisiera seguir usando la Fase de Desafío, la partida continuaría así:*
 
 - *Las cartas bocabajo se quedarían en la mesa.*
-- *El paso 0 empezaría con el DJ repitiendo la posición y el estado actuales de todos los combatientes, y recordando a todos los jugadores las reglas especiales vigentes.*
+- *El paso 0 empezaría con el DJ repitiendo la posición y el estado actuales de todas las combatientes, y recordando a todos los jugadores las reglas especiales vigentes.*
 - *En el paso 1, todos recibirían una nueva mano de cartas de Desafío.*
 
 
