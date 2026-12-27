@@ -109,7 +109,7 @@ Tanta obsesión tiene su recompensa. La artesanía enana es práctica y hermosa 
 
 ##### Talento de los enanos: Labor Interminable
 
-Puedes marcar el estado Estresada para pasar toda la noche en vela y realizar dos Acciones de Campamento en vez de una; consulta la [pág. 137](../08-the-camp-phase/#p-137) para ver los detalles de las Acciones de Campamento.
+Puedes marcar el estado Estresado para pasar toda la noche en vela y realizar dos Acciones de Campamento en vez de una; consulta la [pág. 137](../08-the-camp-phase/#p-137) para ver los detalles de las Acciones de Campamento.
 
 #### Medianos
 
@@ -181,7 +181,7 @@ Algunos trols son capaces de proezas de una fuerza increíble, que van más all�
 
 ### Conceptos de interpretación de los trols
 
-- Te has pasado la vida entera como una giganta entre niños. Aprendiste pronto a dominar tu increíble fuerza, no fueras a hacerles mucho daño a tus hermanos pequeños.
+- Te has pasado la vida entera como un gigante entre niños. Aprendiste pronto a dominar tu increíble fuerza, no fueras a hacerles mucho daño a tus hermanos pequeños.
   - Si te da miedo tu propia fuerza, ¿hay algún suceso de tu pasado que haya marcado ese temor?
   - Si recurres a tu fuerza con frecuencia, ¿cómo llevas que haya gente del pueblo subterráneo que te tenga miedo?
 - En general, a la sociedad subterránea le gustan los trols. Levantan rocas pesadas, arrancan raíces duras y alcanzan las cosas de los estantes altos.
@@ -209,7 +209,7 @@ Los orcos son, en su mayoría, matrilineales. Esto se debe a que algunos orcos n
 
 A las crías de orco se las llama goblins. A diferencia de los niños humanos, que tardan años en aprender a andar y a hablar, los goblins aprenden estas cosas a una velocidad increíble. En cuestión de días, un bebé goblin ya está en pie, andando, hablando, peleándose y forzando cerraduras. La verdad es que los pequeñajos son extraordinarios.
 
-No es que sean crueles, pero los orcos se toman con cierta indiferencia la salud de su descendencia. Pocos goblins llegan a hacerse orcos. El mundo es duro. Es preferible que una progenitora orca viva lo suficiente para tener otra camada de bebés goblin a que sobreviva un solo goblin (o incluso una camada entera). Los mayores, primero.
+No es que sean crueles, pero los orcos se toman con cierta indiferencia la salud de su descendencia. Pocos goblins llegan a hacerse orcos. El mundo es duro. Es preferible que un progenitor orco viva lo suficiente para tener otra camada de bebés goblin a que sobreviva un solo goblin (o incluso una camada entera). Los mayores, primero.
 
 
 <div id="p-63"></div>
@@ -250,7 +250,7 @@ Los orcos usan matronímicos como apellido, anteponiendo «hija de» o «hijo de
 
 > **Los secretos de los dragones**
 >
-> La última etapa del ciclo vital de un orco es convertirse en dragón. Igual que pocos goblins sobreviven hasta hacerse orcos, pocos orcos llegan a la edad de convertirse en dragones. El cambio solo se produce cuando se rondan los cien años, y lleva mucho tiempo. La orca empieza a «anidar»: excava un túnel hacia las profundidades de la tierra y coloca unas cuantas trampas. Luego comienza un proceso de décadas en el que se metamorfosea lentamente en dragón. Cuando las aventureras encuentran «huevos de dragón», en realidad no han encontrado más que «crisálidas de orco».
+> La última etapa del ciclo vital de un orco es convertirse en dragón. Igual que pocos goblins sobreviven hasta hacerse orcos, pocos orcos llegan a la edad de convertirse en dragones. El cambio solo se produce cuando se rondan los cien años, y lleva mucho tiempo. El orco empieza a «anidar»: excava un túnel hacia las profundidades de la tierra y coloca unas cuantas trampas. Luego comienza un proceso de décadas en el que se metamorfosea lentamente en dragón. Cuando los aventureros encuentran «huevos de dragón», en realidad no han encontrado más que «crisálidas de orco».
 >
 > Ni siquiera los orcos saben que se metamorfosean en dragones. Su sociedad venera a los dragones, pero la transformación es tan tabú o tan poco frecuente que no se habla de ella en la sociedad orca.
 
@@ -304,7 +304,7 @@ Los Sangre de Fuego tienen fama de ser unas tropas de choque muy eficaces. A vec
 
 Tu sangre está hirviendo. Cuando este talento quede Herido, puedes elegir entrar en una furia berserker. Mientras estés berserker durante un Desafío, no puedes Eludir, Esquivar, Recitar Conjuros, lanzar Pullas ni Ayudar a Otro; sin embargo, haces todos tus Ataques con Ventaja.
 
-La furia termina cuando derrotas a todos los enemigos del campo de batalla. Si una aliada te ha atacado o te ha hecho daño durante este Desafío, cuenta como enemiga. Para poner fin a la furia antes de tiempo, tienes que gastar un punto de Determinación.
+La furia termina cuando derrotas a todos los enemigos del campo de batalla. Si un aliado te ha atacado o te ha hecho daño durante este Desafío, cuenta como enemigo. Para poner fin a la furia antes de tiempo, tienes que gastar un punto de Determinación.
 
 
 <div id="p-65"></div>
@@ -318,11 +318,11 @@ Los orcos obtienen areté al realizar las siguientes hazañas:
 - Atesorar un tesoro de gran valor
 - Matar a un monstruo que sea como mínimo el doble de grande que ellos
 
-Cuando una orca cumple los tres detonantes de areté, obtiene el siguiente talento (sea cual sea su linaje):
+Cuando un orco cumple los tres detonantes de areté, obtiene el siguiente talento (sea cual sea su linaje):
 
 #### Talento de areté de los orcos: Jarl
 
-Puedes incubar o reunir una horda de goblins que sirva a tu causa. Los goblins son unas criaturillas bastante independientes. Te ven como «la jefaza» y aceptan tus órdenes, pero las cumplen a su manera, que es rara y simplona.
+Puedes incubar o reunir una horda de goblins que sirva a tu causa. Los goblins son unas criaturillas bastante independientes. Te ven como «el jefazo» y aceptan tus órdenes, pero las cumplen a su manera, que es rara y simplona.
 
 Reunir una horda de goblins es una Acción de Ciudad. Gasta la cantidad de PX que quieras para atraer a 2 + X goblins, donde X es igual a la cantidad de PX que hayas gastado en esta acción. Nunca puedes tener más de 8 goblins en tu horda.
 
