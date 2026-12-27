@@ -67,7 +67,7 @@ Fue el profeta Mythrys quien nos enseñó estos misterios (alabado sea). Fue la 
 
 Mythrys nos enseñó que los muchos dioses a los que honraban las distintas grandes casas eran todos emanaciones del único dios verdadero. Ese único dios verdadero se llama la Mónada.
 
-Mythrys enseñó que la Mónada tiene veintiuna emanaciones distintas. Y, aunque las doncellas recen a los Enamorados para que las ayuden en el amor y las guerreras recen a la Fuerza para que las ayude en la batalla, todas las plegarias y todos los honores son, en última instancia, para Él. Pues la percepción de los hombres es limitada, y ven muchos rostros donde no hay más que uno.
+Mythrys enseñó que la Mónada tiene veintiuna emanaciones distintas. Y, aunque las doncellas recen a los Enamorados para que las ayuden en el amor y los guerreros recen a la Fuerza para que las ayude en la batalla, todas las plegarias y todos los honores son, en última instancia, para Él. Pues la percepción de los hombres es limitada, y ven muchos rostros donde no hay más que uno.
 
 La Mónada es el Mago, que hace mucho tiempo reveló a los hombres los entresijos de la magia.
 
@@ -99,7 +99,7 @@ Todos los humanos pertenecen a un grupo de parentesco llamado **casa**. Al prese
 
 ### Linaje de los humanos
 
-Los humanos dividen el mundo en dos partes: nosotros y ellos. Lo hacen formando grandes y nobles casas. Se unen entre sí mediante el matrimonio, el amor y los juramentos. Hacen ondear hermosos estandartes en lo alto de sus fortalezas y lucen con orgullo escudos de armas en sus obras. Desde la más tierna edad se les inculca el respeto a ciertas virtudes. Hasta la niña esclava de más baja cuna y más mísera suerte nace donde ondea algún estandarte. Dos humanos de la misma casa son del mismo linaje. Puede que no sean parientes directos, pero lo más probable es que se conozcan.
+Los humanos dividen el mundo en dos partes: nosotros y ellos. Lo hacen formando grandes y nobles casas. Se unen entre sí mediante el matrimonio, el amor y los juramentos. Hacen ondear hermosos estandartes en lo alto de sus fortalezas y lucen con orgullo escudos de armas en sus obras. Desde la más tierna edad se les inculca el respeto a ciertas virtudes. Hasta el niño esclavo de más baja cuna y más mísera suerte nace donde ondea algún estandarte. Dos humanos de la misma casa son del mismo linaje. Puede que no sean parientes directos, pero lo más probable es que se conozcan.
 
 Los personajes humanos empiezan la partida con el siguiente talento:
 
@@ -109,7 +109,7 @@ Describe o dibuja el emblema de tu casa. Escribe el lema de tu casa.
 
 Cuando el emblema o el lema de tu casa resulte dramáticamente apropiado para la acción que se intenta, haces la prueba del destino con Ventaja.
 
-Además, durante los Desafíos, puedes gastar un punto de Determinación y usar la acción Recitar Conjuro para gritar tu lema a voz en grito. Tú y todas las integrantes de tu casa que oigan tu grito de guerra obtenéis Ventaja en vuestra siguiente acción.
+Además, durante los Desafíos, puedes gastar un punto de Determinación y usar la acción Recitar Conjuro para gritar tu lema a voz en grito. Tú y todos los integrantes de tu casa que oigan tu grito de guerra obtenéis Ventaja en vuestra siguiente acción.
 
 
 <div id="p-52"></div>
@@ -117,7 +117,7 @@ Además, durante los Desafíos, puedes gastar un punto de Determinación y usar 
 
 ### Casas humanas
 
-Las siguientes casas están activas en la Ciudad. Úsalas para tus aventureras o deja que te sirvan de ejemplo para crear casas nuevas.
+Las siguientes casas están activas en la Ciudad. Úsalas para tus aventureros o deja que te sirvan de ejemplo para crear casas nuevas.
 
 #### Casa Crowell
 
@@ -177,11 +177,11 @@ Los humanos obtienen areté al realizar las siguientes hazañas:
 - Cumplir un juramento
 - Derrotar a un miembro de una casa rival en un torneo o un duelo limpios
 
-Cuando una humana cumple los tres detonantes de areté, obtiene el siguiente talento:
+Cuando un humano cumple los tres detonantes de areté, obtiene el siguiente talento:
 
 #### Talento de areté de los humanos: Sobrenombre
 
-Recibes un sobrenombre, como «la Alta», «la Trituracadáveres», «la Santa Patrona de las Peregrinas» o «la de Negro Corazón». Cuando ese sobrenombre sea relevante para una prueba del destino, la haces con Ventaja, igual que con un Tema.
+Recibes un sobrenombre, como «el Alto», «el Trituracadáveres», «el Santo Patrón de los Peregrinos» o «el de Negro Corazón». Cuando ese sobrenombre sea relevante para una prueba del destino, la haces con Ventaja, igual que con un Tema.
 
 ### Conceptos de interpretación de los humanos
 
@@ -193,7 +193,7 @@ Recibes un sobrenombre, como «la Alta», «la Trituracadáveres», «la Santa P
 
 > **Sobrenombres**
 >
-> Para los sobrenombres humanos, solemos preguntarle a la jugadora de qué suceso o momento está más orgullosa su aventurera. Luego pedimos ayuda al resto de la mesa para dar con el sobrenombre más molón a partir de ese suceso. Esto se hace en secreto, sin que la jugadora esté delante. Después hacemos que un personaje importante le otorgue el sobrenombre a la aventurera con el dramatismo que pide la ocasión.
+> Para los sobrenombres humanos, solemos preguntarle a la jugadora de qué suceso o momento está más orgulloso su aventurero. Luego pedimos ayuda al resto de la mesa para dar con el sobrenombre más molón a partir de ese suceso. Esto se hace en secreto, sin que la jugadora esté delante. Después hacemos que un personaje importante le otorgue el sobrenombre al aventurero con el dramatismo que pide la ocasión.
 >
 > **Regla opcional: Renegado**
 >
@@ -201,7 +201,7 @@ Recibes un sobrenombre, como «la Alta», «la Trituracadáveres», «la Santa P
 >
 > Cuando hagas gala de tu historial de engaños y de tu infamia, interpreta lo que dices. Si es algo que repugnaría a los demás humanos o que te ennegrecería aún más el corazón, obtienes Ventaja en las pruebas del destino que perjudiquen a tu casa o a la humanidad en general.
 >
-> No empieces siendo una Renegada. Juega y descubre por qué acabas siéndolo.
+> No empieces siendo un Renegado. Juega y descubre por qué acabas siéndolo.
 
 
 <div id="p-54"></div>
@@ -237,7 +237,7 @@ Los gnomos son inmortales, igual que sus «padres» elfos. Sin embargo, a difere
 
 A diferencia de la humanidad, que se ha desperdigado en multitud de clanes y principados, los elfos y los gnomos viven juntos en Alfheim, el único reino de los feéricos. La diosa y reina de los feéricos es un extraño espíritu de tres partes llamado la Tripartita. Se dice que ella (¿ellas?, ¿ello?) es una sola entidad que coexiste en tres lugares. Cada uno de los tres rostros de la Tripartita gobierna una de las tres cortes élficas.
 
-La Doncella de las Brumas, que gobierna la Corte del Sol, es una joven reina que aparenta dieciséis años, de trato dulce y cortés. Por ella, las caballeras elfas parten en busca de aventuras para hacer buenas obras por todo el Ancho Mundo. Cada invierno, la Doncella celebra un banquete para su corte en el que se narran sus historias de valentía y caballerosidad.
+La Doncella de las Brumas, que gobierna la Corte del Sol, es una joven reina que aparenta dieciséis años, de trato dulce y cortés. Por ella, los caballeros elfos parten en busca de aventuras para hacer buenas obras por todo el Ancho Mundo. Cada invierno, la Doncella celebra un banquete para su corte en el que se narran sus historias de valentía y caballerosidad.
 
 La Madre Bruja es una poderosa cazadora y guerrera que encabeza la Corte de la Luna Mutilada. Le brotan cuernos de la cabeza y puede adoptar muchas formas bestiales. Una vez al año, guía a su corte por todo el Ancho Mundo en una cacería enloquecida, en pos de alguna presa inverosímil. A este acontecimiento se lo llama la Cacería Salvaje.
 
@@ -298,7 +298,7 @@ Los elfos silvanos tienen ojos de halcón y olfato de lobo. Sus sentidos pueden 
 - «Si me concentro en la vista, ¿puedo leerles los labios desde aquí?».
 - «Si escucho con mucha atención, ¿puedo saber si hay alguien invisible aquí? O sea, ¿oigo a alguien respirar, o latidos, o algo?».
 - «Pruebo una pizquita y la escupo. ¿Puedo saber si está envenenado?».
-- «Por el olor, ¿puedo saber por qué camino se fue la ladrona?».
+- «Por el olor, ¿puedo saber por qué camino se fue el ladrón?».
 
 Esta capacidad solo dura un momento. Como es habitual, si la DJ no te da información nueva, no gastas una apelación al Saber.
 
@@ -322,7 +322,7 @@ Los feéricos obtienen areté al realizar las siguientes hazañas:
 - Prestar ayuda a un espíritu
 - Hacer llorar a alguien a quien hayan besado
 
-Cuando una feérica cumple los tres detonantes de areté, obtiene uno de los siguientes talentos:
+Cuando un feérico cumple los tres detonantes de areté, obtiene uno de los siguientes talentos:
 
 #### Talento de areté de los altos elfos: Conciencia Akáshica
 
@@ -348,7 +348,7 @@ Si nadie en la mesa tiene un Tema adecuado para apelar al Saber sobre un asunto,
 
 ### Conceptos de interpretación de los elfos
 
-- Los elfos se parecen mucho a los humanos, pero con el volumen al once. Las heroínas son heroicas a más no poder. Las villanas son malas malísimas. A los elfos les encanta encarnar arquetipos.
+- Los elfos se parecen mucho a los humanos, pero con el volumen al once. Los héroes son heroicos a más no poder. Los villanos son malos malísimos. A los elfos les encanta encarnar arquetipos.
 - La sociedad feérica se parece mucho a la humana, pero es un pelín distinta. En vez de perros, los elfos tienen zorros. En vez de a caballo, los elfos montan en ciervo. Eso sí, gatos tienen igual.
 - Los elfos se las apañan con menos «tecnología» que los humanos. No escriben libros porque les basta con la memoria de los altos elfos. No practican una metalurgia avanzada porque tienen lo que tejen los elfos silvanos. Alfheim recurre a la magia en muchos de sus oficios.
 - Para los elfos, los dioses son reales. Su diosa (¿sus diosas?), la Tripartita, gobierna su sociedad, literalmente. Lo raro es tener dioses invisibles.
