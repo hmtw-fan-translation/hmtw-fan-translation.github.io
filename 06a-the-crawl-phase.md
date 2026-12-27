@@ -36,7 +36,7 @@ Hay cosas extrañas cuyo rumor jamás ha llegado a oídos del sol. Entre las vas
 
 Hay planetarios mecánicos que presagian la posición de lunas extrañas, nunca vislumbradas por ojos humanos.
 
-Hay colonias de aventureras perdidas que han enloquecido y critican sin fin la arquitectura del Castillo Invertido.
+Hay colonias de aventureros perdidos que han enloquecido y critican sin fin la arquitectura del Castillo Invertido.
 
 Hay pasillos repletos de dientes que rechinan.
 
@@ -103,8 +103,8 @@ La DJ describe lo que el gremio encuentra en su viaje. Describe el contenido de 
 Cuando el gremio se topa con peligros (paredes que aplastan, minotauros, campos antivida, mercaderes estafadores), las jugadoras y la DJ entablan un diálogo.
 
 - La DJ describe la situación, las jugadoras hacen preguntas sobre la escena y la DJ responde con aclaraciones.
-- Las jugadoras describen lo que intentan sus aventureras, la DJ hace preguntas sobre sus acciones y sus intenciones, y las jugadoras responden con aclaraciones.
-- La DJ describe lo que ocurre como resultado de las acciones de la aventurera. Si hay riesgo o dudas sobre la capacidad de la aventurera para lograr sus objetivos, la DJ pide una prueba del destino ([pág. 8](../01-the-basics/#p-8)).
+- Las jugadoras describen lo que intentan sus aventureros, la DJ hace preguntas sobre sus acciones y sus intenciones, y las jugadoras responden con aclaraciones.
+- La DJ describe lo que ocurre como resultado de las acciones del aventurero. Si hay riesgo o dudas sobre la capacidad del aventurero para lograr sus objetivos, la DJ pide una prueba del destino ([pág. 8](../01-the-basics/#p-8)).
 
 > «A la gente le gusta fingir que lo sabe todo sobre el mundo. [...] No dejas espacios en blanco en un mapa, así que quienes los dibujan sombrean un trozo y escriben: “El Eld”. Para lo que sirve eso, lo mismo daría quemar el mapa y abrirle un agujero de lado a lado».
 >
@@ -114,15 +114,15 @@ A pesar de la presencia de seres extraños y de otros mundos, muy pocas criatura
 
 Cuando el combate no se puede evitar, la Fase de Exploración da paso a la Fase de Desafío. Una vez resuelto el Desafío, la Fase de Desafío da paso de nuevo a la Exploración.
 
-Misteriosamente, el Inframundo tiene una propiedad que preserva la vida. Cuando alguien recibe un golpe mortal, permanece un tiempo a las Puertas de la Muerte antes de morir. Esta propiedad ha prolongado la vida de muchas aventureras que han sido víctimas de las perfidias del Inframundo.
+Misteriosamente, el Inframundo tiene una propiedad que preserva la vida. Cuando alguien recibe un golpe mortal, permanece un tiempo a las Puertas de la Muerte antes de morir. Esta propiedad ha prolongado la vida de muchos aventureros que han sido víctimas de las perfidias del Inframundo.
 
-Las que *sí* mueren en el Inframundo vuelven a alzarse como muertas vivientes…
+Los que *sí* mueren en el Inframundo vuelven a alzarse como muertos vivientes…
 
 > **El mentidero**
 >
-> Gran parte de *Su Majestad la Sierpe* consiste en explorar y descubrir. Si muere una de las aventureras de un gremio (o, no lo quieran los dioses, todas), es aburrido redescubrir lo ya descubierto y volver a pisar terreno conocido. Por eso tenemos una regla llamada el **mentidero**.
+> Gran parte de *Su Majestad la Sierpe* consiste en explorar y descubrir. Si muere uno de los aventureros de un gremio (o, no lo quieran los dioses, todos), es aburrido redescubrir lo ya descubierto y volver a pisar terreno conocido. Por eso tenemos una regla llamada el **mentidero**.
 >
-> En las tabernas, las aventureras siempre están hablando de lo que han descubierto, de aquello contra lo que han luchado y de lo que ha estado a punto de zampárselas enteras. A menos que las aventureras se esfuercen por mantener en secreto algo de sus incursiones, da por hecho que, en general, es de dominio público. Por lo tanto, las aventureras que se incorporan más tarde a la historia del juego pueden saber cosas que descubrieron aventureras anteriores. Saben dónde están los interruptores secretos, saben cómo derrotar a Madre Larva, saben cómo cruzar sin peligro el puente invisible.
+> En las tabernas, los aventureros siempre están hablando de lo que han descubierto, de aquello contra lo que han luchado y de lo que ha estado a punto de zampárselos enteros. A menos que los aventureros se esfuercen por mantener en secreto algo de sus incursiones, da por hecho que, en general, es de dominio público. Por lo tanto, los aventureros que se incorporan más tarde a la historia del juego pueden saber cosas que descubrieron aventureros anteriores. Saben dónde están los interruptores secretos, saben cómo derrotar a Madre Larva, saben cómo cruzar sin peligro el puente invisible.
 
 
 <div id="p-88"></div>
@@ -132,11 +132,11 @@ Las que *sí* mueren en el Inframundo vuelven a alzarse como muertas vivientes�
 
 Al explorar te toparás con peligros que tendrás que sortear o evitar, o ante los que tendrás que retirarte.
 
-Este juego consiste en interactuar con el mundo como si existiera de verdad. Los juegos de rol son conversaciones, así que el mundo del juego se explora haciendo preguntas. Puedes preguntar qué ve, qué siente, qué oye tu aventurera, etc. No hace falta robar cartas: pregunta qué percibes y la DJ te responderá con sinceridad. A medida que la DJ describa las cosas, hazle preguntas concretas para ahondar más en el mundo del juego.
+Este juego consiste en interactuar con el mundo como si existiera de verdad. Los juegos de rol son conversaciones, así que el mundo del juego se explora haciendo preguntas. Puedes preguntar qué ve, qué siente, qué oye tu aventurero, etc. No hace falta robar cartas: pregunta qué percibes y la DJ te responderá con sinceridad. A medida que la DJ describa las cosas, hazle preguntas concretas para ahondar más en el mundo del juego.
 
 No hay ninguna lista de habilidades ni de capacidades que limite lo que puedes hacer en el mundo de ficción. No preguntes «¿Puedo hacer algún tipo de prueba para buscar…?» ni «¿Puedo hacer una prueba para desarmar…?». Pregunta más bien cosas como «¿Noto alguna resistencia al abrir la puerta despacio?» o «¿Oigo algo si doy unos golpecitos en esta pared?». Interroga a tu entorno a base de preguntas y di qué hace tu personaje: la DJ te avisará si tienes que hacer una prueba del destino.
 
-Dicho esto, ¡puede que en tu hoja de aventurera haya algo que te venga de perlas! Quizá tengas un objeto, un hechizo o un talento al que puedas dar un uso ingenioso. Son tus ideas las que determinan tus éxitos y tus fallos.
+Dicho esto, ¡puede que en tu hoja de aventurero haya algo que te venga de perlas! Quizá tengas un objeto, un hechizo o un talento al que puedas dar un uso ingenioso. Son tus ideas las que determinan tus éxitos y tus fallos.
 
 #### Puertas cerradas con llave
 
@@ -192,12 +192,12 @@ Cuando el gremio entra en una sala, la puerta se cierra de golpe y queda bloquea
 
 Algunas sugerencias:
 
-- ¿Se ha quedado atrapada fuera alguna miembro del gremio al cerrarse la puerta? ¿Hay por alguna parte unos mandos con los que pueda desactivar la trampa?
+- ¿Se ha quedado atrapado fuera algún miembro del gremio al cerrarse la puerta? ¿Hay por alguna parte unos mandos con los que pueda desactivar la trampa?
 - ¿Llevas clavos de escalada en la mochila? ¿Puedes clavarlos en la pared para frenar o detener el avance de los muros?
 - ¿La puerta está a ras de la pared? ¿Hay algún hueco en el marco donde puedas esconderte?
 - ¿Puedes buscar una puerta secreta? ¿Hay algún panel de mantenimiento en las paredes? ¿En el techo? ¿En el suelo?
 - ¿Tienes una palanca? ¿Puedes abrir la puerta haciendo palanca?
-- ¿Hay una trol en tu grupo? ¿Tiene el talento Colosal? ¿Puede echar la puerta abajo o romper el mecanismo que hay detrás de las paredes a base de fuerza bruta?
+- ¿Hay un trol en tu grupo? ¿Tiene el talento Colosal? ¿Puede echar la puerta abajo o romper el mecanismo que hay detrás de las paredes a base de fuerza bruta?
 - ¿Tienes una bomba de limo? ¿Puedes lanzarla para Destruir parte de la pared o de la puerta?
 - ¿Tienes el hechizo Agujero Portátil? ¿Puedes lanzarlo sobre la pared para ver el mecanismo que hay al otro lado? ¿Puedes atascar o estropear el mecanismo si metes la mano por el agujero?
 
@@ -311,19 +311,19 @@ Si el gremio avanza muy despacio o de forma metódica, tanteando el suelo con la
 | IX. | [Curiosidad] **Poza de peces ciegos:** El gremio pasa junto a una poza poco profunda. El agua parece clara, pero la poza está llena de peces ciegos y dentudos. |
 | X. | [Curiosidad] **Flores cercanas:** Un embriagador aroma floral llena el aire. Si el gremio busca un poco por los alrededores, encontrará un macizo de lirios de color azul pálido y morado que brota allí cerca. Las apelaciones al Saber adecuadas revelarán que son flores normales, con pocas propiedades alquímicas de interés (si es que tienen alguna), pero son preciosas y quizá alguien agradezca un buen ramo. |
 | XI. | [Evento de viaje] **Excrementos:** La primera persona del orden de marcha pisa sin querer unos excrementos. Si no encuentra pronto la forma de limpiarse, quedará Estresada. Si el gremio los examina, se da cuenta de que son de ogro. No parecen tener más de un día. |
-| XII. | [Evento de viaje] **Río embravecido:** El gremio se topa con un río embravecido que se ha desbordado. Es imposible vadearlo sin calarse hasta los huesos. El gremio puede dar media vuelta y buscar otra ruta o intentar cruzar. Cruzar el río a nado requiere una prueba de Espadas. Quienes tengan éxito llegan sanas y salvas al otro lado. Quienes fallen la prueba sufren una Herida, porque han estado a punto de ahogarse. Con éxito o sin él, todas las que se hayan atrevido con las frías aguas quedan Estresadas. Si no se ha tomado ninguna precaución, los objetos frágiles de las mochilas (pergaminos, provisiones) quedan empapados y Destruidos. |
+| XII. | [Evento de viaje] **Río embravecido:** El gremio se topa con un río embravecido que se ha desbordado. Es imposible vadearlo sin calarse hasta los huesos. El gremio puede dar media vuelta y buscar otra ruta o intentar cruzar. Cruzar el río a nado requiere una prueba de Espadas. Quienes tengan éxito llegan sanos y salvos al otro lado. Quienes fallen la prueba sufren una Herida, porque han estado a punto de ahogarse. Con éxito o sin él, todos los que se hayan atrevido con las frías aguas quedan Estresados. Si no se ha tomado ninguna precaución, los objetos frágiles de las mochilas (pergaminos, provisiones) quedan empapados y Destruidos. |
 
 |<span id="p-93"></span> Carta | Evento de la Trituradora |
 | --- | --- |
-| XIII. | [Evento de viaje] **Un agujero en la mochila:** Durante el viaje, una aventurera al azar descubre que su mochila tiene un agujero. El último objeto apuntado en la mochila se ha caído y ha desaparecido. (Volver sobre sus pasos y buscar a fondo hará que pasen más guardias). |
+| XIII. | [Evento de viaje] **Un agujero en la mochila:** Durante el viaje, un aventurero al azar descubre que su mochila tiene un agujero. El último objeto apuntado en la mochila se ha caído y ha desaparecido. (Volver sobre sus pasos y buscar a fondo hará que pasen más guardias). |
 | XIV. | [Evento de viaje] **Mal asunto:** El gremio llega a un campo de setas verdes que brillan débilmente y sueltan de vez en cuando nubecillas de polvo. En medio del campo hay un cadáver con una armadura oxidada. Cerca del cadáver hay un cofre agrietado. (Todo son malas noticias. Las setas son venenosas. El cadáver es un zombi. ¿El cofre? Seguramente también sea malo. Pero dentro hay oro, y eso es bueno). |
-| XV. | [Evento de viaje] **Telarañas:** Unas gruesas capas de telaraña cortan el paso al gremio. Sin embargo, se ven varios sacos que cuelgan del techo de la caverna. ¿Son otras aventureras que tuvieron un final funesto? ¿Se las podría rescatar? |
+| XV. | [Evento de viaje] **Telarañas:** Unas gruesas capas de telaraña cortan el paso al gremio. Sin embargo, se ven varios sacos que cuelgan del techo de la caverna. ¿Son otros aventureros que tuvieron un final funesto? ¿Se los podría rescatar? |
 | XVI. | [Encuentro aleatorio] **Taberna del Arenque Rojo:** El gremio se topa con una taberna achaparrada, pero de aspecto acogedor. En un letrero de madera, un pez rojo salta del agua (un arenque, si alguien apela al Saber). Dentro hay un barril de cerveza con la espita puesta y un caldero lleno de estofado, pero ni rastro de quien regenta el local. En realidad, la taberna es un mímico gigante, ocupado por varios mímicos más pequeños. Dormir en la taberna mímico es una idea malísima. |
 | XVII. | [Encuentro aleatorio] **Cocatriz:** Una cocatriz ha sacado a sus polluelos para enseñarles a cazar. |
 | XVIII. | [Encuentro aleatorio] **Cortejo de ogros:** Un ogro enamorado intenta impresionar a una ogra con proezas de fuerza cada vez más ridículas. Entre los dos arman un escándalo tremendo. |
 | XIX. | [Encuentro aleatorio] **Gamberros orcos:** Una pandilla de tres jóvenes orcos, acompañados por un número aleatorio de goblins, tiene la misión de hacerse un nombre antes de volver con su clan. Puede que vean en el gremio un reto a su altura o que se dejen convencer para unirse a él contra un enemigo más poderoso. |
 | XX. | [Encuentro aleatorio] **Simon el Gentil:** Un oso lechuza tiene acorralado en lo alto de un árbol a Simon el Gentil, de Heartsbane, un hechicero con fama de canijo. Simon el Gentil ha gastado toda su Determinación en intentar salvarse y ahora está empezando a llorar. |
-| XXI. | [Rumor de misión] **Las víctimas de Geralt Mourn:** Las aventureras encuentran crucificadas a las miembros de un gremio rival. Siguen vivas, aunque deshidratadas y con heridas muy graves. Si las aventureras pueden darles ayuda, curación y comida, las rivales cuentan entre jadeos su reciente encuentro con el vampiro Geralt Mourn, a quien el gremio ha jurado matar. Fue este temible vampiro quien las crucificó, como advertencia para las demás. Saben por dónde anda ahora, pero no tienen ninguna gana de volver a vérselas con él. |
+| XXI. | [Rumor de misión] **Las víctimas de Geralt Mourn:** Los aventureros encuentran crucificados a los miembros de un gremio rival. Siguen vivos, aunque deshidratados y con heridas muy graves. Si los aventureros pueden darles ayuda, curación y comida, los rivales cuentan entre jadeos su reciente encuentro con el vampiro Geralt Mourn, a quien el gremio ha jurado matar. Fue este temible vampiro quien los crucificó, como advertencia para los demás. Saben por dónde anda ahora, pero no tienen ninguna gana de volver a vérselas con él. |
 
 
 <div id="p-94"></div>
@@ -343,13 +343,13 @@ Si llevas en la mano una fuente de luz, siempre se te ve con claridad. Es imposi
 
 ### Luz tenue
 
-Hasta la luz más pequeña ofrece esperanza en la oscuridad. Si no llevas una fuente de luz (pero otra persona de tu gremio sí), se considera que estás en **luz tenue**. Cualquier tarea compleja o que dependa de la vista (como forzar cerraduras, la cirugía, la investigación o la artesanía) sufre Desventaja en las pruebas del destino mientras estés en luz tenue, a menos que una aventurera con una fuente de luz te ilumine de forma activa.
+Hasta la luz más pequeña ofrece esperanza en la oscuridad. Si no llevas una fuente de luz (pero otra persona de tu gremio sí), se considera que estás en **luz tenue**. Cualquier tarea compleja o que dependa de la vista (como forzar cerraduras, la cirugía, la investigación o la artesanía) sufre Desventaja en las pruebas del destino mientras estés en luz tenue, a menos que un aventurero con una fuente de luz te ilumine de forma activa.
 
 Si estás en luz tenue, puedes intentar esconderte tras una cobertura.
 
 ### Oscuridad
 
-Por muy experta que sea una aventurera, la **oscuridad** la incapacita. Mientras estés a oscuras, estás Cegada ([pág. 12](../01-the-basics/#p-12)). La mayoría de las actividades son sencillamente imposibles en la oscuridad; otras se pueden intentar, pero sufren Desventaja.
+Por muy experto que sea un aventurero, la **oscuridad** lo incapacita. Mientras estés a oscuras, estás Cegada ([pág. 12](../01-the-basics/#p-12)). La mayoría de las actividades son sencillamente imposibles en la oscuridad; otras se pueden intentar, pero sufren Desventaja.
 
 Explorar a oscuras es un empeño inútil. El gremio está a merced de cada foso y cada trampa, y las criaturas acostumbradas a la oscuridad lo verán como una presa fácil.
 
@@ -361,7 +361,7 @@ Explorar a oscuras es un empeño inútil. El gremio está a merced de cada foso 
 >
 > La Trituradora aporta a la Exploración la tensión de una cuenta atrás. Si os entretenéis demasiado o bajáis a demasiada profundidad, todas vuestras antorchas se consumirán y os quedaréis perdidas en un vacío sin luz.
 >
-> Además, la reacción alquímica entre el evento aleatorio y la sala concreta garantiza que la escena sea interesante para toda la mesa, tanto para la DJ como para las jugadoras. Un encuentro en un pasillo con trampas puede ser divertido por sí solo, pero incluir (de forma aleatoria) un grupo de aventureras rival que se acerca en dirección contraria le añade dinamismo. Y si alguna vez volvéis sobre vuestros pasos y entráis de nuevo en ese pasillo, os encontraréis allí con algún otro elemento aleatorio. Como ya habéis pasado por ahí, en el segundo encuentro podréis aprovechar lo que aprendisteis en el primero.
+> Además, la reacción alquímica entre el evento aleatorio y la sala concreta garantiza que la escena sea interesante para toda la mesa, tanto para la DJ como para las jugadoras. Un encuentro en un pasillo con trampas puede ser divertido por sí solo, pero incluir (de forma aleatoria) un grupo de aventureros rival que se acerca en dirección contraria le añade dinamismo. Y si alguna vez volvéis sobre vuestros pasos y entráis de nuevo en ese pasillo, os encontraréis allí con algún otro elemento aleatorio. Como ya habéis pasado por ahí, en el segundo encuentro podréis aprovechar lo que aprendisteis en el primero.
 
 
 <div id="p-95"></div>
@@ -386,17 +386,17 @@ Si se te cae la fuente de luz, es posible que se apague.
 - Las velas se apagan al caerse. Se pueden volver a encender.
 - Los faroles quedan Destruidos al caerse.
 
-### ¡Estamos condenadas!
+### ¡Estamos condenados!
 
 Si el gremio se queda *completamente* sin fuentes de luz, cada jugadora roba y consulta la tabla siguiente.
 
 | Carta | Destino fatal |
 | --- | --- |
 | I–VII | Te devora un grue. |
-| VIII | Te capturan unos monstruos. La DJ elige un monstruo apropiado a partir de la tabla de la Trituradora. Las miembros del gremio que escapen saben más o menos dónde estás y qué tipo de monstruo te tiene. |
+| VIII | Te capturan unos monstruos. La DJ elige un monstruo apropiado a partir de la tabla de la Trituradora. Los miembros del gremio que escapen saben más o menos dónde estás y qué tipo de monstruo te tiene. |
 | IX | La Banda de Olu, con sus caras de pájaro, te retiene y pide un rescate. Comprar tu libertad cuesta 1000 monedas de oro por cada punto de Fama del gremio ([pág. 46](../03-the-guild/#p-46)). |
-| X | Te pierdes en el Inframundo. La DJ coloca a tu aventurera como encuentro en la tabla de la Trituradora. Ese personaje puede volver al juego si alguien se topa contigo. Mientras tanto, crea una aventurera nueva. |
-| Sota | Consigues volver a la superficie, pero solo tras jurar solemnemente que renuncias a la vida de aventurera. Te retiras. La DJ controla a tu personaje en la Ciudad. |
+| X | Te pierdes en el Inframundo. La DJ coloca a tu aventurero como encuentro en la tabla de la Trituradora. Ese personaje puede volver al juego si alguien se topa contigo. Mientras tanto, crea un aventurero nuevo. |
+| Sota | Consigues volver a la superficie, pero solo tras jurar solemnemente que renuncias a la vida de aventurero. Te retiras. La DJ controla a tu personaje en la Ciudad. |
 | Caballo | Vuelves a la superficie a trompicones, desnuda y tiritando. Pierdes todo el equipo, tanto el del cinturón como el de la mochila. |
 | Reina | Vuelves a la superficie cojeando, conmocionada hasta lo más hondo. Tienes un 50 % de probabilidades de haber perdido cada objeto que llevabas; se comprueba uno por uno. |
 | Rey | Vuelves a la superficie cojeando, casi ilesa, pero delirando sobre los doce sabores distintos de la oscuridad. |
