@@ -30,7 +30,7 @@ En el centro de la Ciudad está el Inframundo.
 
 En el centro del Inframundo está Su Majestad la Sierpe.
 
-Todos los caminos llevan a la Ciudad. Es una tierra rica en comercio y cultura, una tierra de antigua dignidad. Tanto los feéricos como el pueblo subterráneo afirman que la Ciudad es anterior a la llegada de los humanos, pero hoy es, sin lugar a dudas, la sede de la humanidad. Durante generaciones, hombres y mujeres de ilustre linaje y sangre noble han gobernado la Ciudad en épocas de abundancia y en épocas de hambruna.
+Todos los caminos llevan a la Ciudad. Es una tierra rica en comercio y cultura, una tierra de vieja dignidad. Tanto los feéricos como el pueblo subterráneo afirman que la Ciudad es anterior a la llegada de los humanos, pero hoy es, sin lugar a dudas, la sede de la humanidad. Durante generaciones, hombres y mujeres de ilustre linaje y sangre noble gobernaron la Ciudad, en épocas de abundancia y en épocas de hambruna.
 
 Y entonces, el Inframundo se abrió bajo ella.
 
@@ -38,11 +38,11 @@ Bajo la metrópolis más grande del mundo, en unas minas de yeso, se descubriero
 
 Estas estructuras imposibles estaban grabadas con simbología mitológica y pobladas de monstruos.
 
-Se dice que un dragón de proporciones espantosas habita en el Inframundo. Los moradores del Inframundo susurran su nombre en voz baja y con temor.
+Se dice que un dragón de proporciones espantosas habita en este Inframundo. Sus moradores susurran su nombre en voz baja y con temor.
 
-Lo llaman Su Majestad la Sierpe. Todos los que habitan en la mazmorra de ahí abajo le deben pleitesía.
+Lo llaman Su Majestad la Sierpe. Todos los que habitan en esa mazmorra subterránea le deben pleitesía.
 
-Ninguna aventurera ha visto a la Sierpe y ha vuelto para contarlo. Pero alguien (o algo) hay, sin duda, en el centro del gran laberinto.
+Ninguna aventurera ha visto a la Sierpe y ha vuelto para contarlo. Pero alguien (o algo) vive, sin duda, en el centro de ese gran laberinto.
 
 
 <div id="p-2"></div>
@@ -50,7 +50,7 @@ Ninguna aventurera ha visto a la Sierpe y ha vuelto para contarlo. Pero alguien 
 
 ## Las cuatro Fases
 
-Cada aventurera tiene una misión personal ([pág. 24](../02a-the-adventurer/#p-24)) que la empuja a las profundidades sin luz. Cuando haya cumplido su misión, podrá por fin retirarse y descansar. Hasta entonces, todo es un ciclo de descender al Inframundo y regresar a la Ciudad para reabastecerse y descansar.
+Cada aventurera tiene una misión personal ([pág. 24](../02a-the-adventurer/#p-24)) que la empuja a las profundidades sin luz. Cuando haya cumplido su misión, podrá por fin retirarse y descansar. Hasta entonces, vive un ciclo de descender al Inframundo y regresar a la Ciudad para reabastecerse y descansar.
 
 El juego se desarrolla en cuatro fases diferenciadas, cada una con su propio estilo de juego y sus propias reglas.
 
@@ -60,7 +60,7 @@ Durante la Fase de Exploración, el gremio explora una red de mazmorras conectad
 
 ### La Fase de Desafío
 
-Una Fase de Desafío tiene lugar cuando hay que centrarse en la acción paso a paso ([pág. 107](../07a-the-challenge-phase/#p-107)). ¡En esta fase, las decisiones y las consecuencias dan el fruto horrendo y demasiado maduro de los cuerpos putrefactos y las posibilidades truncadas! Durante un Desafío, se pasa de un estilo libre a un sistema táctico. El juego se divide en rondas y turnos, en los que cada cual realiza diversas acciones específicas.
+Una Fase de Desafío tiene lugar cuando hay que centrarse en la acción paso a paso ([pág. 107](../07a-the-challenge-phase/#p-107)). ¡En esta fase, las decisiones y las consecuencias dan el fruto horrendo y pasado de cuerpos putrefactos y posibilidades truncadas! Durante un Desafío, se pasa de un estilo libre a un sistema táctico. El juego se divide en rondas y turnos, en los que cada personaje realiza diversas acciones específicas.
 
 > «Muchos se hunden y pocos regresan a las tierras iluminadas por el sol».
 >
@@ -68,11 +68,11 @@ Una Fase de Desafío tiene lugar cuando hay que centrarse en la acción paso a p
 
 ### La Fase de Campamento
 
-A medida que los viajes y las batallas las vayan desgastando, las aventureras harán un alto y usarán la Fase de Campamento ([pág. 135](../08-the-camp-phase/#p-135)). La Fase de Campamento se centra en la interpretación entre personajes, el drama y las conexiones entre las miembros del gremio. Durante esta fase, los jugadores queman Vínculos con carga para descansar y recuperarse.
+Cuando los viajes y batallas las hayan desgastado, las aventureras harán un alto y usarán la Fase de Campamento ([pág. 135](../08-the-camp-phase/#p-135)). La Fase de Campamento se centra en la interpretación entre personajes, el drama y las conexiones entre las miembros del gremio. Durante esta fase, los jugadores quemarán Vínculos con carga para descansar y recuperarse.
 
 ### La Fase de Ciudad
 
-La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y aparte a cada incursión. Resuelve toda la secuencia y da al gremio la oportunidad de gastar el botín que tanto le ha costado ganar, avanzar en sus planes a largo plazo y reflexionar sobre su progreso.
+La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y aparte a cada incursión. Cierra el ciclo y da al gremio la oportunidad de gastar el botín que tanto le ha costado ganar, avanzar en sus planes a largo plazo y reflexionar sobre su progreso.
 
 > **Contra el canon**
 >
@@ -82,7 +82,7 @@ La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y ap
 >
 > Esperamos que la ambientación implícita de *Su Majestad la Sierpe* estimule tu imaginación y te permita contar las historias que quieres contar.
 >
-> Si los detalles de ambientación que ofrecemos te evocan cierta estética, esperamos que los uses. Si te resultan frustrantes por lo crípticos o contradictorios que son, esperamos que los cambies, los ignores o los arranques físicamente del libro. A veces, el material que ofrecemos será contradictorio en sí mismo, lo que te obligará a decidir qué versión quieres que sea la «verdadera».
+> Si los detalles de ambientación que ofrecemos te evocan cierta estética, esperamos que los uses. Si te resultan frustrantes por crípticos o contradictorios, esperamos que los cambies, los ignores o los arranques físicamente del libro. A veces, el material que ofrecemos será contradictorio en sí mismo, lo que te obligará a decidir qué versión quieres que sea la «verdadera».
 
 
 <div id="p-3"></div>
@@ -97,7 +97,7 @@ La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y ap
   - Recarga Vínculos interpretando y cumpliendo condiciones
 
   1. *Declara una misión activa*
-  2. *Transcurre una guardia cuando viajas a la sala siguiente*
+  2. *Cuando viajas a una sala contigua, transcurre una guardia*
   3. *El DJ saca carta en la tabla de la Trituradora cada guardia*
 
 - **Desafío**
@@ -128,7 +128,7 @@ La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y ap
 - **Ciudad**
 
   - Entrega contratos y acepta otros nuevos
-  - Gasta riquezas para reabastecerte y curarte
+  - Gasta tu riqueza para reabastecerte y curarte
   - Avanza en tus planes a largo plazo
 
   1. *La Muerte y los Impuestos*
@@ -170,7 +170,7 @@ Si alguien falta a una sesión durante la Fase de Exploración, se supone que su
 
 Una sesión de juego típica va pasando de una fase a otra. A lo largo de muchas sesiones, la partida seguirá esta secuencia:
 
-- Decidir emprender la misión de una aventurera.
+- Embarcarse en la misión de una aventurera.
 - Aventurarse por el Inframundo (Fase de Exploración).
 - Luchar contra los extraños moradores del Inframundo (Fase de Desafío).
 - Descansar lo mejor posible en las profundidades sin luz (Fase de Campamento).
@@ -178,7 +178,7 @@ Una sesión de juego típica va pasando de una fase a otra. A lo largo de muchas
   - Gastar la riqueza acumulada en curarse, reabastecerse de equipo y dedicarse a proyectos a largo plazo en la Ciudad.
   - Aceptar un contrato para financiar la próxima exploración ([pág. 46](../03-the-guild/#p-46)).
 - Descender de nuevo al Inframundo para continuar con la misión actual mientras se trabaja en el contrato (Fase de Exploración).
-- Repetir.
+- Vuelta a empezar.
 
 ### Final de la partida
 
@@ -192,7 +192,7 @@ Al final de la partida, el DJ puede dedicar un rato a preguntar a los jugadores 
 
 ### Arbitrar el juego: respuestas del DJ
 
-Un juego de rol es una conversación entre el DJ y los jugadores. El DJ describe una escena y los jugadores describen lo que hacen dentro de ella. El DJ y los jugadores se hacen preguntas unos a otros para definir mejor la realidad textual que comparten.
+Un juego de rol es una conversación entre el DJ y los jugadores. El DJ describe una escena y los jugadores describen lo que sus personajes hacen dentro de ella. El DJ y los jugadores se hacen preguntas unos a otros para definir mejor la realidad textual que comparten.
 
 El DJ arbitra cómo afectan al mundo las acciones de las aventureras. Para ello, los DJ van armados con estas cuatro frases comodín:
 
@@ -260,7 +260,7 @@ Las pruebas del destino deberían ser relativamente escasas y relativamente tens
 A veces, las acciones no son posibles o fallan automáticamente según la lógica del mundo narrativo.
 
 - «No, la verdad es que no puedes intentar domesticar a una bestia salvaje y peligrosa con una sola prueba del destino. Para algo así tendrías que ir domándola a lo largo de varias semanas. Pero puedes intentar capturarla, si quieres...».
-- «No, si no tienes herramientas, no tienes forma de forzar la cerradura. No es que haya, yo qué sé, trocitos de alambre tirados por tu celda».
+- «No, si no tienes herramientas, no tienes forma de forzar la cerradura. No hay, yo qué sé, trocitos de alambre tirados por tu celda».
 
 > **La Fase de Desafío**
 >
@@ -419,7 +419,7 @@ Cuando hay factores beneficiosos que ayudarían a una aventurera, se dice que ti
 
 Cuando hay factores negativos que estorbarían a una aventurera, esta tiene **Desventaja**. La Desventaja resta –3 al valor total en una prueba del destino.
 
-La Ventaja y la Desventaja no son acumulativas. No se aplican ajustes adicionales por tener varios factores útiles o perjudiciales. Por ejemplo, si tienes varios factores favorables, anota simplemente que tienes Ventaja y suma +3.
+La Ventaja y la Desventaja no son acumulativas. No se aplican ajustes adicionales por tener varios factores útiles o varios factores perjudiciales. Por ejemplo, si tienes varios factores favorables, anota simplemente que tienes Ventaja y suma +3.
 
 La Ventaja y la Desventaja se anulan entre sí. Si hay a la vez factores útiles y perjudiciales, haces la prueba del destino de la forma normal. Como la Ventaja y la Desventaja no son acumulativas, no se tiene en cuenta cuántos factores pesan en cada lado: un solo factor de Desventaja puede anular varios factores favorables.
 
@@ -467,7 +467,7 @@ La pega de ayudar a otra es que las consecuencias de la prueba afectan a las dos
 
 **Dorian:** Yo tampoco.
 
-**DJ:** Vale. Pues, Dorian, incluso con los consejos de Chirm, la cerradura de la puerta parece de lo más inescrutable. No conseguís entenderla entre los dos. Si no podéis forzar la cerradura, ¿qué vais a hacer todos?
+**DJ:** Vale. Pues, Dorian, incluso con los consejos de Chirm, la cerradura de la puerta parece de lo más inescrutable. No conseguís entenderla entre los dos. Si no podéis forzar la cerradura, ¿qué vais a hacer?
 
 
 <div id="p-11"></div>
