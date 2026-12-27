@@ -32,9 +32,9 @@ El Titán de la Cripta fue el antiguo señor de la mazmorra del Osario y el prim
 
 El Osario quedó tan sembrado de despojos que la enorme mole del Titán de la Cripta se enredó en ellos y perdió velocidad. A su espalda, los pasadizos estaban atascados de cadáveres; ante él, erizados de resistencia.
 
-Hombro con hombro, los cruzados golpearon y machacaron al Titán de la Cripta hasta arrancarle los brazos del cuerpo y, con un grito, le aplastaron el cráneo hasta reducirlo a la nada. Dejó de moverse. Al final de la batalla habían caído diez veintenas de cruzados.
+Hombro con hombro, las combatientes de la Cruzada golpearon y machacaron al Titán de la Cripta hasta arrancarle los brazos del cuerpo y, con un grito, le aplastaron el cráneo hasta reducirlo a la nada. Dejó de moverse. Al final de la batalla habían caído diez veintenas de ellas.
 
-De los doscientos que murieron en la batalla, cincuenta volvieron a levantarse de unas heridas (en apariencia) mortales. Todos quedaron asombrados, y aquello se declaró un milagro. Y, sin embargo, los demás caídos no descansaron mejor. Los muertos que las fauces del Titán habían desecado por completo se convirtieron en apariciones aullantes. Los que solo habían sido aplastados por su mole se alzaron a duras penas como zombis. Y así fue como la Cruzada del Osario se declaró victoriosa.
+De las doscientas que murieron en la batalla, cincuenta volvieron a levantarse de unas heridas (en apariencia) mortales. Todas quedaron asombradas, y aquello se declaró un milagro. Y, sin embargo, las demás caídas no descansaron mejor. Las muertas que las fauces del Titán habían desecado por completo se convirtieron en apariciones aullantes. Las que solo habían sido aplastadas por su mole se alzaron a duras penas como zombis. Y así fue como la Cruzada del Osario se declaró victoriosa.
 
 
 <div id="p-108"></div>
@@ -50,11 +50,11 @@ La Fase de Desafío sigue este procedimiento. Los pasos 1-5 se repiten hasta que
 
 ### 0. Preparar la escena
 
-Al comenzar el Desafío, el DJ plantea la escena. Describe las distintas zonas, señala a los combatientes y sus posiciones, y explica si algún elemento del escenario o algún peligro tiene reglas especiales.
+Al comenzar el Desafío, el DJ plantea la escena. Describe las distintas zonas, señala a las combatientes y sus posiciones, y explica si algún elemento del escenario o algún peligro tiene reglas especiales.
 
 ### 1. Robar cartas de Desafío
 
-Los Desafíos se dividen en rondas. Al principio de cada ronda, cada jugador roba cuatro cartas de Desafío del mazo de Arcanos Menores. El DJ roba cierta cantidad de cartas de Arcanos Mayores según los enemigos a los que se combate; consulta la [página 121](../07b-the-challenge-phase/#p-121).
+Los Desafíos se dividen en rondas. Al principio de cada ronda, cada jugador roba cuatro cartas de Desafío del mazo de Arcanos Menores. El DJ roba cierta cantidad de cartas de Arcanos Mayores según las enemigas a las que se combate; consulta la [página 121](../07b-the-challenge-phase/#p-121).
 
 ### 2. Jugar la Iniciativa
 
@@ -62,7 +62,7 @@ Cada jugador elige una de sus cartas de Desafío como Iniciativa para la ronda y
 
 ### 3. Jugar los turnos
 
-El DJ cuenta en orden ascendente desde la carta más baja (I) hasta la más alta (rey). Cuando anuncia la Iniciativa de un personaje del DJ o de un aventurero, ese personaje juega su turno.
+El DJ cuenta en orden ascendente desde la carta más baja (I) hasta la más alta (rey). Cuando anuncia la Iniciativa de un personaje del DJ o de una aventurera, ese personaje juega su turno.
 
 ### 4. Acciones menores
 
@@ -90,9 +90,9 @@ Cuando todos han tenido su turno y se han resuelto las acciones menores posterio
 
 ### 0. Preparar la escena
 
-Antes de que comience el procedimiento del Desafío, el DJ prepara la escena. Describe las **zonas** que ocupa el encuentro, señala a los **combatientes** y aclara las **posiciones** de todos respecto a los demás. Si uno de los bandos del combate sorprende al otro, empieza la escena con algún beneficio ([pág. 110](#p-110)). Si la posición de un combatiente o un peligro de la escena merecen una consideración especial, el DJ creará **reglas especiales** para el Desafío.
+Antes de que comience el procedimiento del Desafío, el DJ prepara la escena. Describe las **zonas** que ocupa el encuentro, señala a las **combatientes** y aclara las **posiciones** de todas respecto a las demás. Si uno de los bandos del combate sorprende al otro, empieza la escena con algún beneficio ([pág. 110](#p-110)). Si la posición de una combatiente o un peligro de la escena merecen una consideración especial, el DJ creará **reglas especiales** para el Desafío.
 
-Se da por supuesto que la mayoría de los Desafíos se juegan en el «teatro de la mente». Es decir, el DJ describe el lugar y los jugadores se limitan a describir el recorrido de su aventurero por ese espacio imaginado. Si las cosas resultan un poco confusas y los jugadores no tienen del todo claro qué se está describiendo, el DJ debería esbozar un mapa rápido. Si la situación es complicada y la posición importa de verdad, no dudes en crear un mapa más elaborado y usar fichas o miniaturas para marcar dónde está cada aventurero.
+Se da por supuesto que la mayoría de los Desafíos se juegan en el «teatro de la mente». Es decir, el DJ describe el lugar y los jugadores se limitan a describir el recorrido de su aventurera por ese espacio imaginado. Si las cosas resultan un poco confusas y los jugadores no tienen del todo claro qué se está describiendo, el DJ debería esbozar un mapa rápido. Si la situación es complicada y la posición importa de verdad, no dudes en crear un mapa más elaborado y usar fichas o miniaturas para marcar dónde está cada aventurera.
 
 #### Zonas
 
@@ -114,11 +114,11 @@ Una escena puede tener cualquier número de zonas. A menudo hay al menos dos: la
 
 El DJ describe a todos los personajes que participan en el Desafío y sus posiciones en la escena. Debería quedar claro en qué zona estás tú y en qué zonas están los personajes del DJ.
 
-En general, la posición dentro de una zona durante un Desafío es abstracta. Aunque uses miniaturas como ayuda visual para representar tu posición en el mapa, se da por supuesto que tu aventurero se mueve mucho dentro de la zona.
+En general, la posición dentro de una zona durante un Desafío es abstracta. Aunque uses miniaturas como ayuda visual para representar tu posición en el mapa, se da por supuesto que tu aventurera se mueve mucho dentro de la zona.
 
 Para ir a una zona nueva, te Mueves ([pág. 120](#p-120)) o Corres ([pág. 117](#p-117)). Si algo te impide pasar de una zona a otra, como un ogro enorme que vigila la puerta o un pasillo de hojas oscilantes, debes Eludir el peligro para dejarlo atrás ([pág. 117](#p-117)).
 
-Durante los Desafíos, los personajes (tanto los aventureros como los personajes del DJ) están **trabados** o **destrabados**. La mayoría de los Desafíos los empiezas destrabado.
+Durante los Desafíos, los personajes (tanto las aventureras como los personajes del DJ) están **trabados** o **destrabados**. La mayoría de los Desafíos los empiezas destrabado.
 
 - Mientras estás destrabado, puedes moverte con libertad.
 - Mientras estás trabado, luchas activamente contra oponentes en combate.
@@ -136,7 +136,7 @@ Cuando un personaje hace con éxito un ataque cuerpo a cuerpo contra otro, ambos
 - Los personajes trabados **pueden hacer ataques cuerpo a cuerpo** entre sí.
 - Los personajes trabados **no pueden hacer ataques a distancia**. Es muy difícil apuntar con un arma a distancia a alguien que te está amenazando activamente.
 
-Si estás trabado e intentas Moverte a una zona nueva, cada oponente trabado contigo puede infligirte 1 Herida o dejarte pasar. Después quedas destrabado y te mueves a una zona adyacente.
+Si estás trabado e intentas Moverte a una zona nueva, cada oponente trabada contigo puede infligirte 1 Herida o dejarte pasar. Después quedas destrabado y te mueves a una zona adyacente.
 
 Si estás trabado, puedes usar la acción de **Eludir** para destrabarte sin peligro; consulta la [página 117](#p-117) para ver las reglas de Eludir.
 
@@ -148,17 +148,17 @@ Algunos efectos, como Derribar e Inmovilizar ([pág. 13](../01-the-basics/#p-13)
 
 #### Emboscadas y sorpresa
 
-Normalmente, los aventureros y los personajes del DJ reparan los unos en los otros al mismo tiempo. En lugares remotos y oscuros, una fuente de luz se ve al instante desde lejos. A veces, sin embargo, el combate empieza con una **emboscada**.
+Normalmente, las aventureras y los personajes del DJ reparan los unos en los otros al mismo tiempo. En lugares remotos y oscuros, una fuente de luz se ve al instante desde lejos. A veces, sin embargo, el combate empieza con una **emboscada**.
 
-##### Aventureros
+##### Aventureras
 
-Cuando un aventurero prepare una emboscada, usa las reglas de la acción de Vigilancia ([pág. 120](#p-120)). Lo que haces es declarar: «Cuando pase X, haré Y». Por ejemplo: «Cuando vea a un intruso, tocaré el gong de alarma» o «Cuando los bandidos entren en la sala, le dispararé al primero». **Esta acción tiene éxito automáticamente.** Después, el Desafío empieza de la forma normal.
+Cuando una aventurera prepare una emboscada, usa las reglas de la acción de Vigilancia ([pág. 120](#p-120)). Lo que haces es declarar: «Cuando pase X, haré Y». Por ejemplo: «Cuando vea a una intrusa, tocaré el gong de alarma» o «Cuando las bandidas entren en la sala, le dispararé a la primera». **Esta acción tiene éxito automáticamente.** Después, el Desafío empieza de la forma normal.
 
 ##### Personajes del DJ
 
 A veces, los personajes del DJ tendrán la oportunidad de tenderos una emboscada.
 
-Cuando os tiendan una emboscada, el aventurero que esté más cerca de ella en el orden de marcha hace una prueba de Copas. Si tiene éxito, da la voz de alarma antes de que se produzca la emboscada, y el Desafío empieza de la forma normal. Si no tiene éxito, todo el gremio queda sorprendido.
+Cuando os tiendan una emboscada, la aventurera que esté más cerca de ella en el orden de marcha hace una prueba de Copas. Si tiene éxito, da la voz de alarma antes de que se produzca la emboscada, y el Desafío empieza de la forma normal. Si no tiene éxito, todo el gremio queda sorprendido.
 
 Si estáis sorprendidos, cada personaje del DJ realiza una acción antes de que empiece el Desafío; la acción tiene éxito automáticamente y no hace falta jugar ninguna carta para realizarla.
 
@@ -173,28 +173,28 @@ Los personajes del DJ se aseguran de que el campo de batalla les sea propicio. A
 - Derrumbar el puente
 - Prenderle fuego al tapiz
 
-###### TÁCTICA 2: PRIVAR DE RECURSOS A LOS AVENTUREROS
+###### TÁCTICA 2: PRIVAR DE RECURSOS A LAS AVENTURERAS
 
-Los personajes del DJ intentan imponerse a los aventureros. Algunos ejemplos:
+Los personajes del DJ intentan imponerse a las aventureras. Algunos ejemplos:
 
-- Desarmar a un aventurero
+- Desarmar a una aventurera
 - Apagarles las antorchas
 - Llenarlo todo de telarañas
 
-###### TÁCTICA 3: RAJAR A LOS AVENTUREROS
+###### TÁCTICA 3: RAJAR A LAS AVENTURERAS
 
-Los personajes del DJ atacan al gremio a traición. Cada atacante inflige 1 Herida, pero cada aventurero solo puede recibir un ataque.
+Los personajes del DJ atacan al gremio a traición. Cada atacante inflige 1 Herida, pero cada aventurera solo puede recibir un ataque.
 
 #### Reglas especiales
 
 Mientras prepara la escena, el DJ **les dice a los jugadores si algún elemento tiene reglas especiales**.
 
-El DJ puede establecer reglas especiales para la escena según la posición de los combatientes respecto al gremio. ¿Están en zonas cercanas, lejanas u ocultas a vuestra vista?
+El DJ puede establecer reglas especiales para la escena según la posición de las combatientes respecto al gremio. ¿Están en zonas cercanas, lejanas u ocultas a vuestra vista?
 
 Por ejemplo:
 
-- ¿El asesino elfo corretea veloz entre los árboles milenarios?
-  - Si es así, los ataques a distancia contra el asesino se hacen con Desventaja.
+- ¿La asesina elfa corretea veloz entre los árboles milenarios?
+  - Si es así, los ataques a distancia contra la asesina se hacen con Desventaja.
 - ¿Los diablillos están colgados del ídolo gigante como si fueran monos?
   - Si es así, no se los puede atacar con armas más cortas; solo se pueden usar armas de asta y armas a distancia.
 - ¿El monje gordo está escondido en su barril vacío?
@@ -247,7 +247,7 @@ Imagina una pelea a bordo de un barco. Mientras esboza la escena, el DJ delimita
 
 Los Desafíos se dividen en rondas.
 
-Al principio de cada ronda, cada jugador roba **cuatro cartas de Desafío** del mazo de Arcanos Menores. El DJ roba cartas del mazo de Arcanos Mayores según el tipo de enemigos que utilice, sus poderes y su número; consulta la [página 121](../07b-the-challenge-phase/#p-121) para ver una explicación completa de cómo dirigir la Fase de Desafío.
+Al principio de cada ronda, cada jugador roba **cuatro cartas de Desafío** del mazo de Arcanos Menores. El DJ roba cartas del mazo de Arcanos Mayores según el tipo de enemigas que utilice, sus poderes y su número; consulta la [página 121](../07b-the-challenge-phase/#p-121) para ver una explicación completa de cómo dirigir la Fase de Desafío.
 
 Las cartas de Desafío se gastan en lo siguiente:
 
@@ -255,7 +255,7 @@ Las cartas de Desafío se gastan en lo siguiente:
 - Acciones
 - Acciones menores
 
-La **Iniciativa** mide con cuánta cautela o temeridad actúa tu aventurero durante esa ronda. Cuanto más baja sea tu Iniciativa, antes jugarás tu turno. Sin embargo, cuanto más baja sea tu Iniciativa, más fácil será golpearte durante esa ronda.
+La **Iniciativa** mide con cuánta cautela o temeridad actúa tu aventurera durante esa ronda. Cuanto más baja sea tu Iniciativa, antes jugarás tu turno. Sin embargo, cuanto más baja sea tu Iniciativa, más fácil será golpearte durante esa ronda.
 
 Las **acciones** son hazañas decisivas que determinan si sobrevives o pereces. El «jugador activo» es aquel a quien le toca el turno.
 
@@ -269,7 +269,7 @@ Después de robar tus cartas de Desafío, **elige una carta y juégala bocabajo.
 
 La Iniciativa determina lo rápido que actúas durante la ronda. También determina tus defensas.
 
-Al hacer una prueba del destino, si el total del valor de la carta más los bonificadores es 14+, la prueba es un éxito. El caos de un Desafío cambia este paradigma. Para atacar, derribar, lanzar un hechizo o afectar de cualquier otra forma con éxito a un combatiente en un Desafío, el valor total de tu carta más los bonificadores debe igualar o superar la Iniciativa de ese personaje.
+Al hacer una prueba del destino, si el total del valor de la carta más los bonificadores es 14+, la prueba es un éxito. El caos de un Desafío cambia este paradigma. Para atacar, derribar, lanzar un hechizo o afectar de cualquier otra forma con éxito a una combatiente en un Desafío, el valor total de tu carta más los bonificadores debe igualar o superar la Iniciativa de ese personaje.
 
 **Cuando otros personajes intenten realizar una acción contra ti, pon bocarriba tu carta de Iniciativa** (si no lo está ya). Compara el valor de la acción con tu Iniciativa.
 
@@ -279,7 +279,7 @@ Al hacer una prueba del destino, si el total del valor de la carta más los boni
 
 #### Iniciativa Empatada
 
-Si dos personas tienen la misma Iniciativa, actúan a la vez. Los jugadores con la misma Iniciativa deciden entre ellos quién declara primero sus acciones. Si hay un empate entre un personaje del DJ y un aventurero, el DJ determina quién declara primero.
+Si dos personas tienen la misma Iniciativa, actúan a la vez. Los jugadores con la misma Iniciativa deciden entre ellos quién declara primero sus acciones. Si hay un empate entre un personaje del DJ y una aventurera, el DJ determina quién declara primero.
 
 
 <div id="p-113"></div>
@@ -323,7 +323,7 @@ A todas las Acciones de Desafío (tanto las acciones como las acciones menores) 
 - La Ventaja suma +3 al valor total de la acción.
 - La Desventaja resta -3 al valor total de la acción.
 
-Por ejemplo, un aventurero que cuelga de una cuerda desde la ventana de una torre podría tener Desventaja en una acción de Ataque contra una arpía que vuela en círculos, por lo precario de su situación. En cambio, un aventurero podría tener Ventaja en una acción de Forcejear contra un personaje que está cerca de un charco de aceite, por lo resbaladizo que está el suelo.
+Por ejemplo, una aventurera que cuelga de una cuerda desde la ventana de una torre podría tener Desventaja en una acción de Ataque contra una arpía que vuela en círculos, por lo precario de su situación. En cambio, una aventurera podría tener Ventaja en una acción de Forcejear contra un personaje que está cerca de un charco de aceite, por lo resbaladizo que está el suelo.
 
 Puedes gastar un punto de **Determinación** para obtener Ventaja en una Acción de Desafío ([pág. 10](../01-the-basics/#p-10)). No se puede gastar Determinación para ajustar tu puntuación de Iniciativa.
 
@@ -343,7 +343,7 @@ Puedes gastar un punto de **Determinación** para obtener Ventaja en una Acción
 
 #### Cartas bocabajo
 
-Normalmente las cartas de Desafío se juegan bocarriba, pero algunas acciones (como Esquivar o Ayudar a Otro) se juegan bocabajo para representar que tu aventurero se prepara para actuar.
+Normalmente las cartas de Desafío se juegan bocarriba, pero algunas acciones (como Esquivar o Ayudar a Otro) se juegan bocabajo para representar que tu aventurera se prepara para actuar.
 
 **Solo puedes tener una acción bocabajo a la vez. (¡Tu carta de Iniciativa no cuenta para este límite!)** Si realizas una acción que te haría colocar otra carta bocabajo, sustituye la carta bocabajo actual y descarta la anterior. Si ya no quieres realizar la acción bocabajo, descarta la carta.
 
@@ -356,13 +356,13 @@ Las cartas bocabajo permanecen en juego hasta que se activan, las sustituyes por
 
 Las cartas bocabajo no afectan al número de cartas que robas al principio de la ronda: los jugadores siempre roban cuatro cartas de Desafío.
 
-**Puedes usar una acción defensiva (como Esquivar o Contraataque) en beneficio de cualquiera que esté en tu zona.** Permanece bocabajo hasta que se activa, como de costumbre. Si te alejas de tu aliado antes de que se active la acción defensiva, descarta tu carta bocabajo.
+**Puedes usar una acción defensiva (como Esquivar o Contraataque) en beneficio de cualquiera que esté en tu zona.** Permanece bocabajo hasta que se activa, como de costumbre. Si te alejas de tu aliada antes de que se active la acción defensiva, descarta tu carta bocabajo.
 
 #### Acciones de interrupción
 
 Algunos talentos o circunstancias pueden convertir una acción en una **interrupción**. Las acciones de interrupción tienen lugar *antes* de la acción del jugador activo.
 
-Por ejemplo, un aventurero mediano que empuña un arma de asta podría hacer un Contraataque contra un goblin que carga contra él antes de que se resuelva el Ataque del goblin. Si el mediano mata al goblin, está a salvo; si el goblin sobrevive a la interrupción, lleva a cabo su Ataque.
+Por ejemplo, una aventurera mediana que empuña un arma de asta podría hacer un Contraataque contra un goblin que carga contra ella antes de que se resuelva el Ataque del goblin. Si la mediana mata al goblin, está a salvo; si el goblin sobrevive a la interrupción, lleva a cabo su Ataque.
 
 **Las acciones de interrupción no cuentan para el límite de una acción por turno.**
 
@@ -398,7 +398,7 @@ Una vez resuelta la acción del jugador activo, el DJ pregunta a la mesa si algu
 
 Tanto los jugadores como el DJ pueden realizar acciones menores. Si el DJ realiza una acción menor, declara su acción al mismo tiempo que los jugadores. Como el DJ usa los Arcanos Mayores (que no tienen palos), ignora el requisito de que la carta jugada coincida con el palo de la acción: el DJ puede jugar cualquier carta para realizar una acción menor.
 
-Una vez resueltas todas las acciones menores de un número de Iniciativa concreto, el DJ sigue contando en orden ascendente hasta que todos los personajes y enemigos hayan tenido un turno.
+Una vez resueltas todas las acciones menores de un número de Iniciativa concreto, el DJ sigue contando en orden ascendente hasta que todos los personajes y todas las enemigas hayan tenido un turno.
 
 #### Valor de la acción menor
 
@@ -434,15 +434,15 @@ Si los jugadores usan siempre las acciones básicas y nada más, el DJ puede pre
 
 Los Ataques son golpes de espada, flechas disparadas o los mordiscos salvajes de un monstruo.
 
-Si tu **valor de Ataque** es **mayor que la Iniciativa de tu oponente**, **infliges 1 Herida.** Si tu valor de Ataque es menor que su Iniciativa, el golpe se desvía y no causa ningún daño. En caso de empate, gana el atacante, a menos que el defensor tenga un escudo. En ambos casos, muestra la carta de Iniciativa de tu oponente.
+Si tu **valor de Ataque** es **mayor que la Iniciativa de tu oponente**, **infliges 1 Herida.** Si tu valor de Ataque es menor que su Iniciativa, el golpe se desvía y no causa ningún daño. En caso de empate, gana la atacante, a menos que la defensora tenga un escudo. En ambos casos, muestra la carta de Iniciativa de tu oponente.
 
-Los ataques cuerpo a cuerpo que tienen éxito hacen que ambos combatientes queden **trabados.**
+Los ataques cuerpo a cuerpo que tienen éxito hacen que ambas combatientes queden **trabadas.**
 
 #### Contraataque
 
 Los Contraataques son contragolpes que dejan claro que a ti no se te jode.
 
-Juega tu carta bocabajo. La próxima vez que seas el objetivo de un **Ataque, de Forcejear o de una acción similar,** debes mostrar la carta. Si tu **valor de Contraataque es mayor que el valor de la acción del atacante,** **infliges 1 Herida** a tu atacante. Si es menor que ese valor, tu contragolpe falla. En caso de empate, gana quien hace el Contraataque, a menos que el atacante empuñe un escudo.
+Juega tu carta bocabajo. La próxima vez que seas el objetivo de un **Ataque, de Forcejear o de una acción similar,** debes mostrar la carta. Si tu **valor de Contraataque es mayor que el valor de la acción de la atacante,** **infliges 1 Herida** a tu atacante. Si es menor que ese valor, tu contragolpe falla. En caso de empate, gana quien hace el Contraataque, a menos que la atacante empuñe un escudo.
 
 La acción de Contraataque se resuelve después del ataque inicial. Una vez resuelta tu carta de Contraataque, descártala.
 
@@ -450,19 +450,19 @@ La acción de Contraataque se resuelve después del ataque inicial. Una vez resu
 >
 > A veces la suerte no te acompaña. A veces robas y te toca una mala mano. Son cosas que pasan en los juegos; no hay problema. Pero ¿qué opciones tienes?
 >
-> Hemos visto a jugadores que, por inercia, atacan a un enemigo al que saben que no van a dar. Es lo que harían en otros juegos, porque allí no saben qué va a salir en los dados. En *Su Majestad la Sierpe* no es una buena estrategia.
+> Hemos visto a jugadores que, por inercia, atacan a una enemiga a la que saben que no van a dar. Es lo que harían en otros juegos, porque allí no saben qué va a salir en los dados. En *Su Majestad la Sierpe* no es una buena estrategia.
 >
 > Las reglas de Desafío son un minijuego, y poner cara de póquer es parte de ese minijuego. Si juegas una Iniciativa baja, pero luego te defiendes con Esquivar o con un Contraataque, harás dudar al DJ. ¿Por qué una Iniciativa tan baja? ¿Qué cartas defensivas tienes? Esta estrategia solo funciona si no dices: «Mierda. No tengo nada». (O a lo mejor vas de farol).
 >
-> Si todo lo demás falla, echa una mano. Puede que tú solo no consigas gran cosa, pero puedes darle un empujón a un aliado.
+> Si todo lo demás falla, echa una mano. Puede que tú solo no consigas gran cosa, pero puedes darle un empujón a una aliada.
 >
 > **Combatientes sin armas**
 >
 > El combate es un baile en el que golpeas o te golpean. **Si no empuñas un arma** o solo llevas un arma a distancia, eres especialmente vulnerable. **Los Ataques contra ti tienen Ventaja** (+3 al valor de la acción).
 >
-> Del mismo modo, puedes hacer un Ataque a puño limpio, pero, si tu oponente va armado con un arma de verdad, tu Ataque tiene Desventaja.
+> Del mismo modo, puedes hacer un Ataque a puño limpio, pero, si tu oponente va armada con un arma de verdad, tu Ataque tiene Desventaja.
 >
-> Además, **los aventureros sin armas no pueden infligir daño a criaturas más grandes que ellos.**
+> Además, **las aventureras sin armas no pueden infligir daño a criaturas más grandes que ellas.**
 
 
 <div id="p-117"></div>
@@ -472,15 +472,15 @@ La acción de Contraataque se resuelve después del ataque inicial. Una vez resu
 
 #### Eludir
 
-Usa Eludir para dejar atrás un peligro, una amenaza o un guardia que intenta cortarte el paso.
+Usa Eludir para dejar atrás un peligro, una amenaza o una guardia que intenta cortarte el paso.
 
 Si tu **valor de Eludir es mayor que la Iniciativa de tu oponente,** **dejas atrás la amenaza** y puedes **moverte a una zona adyacente.**
 
 Si estás trabado y quieres destrabarte sin peligro, usa la acción de Eludir.
 
 - Si tu valor de Eludir es igual o mayor que la Iniciativa de tu oponente, **te destrabas** y puedes **moverte a una zona adyacente.**
-- Si tu valor de Eludir es menor que la Iniciativa de tu oponente, este puede infligirte 1 Herida. Una vez resuelto esto, puedes **moverte a una zona adyacente.**
-  - Si estás trabado con varios oponentes, compara tu carta de Eludir con la Iniciativa de cada uno. Cada oponente al que no logres Eludir puede infligirte 1 Herida. Puede que consigas Eludir a algunos y que otros te hieran.
+- Si tu valor de Eludir es menor que la Iniciativa de tu oponente, tu oponente puede infligirte 1 Herida. Una vez resuelto esto, puedes **moverte a una zona adyacente.**
+  - Si estás trabado con varias oponentes, compara tu carta de Eludir con la Iniciativa de cada una. Cada oponente a la que no logres Eludir puede infligirte 1 Herida. Puede que consigas Eludir a algunas y que otras te hieran.
 
 #### Correr
 
@@ -488,17 +488,17 @@ Usa Correr para salir de tu zona actual y **moverte a dos zonas de distancia.**
 
 #### Esquivar
 
-Usa Esquivar para evitar los ataques de tus enemigos.
+Usa Esquivar para evitar los ataques de tus enemigas.
 
-Juega tu carta bocabajo. La **próxima vez que seas el objetivo de un Ataque, de Forcejear o de una acción similar, suma el valor de tu carta a tu Iniciativa.** Si tu **nueva Iniciativa es mayor que el valor de la acción del atacante, el ataque falla.** Si no, la acción se resuelve de la forma normal.
+Juega tu carta bocabajo. La **próxima vez que seas el objetivo de un Ataque, de Forcejear o de una acción similar, suma el valor de tu carta a tu Iniciativa.** Si tu **nueva Iniciativa es mayor que el valor de la acción de la atacante, el ataque falla.** Si no, la acción se resuelve de la forma normal.
 
 Una vez resuelta tu carta de Esquivar, descártala.
 
 #### Forcejear
 
-Usa Forcejear para intentar alguna maniobra contra tu oponente: cargar contra él con el escudo, hacerle un placaje, arrancarle el yelmo de la cabeza, hundirle los pulgares en los ojos.
+Usa Forcejear para intentar alguna maniobra contra tu oponente: cargar contra ella con el escudo, hacerle un placaje, arrancarle el yelmo de la cabeza, hundirle los pulgares en los ojos.
 
-Si tu **valor de Forcejear** es **mayor que la Iniciativa de tu oponente,** eliges entre **Desarmarlo**, **Desplazarlo, Inmovilizarlo** o **Derribarlo** (consulta «Efectos», [pág. 12](../01-the-basics/#p-12)). Tu oponente debe usar la acción de Recuperarse para librarse de este efecto.
+Si tu **valor de Forcejear** es **mayor que la Iniciativa de tu oponente,** eliges entre **Desarmarla**, **Desplazarla, Inmovilizarla** o **Derribarla** (consulta «Efectos», [pág. 12](../01-the-basics/#p-12)). Tu oponente debe usar la acción de Recuperarse para librarse de este efecto.
 
 
 <div id="p-118"></div>
@@ -508,16 +508,16 @@ Si tu **valor de Forcejear** es **mayor que la Iniciativa de tu oponente,** elig
 
 #### Ayudar a Otro
 
-Ayudar a Otro te permite colaborar con un compañero para lograr un mismo objetivo.
+Ayudar a Otro te permite colaborar con una compañera para lograr un mismo objetivo.
 
-Describe qué quieres hacer y cómo quieres hacerlo. Juega tu carta bocabajo y **elige como detonante la acción de otro aventurero.** Cuando ese aventurero realice la acción adecuada, muestra tu carta y suma el valor de esta acción al de la suya.
+Describe qué quieres hacer y cómo quieres hacerlo. Juega tu carta bocabajo y **elige como detonante la acción de otra aventurera.** Cuando esa aventurera realice la acción adecuada, muestra tu carta y suma el valor de esta acción al de la suya.
 
 #### Ordenar
 
 Ordena a un compañero animal (o similar) que **cumpla una de las órdenes que conoce (consulta «Señor de las Bestias», [pág. 78](../05-the-four-paths/#p-78)).**
 
 - Si la orden no tiene un objetivo concreto, esta carta puede ser de cualquier valor. Por ejemplo, traer un objeto que está en su zona.
-- Si el objetivo de la orden es un combatiente, compara el valor de tu acción con la Iniciativa de tu oponente. Por ejemplo, azuzar a tu animal contra un enemigo.
+- Si el objetivo de la orden es una combatiente, compara el valor de tu acción con la Iniciativa de tu oponente. Por ejemplo, azuzar a tu animal contra una enemiga.
 
 Los compañeros animales no realizan acciones si tú no se lo Ordenas.
 
@@ -530,12 +530,12 @@ Saca un objeto de la mochila y cámbialo por uno que tengas en la mano.
 Usa un objeto que tengas en la mano.
 
 - Si lo usas en ti mismo, esta carta puede ser de cualquier valor. Por ejemplo, beberte una poción de un trago.
-- Si lo usas contra un combatiente, compara el valor de tu acción con la Iniciativa de tu oponente. Por ejemplo, lanzar una bomba.
+- Si lo usas contra una combatiente, compara el valor de tu acción con la Iniciativa de tu oponente. Por ejemplo, lanzar una bomba.
   - Lanzar una bomba se parece a atacar y se trata como un Ataque en casi todos los aspectos, salvo que está vinculado al atributo de Copas.
 
 > **Bolas Rápidas Especiales**
 >
-> Ayudar a Otro permite a los aventureros preparar golpes combinados y maniobras especiales. A veces, los monstruos muy grandes y muy poderosos tienen Iniciativas superiores a 14, por lo que es difícil acertarles con ataques normales. En esos casos, los aventureros tendrán que usar Ayudar a Otro para coordinar sus Ataques y asaltar al monstruo en equipo.
+> Ayudar a Otro permite a las aventureras preparar golpes combinados y maniobras especiales. A veces, los monstruos muy grandes y muy poderosos tienen Iniciativas superiores a 14, por lo que es difícil acertarles con ataques normales. En esos casos, las aventureras tendrán que usar Ayudar a Otro para coordinar sus Ataques y asaltar al monstruo en equipo.
 
 
 <div id="p-119"></div>
@@ -549,7 +549,7 @@ Lanza Pullas para provocar, intimidar o asustar a tu oponente e intentar que huy
 
 Si tu **valor de Pullas es mayor que la puntuación de Moral de tu oponente** (consulta el recuadro), el DJ mueve su Disposición un grado de intensidad o la cambia a una emoción contigua, según lo que se haya dicho.
 
-Por ejemplo, podrías intentar intimidar a los piratas caníbales para que huyan de la batalla (y moverlos así a una Disposición contigua, de enfado a miedo). O podrías provocar al caballero hereje para obligarlo a aceptar tu desafío (y moverlo así de desagrado a aborrecimiento).
+Por ejemplo, podrías intentar intimidar a las piratas caníbales para que huyan de la batalla (y moverlas así a una Disposición contigua, de enfado a miedo). O podrías provocar a la caballera hereje para obligarla a aceptar tu desafío (y moverla así de desagrado a aborrecimiento).
 
 El DJ puede aplicar Ventaja o Desventaja a tus Pullas en función de los gustos y las aversiones de tu oponente.
 
@@ -557,7 +557,7 @@ El DJ puede aplicar Ventaja o Desventaja a tus Pullas en función de los gustos 
 
 Usa Recitar Conjuro para entonar las palabras mágicas y lanzar un hechizo. Debes tener formación en el talento del hechizo que vas a lanzar y sostener su componente en una mano.
 
-Si tu **valor de Recitar Conjuro es mayor que la Iniciativa de tu oponente,** el hechizo surte efecto. Si tu valor de Recitar Conjuro es menor que su Iniciativa, tu oponente resiste el hechizo y no ocurre nada. En caso de empate, gana quien lanza el hechizo, a menos que el defensor tenga un escudo.
+Si tu **valor de Recitar Conjuro es mayor que la Iniciativa de tu oponente,** el hechizo surte efecto. Si tu valor de Recitar Conjuro es menor que su Iniciativa, tu oponente resiste el hechizo y no ocurre nada. En caso de empate, gana quien lanza el hechizo, a menos que la defensora tenga un escudo.
 
 #### Recuperarse
 
@@ -567,17 +567,17 @@ Algunos Efectos se deben a situaciones de las que es difícil escapar: cadenas, 
 
 > **Moral**
 >
-> La Moral sirve para llevar la cuenta de lo confiados y seguros de sí mismos que están los personajes del DJ en situaciones de tensión. Los aventureros no necesitan llevar la cuenta de una puntuación de Moral: es solo para los personajes del DJ.
+> La Moral sirve para llevar la cuenta de lo confiados y seguros de sí mismos que están los personajes del DJ en situaciones de tensión. Las aventureras no necesitan llevar la cuenta de una puntuación de Moral: es solo para los personajes del DJ.
 >
-> Durante los Desafíos, la acción de Pullas se usa para influir en la Disposición de un enemigo ([pág. 99](../06b-the-crawl-phase/#p-99)). **Tu valor de Pullas debe superar la Moral de un enemigo para lograr cambiar su Disposición.** A diferencia de la Iniciativa, la Moral no la determinan las cartas, sino la situación del momento, a criterio del DJ.
+> Durante los Desafíos, la acción de Pullas se usa para influir en la Disposición de una enemiga ([pág. 99](../06b-the-crawl-phase/#p-99)). **Tu valor de Pullas debe superar la Moral de una enemiga para lograr cambiar su Disposición.** A diferencia de la Iniciativa, la Moral no la determinan las cartas, sino la situación del momento, a criterio del DJ.
 >
-> Cuando se usan Pullas, el DJ evalúa la confianza que tiene el enemigo en ese momento para determinar su Moral. A medida que avanza la batalla, el DJ debería reevaluar la puntuación de Moral de sus personajes.
+> Cuando se usan Pullas, el DJ evalúa la confianza que tiene la enemiga en ese momento para determinar su Moral. A medida que avanza la batalla, el DJ debería reevaluar la puntuación de Moral de sus personajes.
 >
 > | Situación | Moral |
 > | --- | --- |
-> | **Totalmente confiado:** Fuerzas abrumadoras, mejor posición, ruta de escape secreta | 20 |
+> | **Totalmente confiada:** Fuerzas abrumadoras, mejor posición, ruta de escape secreta | 20 |
 > | **Neutral:** Ni en una posición ventajosa ni en una desventajosa | 18 |
-> | **Receloso:** Ensangrentado, recursos malgastados, ningún beneficio evidente en luchar | 10 |
+> | **Recelosa:** Ensangrentada, recursos malgastados, ningún beneficio evidente en luchar | 10 |
 > | **Presa del pánico:** Fuerzas aniquiladas, entre la espada y la pared, heridas graves | 8 |
 
 
@@ -626,7 +626,7 @@ La Vigilancia consiste en estar atento a una circunstancia concreta antes de act
 
 **La Vigilancia es una excepción especial dentro de la categoría de las acciones diversas.** En lugar de usar una carta de *cualquier* palo o valor, **la Vigilancia usa el mismo palo que la acción que intentas realizar.**
 
-Juega tu carta bocabajo y **elige como detonante la acción de otro personaje.** Describe qué haces y cómo lo haces. Por ejemplo, podrías esperar a que tu compañero cruce la puerta antes de bajar la tranca (una Acción Trivial), esperar a que la hechicera se haga visible antes de lanzarle una daga (Ataque) o derribar al primer enemigo que intente dejarte atrás (Forcejear).
+Juega tu carta bocabajo y **elige como detonante la acción de otro personaje.** Describe qué haces y cómo lo haces. Por ejemplo, podrías esperar a que tu compañera cruce la puerta antes de bajar la tranca (una Acción Trivial), esperar a que la hechicera se haga visible antes de lanzarle una daga (Ataque) o derribar a la primera enemiga que intente dejarte atrás (Forcejear).
 
 Cuando se produzca el detonante, dale la vuelta a esta carta para realizar la acción que habías designado.
 
