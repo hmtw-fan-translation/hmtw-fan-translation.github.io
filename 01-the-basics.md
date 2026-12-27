@@ -42,7 +42,7 @@ Se dice que un dragón de proporciones espantosas habita en el Inframundo. Los m
 
 Lo llaman Su Majestad la Sierpe. Todos los que habitan en la mazmorra de ahí abajo le deben pleitesía.
 
-Ningún aventurero ha visto a la Sierpe y ha vuelto para contarlo. Pero alguien (o algo) hay, sin duda, en el centro del gran laberinto.
+Ninguna aventurera ha visto a la Sierpe y ha vuelto para contarlo. Pero alguien (o algo) hay, sin duda, en el centro del gran laberinto.
 
 
 <div id="p-2"></div>
@@ -50,13 +50,13 @@ Ningún aventurero ha visto a la Sierpe y ha vuelto para contarlo. Pero alguien 
 
 ## Las cuatro Fases
 
-Cada aventurero tiene una misión personal ([pág. 24](../02a-the-adventurer/#p-24)) que lo empuja a las profundidades sin luz. Cuando haya cumplido su misión, podrá por fin retirarse y descansar. Hasta entonces, todo es un ciclo de descender al Inframundo y regresar a la Ciudad para reabastecerse y descansar.
+Cada aventurera tiene una misión personal ([pág. 24](../02a-the-adventurer/#p-24)) que la empuja a las profundidades sin luz. Cuando haya cumplido su misión, podrá por fin retirarse y descansar. Hasta entonces, todo es un ciclo de descender al Inframundo y regresar a la Ciudad para reabastecerse y descansar.
 
 El juego se desarrolla en cuatro fases diferenciadas, cada una con su propio estilo de juego y sus propias reglas.
 
 ### La Fase de Exploración
 
-Durante la Fase de Exploración, el gremio explora una red de mazmorras conectadas entre sí llamada el Inframundo ([pág. 85](../06a-the-crawl-phase/#p-85)). En esta fase, los aventureros ponen a prueba su ingenio y sus habilidades contra fuerzas hostiles para cumplir sus misiones. Durante la Exploración, los jugadores cargan los Vínculos con sus compañeros de gremio ([pág. 26](../02b-the-adventurer/#p-26)). En la Exploración pasarás la mayor parte del tiempo.
+Durante la Fase de Exploración, el gremio explora una red de mazmorras conectadas entre sí llamada el Inframundo ([pág. 85](../06a-the-crawl-phase/#p-85)). En esta fase, las aventureras ponen a prueba su ingenio y sus habilidades contra fuerzas hostiles para cumplir sus misiones. Durante la Exploración, los jugadores cargan los Vínculos con sus compañeras de gremio ([pág. 26](../02b-the-adventurer/#p-26)). En la Exploración pasarás la mayor parte del tiempo.
 
 ### La Fase de Desafío
 
@@ -68,7 +68,7 @@ Una Fase de Desafío tiene lugar cuando hay que centrarse en la acción paso a p
 
 ### La Fase de Campamento
 
-A medida que los viajes y las batallas los vayan desgastando, los aventureros harán un alto y usarán la Fase de Campamento ([pág. 135](../08-the-camp-phase/#p-135)). La Fase de Campamento se centra en la interpretación entre personajes, el drama y las conexiones entre los miembros del gremio. Durante esta fase, los jugadores queman Vínculos con carga para descansar y recuperarse.
+A medida que los viajes y las batallas las vayan desgastando, las aventureras harán un alto y usarán la Fase de Campamento ([pág. 135](../08-the-camp-phase/#p-135)). La Fase de Campamento se centra en la interpretación entre personajes, el drama y las conexiones entre las miembros del gremio. Durante esta fase, los jugadores queman Vínculos con carga para descansar y recuperarse.
 
 ### La Fase de Ciudad
 
@@ -160,7 +160,7 @@ Si este jugador hace un trabajo excepcionalmente bueno, el DJ puede darle un pun
 
 #### Jugadores que regresan
 
-Si alguien falta a una sesión durante la Fase de Exploración, se supone que su aventurero está más o menos a una sala de distancia, rezagado respecto al grueso del gremio. Se ha retrasado por realizar una Acción de Campamento ([pág. 137](../08-the-camp-phase/#p-137)). Cuando el jugador regresa, cuenta a la mesa qué actividad ha realizado, recibe su beneficio y se reincorpora al grupo principal. Algunas acciones (p. ej., Camaradería o Entrenar) exigen, por lógica, que otro aventurero esté «ausente» junto con el jugador que regresa; elegid solo actividades que tengan sentido en esas circunstancias.
+Si alguien falta a una sesión durante la Fase de Exploración, se supone que su aventurera está más o menos a una sala de distancia, rezagada respecto al grueso del gremio. Se ha retrasado por realizar una Acción de Campamento ([pág. 137](../08-the-camp-phase/#p-137)). Cuando el jugador regresa, cuenta a la mesa qué actividad ha realizado, recibe su beneficio y se reincorpora al grupo principal. Algunas acciones (p. ej., Camaradería o Entrenar) exigen, por lógica, que otra aventurera esté «ausente» junto con el jugador que regresa; elegid solo actividades que tengan sentido en esas circunstancias.
 
 > «Patafísica significa “más allá de la metafísica”; es la ciencia de las soluciones imaginarias que estudia las excepciones en lugar de las leyes y aspira a ofrecer soluciones imaginarias a problemas prácticos».
 >
@@ -170,11 +170,11 @@ Si alguien falta a una sesión durante la Fase de Exploración, se supone que su
 
 Una sesión de juego típica va pasando de una fase a otra. A lo largo de muchas sesiones, la partida seguirá esta secuencia:
 
-- Decidir emprender la misión de un aventurero.
+- Decidir emprender la misión de una aventurera.
 - Aventurarse por el Inframundo (Fase de Exploración).
 - Luchar contra los extraños moradores del Inframundo (Fase de Desafío).
 - Descansar lo mejor posible en las profundidades sin luz (Fase de Campamento).
-- Volver a la Ciudad, maltrechos y sangrando (Fase de Ciudad).
+- Volver a la Ciudad, maltrechas y sangrando (Fase de Ciudad).
   - Gastar la riqueza acumulada en curarse, reabastecerse de equipo y dedicarse a proyectos a largo plazo en la Ciudad.
   - Aceptar un contrato para financiar la próxima exploración ([pág. 46](../03-the-guild/#p-46)).
 - Descender de nuevo al Inframundo para continuar con la misión actual mientras se trabaja en el contrato (Fase de Exploración).
@@ -194,7 +194,7 @@ Al final de la partida, el DJ puede dedicar un rato a preguntar a los jugadores 
 
 Un juego de rol es una conversación entre el DJ y los jugadores. El DJ describe una escena y los jugadores describen lo que hacen dentro de ella. El DJ y los jugadores se hacen preguntas unos a otros para definir mejor la realidad textual que comparten.
 
-El DJ arbitra cómo afectan al mundo las acciones de los aventureros. Para ello, los DJ van armados con estas cuatro frases comodín:
+El DJ arbitra cómo afectan al mundo las acciones de las aventureras. Para ello, los DJ van armados con estas cuatro frases comodín:
 
 - «Sí, puedes hacerlo».
 - «Cuéntame más sobre lo que estás haciendo».
@@ -205,28 +205,28 @@ Estas frases (y sus variantes) son las cuatro respuestas básicas que tiene un D
 
 #### «Sí, puedes hacerlo»
 
-El jugador describe las acciones de su aventurero y el DJ se limita a describir lo que ocurre. Si no hay nada que impida al aventurero tener éxito, simplemente lo tiene.
+El jugador describe las acciones de su aventurera y el DJ se limita a describir lo que ocurre. Si no hay nada que impida a la aventurera tener éxito, simplemente lo tiene.
 
 - «No parece que la puerta esté cerrada con llave. La abres despacio y con cuidado».
 - «Claro, puedes trepar al árbol. Hay asideros de sobra».
 - «Sabes que te llevará unos minutos de trabajo duro y que harás un ruido de la hostia, pero claro que puedes usar el hacha de talar para echar abajo la puerta de madera».
 
-Los jugadores interpretan a miembros de esa casta desdichada a la que llaman «aventureros». Como tales, tienen las habilidades y capacidades que cabría suponerles por defecto a unos aventureros.
+Los jugadores interpretan a miembros de esa casta desdichada a la que llaman «aventureras». Como tales, tienen las habilidades y capacidades que cabría suponerles por defecto a unas aventureras.
 
-En la práctica, esto significa que os saltáis todas las partes de la aventura que no tienen interés. Nunca se hace una prueba del destino para ver si un aventurero sabe encender una hoguera: es un viajero competente. No os preocupéis por qué armas domina un aventurero: es un combatiente competente.
+En la práctica, esto significa que os saltáis todas las partes de la aventura que no tienen interés. Nunca se hace una prueba del destino para ver si una aventurera sabe encender una hoguera: es una viajera competente. No os preocupéis por qué armas domina una aventurera: es una combatiente competente.
 
 Incluso las tareas difíciles se pueden resolver sin una prueba del destino siempre que:
 
 1. no haya ningún riesgo interesante;
-2. el aventurero tenga tiempo de sobra;
+2. la aventurera tenga tiempo de sobra;
 3. tenga las herramientas adecuadas.
 
 Si falta uno de estos factores, es hora de pasar a una de las otras respuestas.
 
-Si las acciones de un aventurero fueran a acarrear algún tipo de penalización, el DJ debería dejarlo claro y darle a elegir.
+Si las acciones de una aventurera fueran a acarrear algún tipo de penalización, el DJ debería dejarlo claro y darle a elegir.
 
-- Si las acciones de un aventurero fueran a llevar mucho tiempo, el DJ debería dejarlo claro. Si el jugador decide emplear ese tiempo, el DJ roba en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)) para representar el paso del tiempo, de forma similar a las reglas de «Avanzar con cuidado» de la [página 91](../06a-the-crawl-phase/#p-91). Roba de los Arcanos Mayores: **las antorchas flaquean** con un resultado de I-V.
-- Si las acciones de un aventurero fueran a hacer mucho ruido, el DJ debería informar de ello. Si el jugador decide arriesgarse a hacer ruido, el DJ roba en la tabla de la Trituradora para representar a un depredador interesado que investiga el alboroto, de forma similar a las reglas de «Ruidos fuertes» de la [página 91](../06a-the-crawl-phase/#p-91). El DJ roba de los Arcanos Mayores: se produce un **encuentro aleatorio** con un resultado de XV-XX.
+- Si las acciones de una aventurera fueran a llevar mucho tiempo, el DJ debería dejarlo claro. Si el jugador decide emplear ese tiempo, el DJ roba en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)) para representar el paso del tiempo, de forma similar a las reglas de «Avanzar con cuidado» de la [página 91](../06a-the-crawl-phase/#p-91). Roba de los Arcanos Mayores: **las antorchas flaquean** con un resultado de I-V.
+- Si las acciones de una aventurera fueran a hacer mucho ruido, el DJ debería informar de ello. Si el jugador decide arriesgarse a hacer ruido, el DJ roba en la tabla de la Trituradora para representar a un depredador interesado que investiga el alboroto, de forma similar a las reglas de «Ruidos fuertes» de la [página 91](../06a-the-crawl-phase/#p-91). El DJ roba de los Arcanos Mayores: se produce un **encuentro aleatorio** con un resultado de XV-XX.
 
 #### «Cuéntame más sobre lo que estás haciendo»
 
@@ -253,7 +253,7 @@ Cuando una acción está cargada de peligro o su desenlace es incierto, es hora 
 Las pruebas del destino deberían ser relativamente escasas y relativamente tensas. No pidas pruebas del destino para acciones intrascendentes, solo cuando haya algo importante en juego.
 
 - «La puerta está cerrada con llave. Si tienes ganzúas, puedes hacer una prueba de Pentáculos para intentar forzar la cerradura».
-- «Vale, agarras el rastrillo antes de que caiga de golpe. Haces fuerza para sostenerlo mientras rechinan los engranajes del mecanismo. Venga, haz una prueba de Espadas para ver si puedes aguantarlo mientras tus compañeros pasan por debajo a rastras».
+- «Vale, agarras el rastrillo antes de que caiga de golpe. Haces fuerza para sostenerlo mientras rechinan los engranajes del mecanismo. Venga, haz una prueba de Espadas para ver si puedes aguantarlo mientras tus compañeras pasan por debajo a rastras».
 
 #### «No, no puedes hacerlo»
 
@@ -264,7 +264,7 @@ A veces, las acciones no son posibles o fallan automáticamente según la lógic
 
 > **La Fase de Desafío**
 >
-> Conviene señalar que las reglas de la Fase de Desafío son más acotadas que el carácter libre del juego normal. Las Acciones de Desafío y la mano de cartas del jugador suelen determinar lo que un aventurero puede y no puede hacer. El DJ sigue arbitrando lo que los jugadores intentan hacer cuando hay ambigüedad:
+> Conviene señalar que las reglas de la Fase de Desafío son más acotadas que el carácter libre del juego normal. Las Acciones de Desafío y la mano de cartas del jugador suelen determinar lo que una aventurera puede y no puede hacer. El DJ sigue arbitrando lo que los jugadores intentan hacer cuando hay ambigüedad:
 >
 > *«Ah, ¿intentas pasar pegado al limo mientras avanza chapoteando por el pasillo? Pues la verdad es que no hay espacio para Eludirlo: ocupa todo el corredor. ¿Quieres hacer otra cosa?».*
 
@@ -314,9 +314,9 @@ Hay dos pilas de descartes: una para los Arcanos Menores y otra para los Arcanos
 
 ## Pruebas del destino
 
-Cuando el resultado de la acción de un aventurero en la narración del juego es incierto, el DJ pide una **prueba del destino**.
+Cuando el resultado de la acción de una aventurera en la narración del juego es incierto, el DJ pide una **prueba del destino**.
 
-Los aventureros tienen cuatro **atributos**, con una puntuación de 1-4. Cada uno representa una «manera» de abordar los problemas y dice mucho de *cómo* consigue un aventurero sus objetivos.
+Las aventureras tienen cuatro **atributos**, con una puntuación de 1-4. Cada uno representa una «manera» de abordar los problemas y dice mucho de *cómo* consigue una aventurera sus objetivos.
 
 El DJ determina qué atributo es el más relevante para el resultado de la prueba. Para ello, le hace preguntas al jugador hasta averiguar cómo intenta exactamente llevar a cabo la acción. La descripción del jugador indicará qué atributo se pone a prueba.
 
@@ -325,7 +325,7 @@ El DJ determina qué atributo es el más relevante para el resultado de la prueb
 - **Espadas:** Espadas representa la fuerza y la habilidad con las armas. Haz una prueba de Espadas para doblar los barrotes de tu celda o volcar una pesada estantería sobre un goblin desprevenido.
 - **Pentáculos:** Pentáculos representa la rapidez y la astucia. Haz una prueba de Pentáculos para pasar a hurtadillas junto a un caballero de la muerte o meterte en la bolsa la caracola de la bruja del mar sin que se dé cuenta.
 - **Copas:** Copas representa la sabiduría y la formación. Haz una prueba de Copas para activar un antiguo mecanismo de relojería o lograr con paciencia que un lobo invernal salvaje acepte la carne que le ofreces en la mano.
-- **Bastos:** Bastos representa la fuerza de voluntad y el carisma. Haz una prueba de Bastos para convencer a un crítico de arte de que tu compañero petrificado es en realidad arte de vanguardia o sobreponerte a la mirada dominadora de un vampiro.
+- **Bastos:** Bastos representa la fuerza de voluntad y el carisma. Haz una prueba de Bastos para convencer a una crítica de arte de que tu compañera petrificada es en realidad arte de vanguardia o sobreponerte a la mirada dominadora de un vampiro.
 
 Si el jugador describe que actúa con sigilo o rapidez, el DJ pedirá una prueba de Pentáculos; si describe que actúa con misticismo o elocuencia, el DJ pedirá una prueba de Bastos, y así sucesivamente.
 
@@ -333,22 +333,22 @@ Para hacer una prueba del destino, el jugador roba una carta de Arcanos Menores 
 
 ### Ejemplo
 
-- Haces una prueba de Pentáculos y robas un IV de Pentáculos. La puntuación de Pentáculos de tu aventurero es 2. Tu valor total es 6.
-- Haces una prueba de Pentáculos y robas un Caballo de Bastos. La puntuación de Pentáculos de tu aventurero es 2 y un Caballo tiene un valor de 12. Tu valor total es 14.
+- Haces una prueba de Pentáculos y robas un IV de Pentáculos. La puntuación de Pentáculos de tu aventurera es 2. Tu valor total es 6.
+- Haces una prueba de Pentáculos y robas un Caballo de Bastos. La puntuación de Pentáculos de tu aventurera es 2 y un Caballo tiene un valor de 12. Tu valor total es 14.
 
 Una prueba del destino tiene cuatro resultados posibles.
 
 ### Éxito
 
-Si el valor total es **14+**, el resultado es un **éxito**. El DJ describe cómo logra el aventurero el objetivo que ha declarado.
+Si el valor total es **14+**, el resultado es un **éxito**. El DJ describe cómo logra la aventurera el objetivo que ha declarado.
 
 ### Fallo
 
-Si el valor total es **13 o menos**, el resultado es un **fallo**. El DJ describe cómo falla el aventurero y le pregunta qué quiere hacer a continuación.
+Si el valor total es **13 o menos**, el resultado es un **fallo**. El DJ describe cómo falla la aventurera y le pregunta qué quiere hacer a continuación.
 
 ### Gran éxito
 
-Si el valor total es **14+** *y* el jugador sacó el palo que se ponía a prueba en el robo inicial (no al tentar al destino ni por otra vía), el resultado es un **gran éxito**. El aventurero no solo tiene éxito, sino que lo tiene a lo grande, muy por encima de lo que se esperaba.
+Si el valor total es **14+** *y* el jugador sacó el palo que se ponía a prueba en el robo inicial (no al tentar al destino ni por otra vía), el resultado es un **gran éxito**. La aventurera no solo tiene éxito, sino que lo tiene a lo grande, muy por encima de lo que se esperaba.
 
 El DJ debería invitar al jugador a recrearse en lo *impresionante*, lo *fácil*, lo *rápido* o lo *minucioso* que ha sido su éxito.
 
@@ -372,9 +372,9 @@ Si el resultado de la prueba es un fallo, el jugador puede optar por **tentar al
 
 Cuando tientas al destino y obtienes un gran fallo, no solo no consigues lo que te proponías, sino que empeoras aún más las cosas.
 
-En la narración, un gran fallo crea nuevos obstáculos que superar o entorpece gravemente el avance de los aventureros. Por ejemplo, si un ladrón obtiene un gran fallo mientras fuerza una cerradura, el ruido de la ganzúa rota al atascarse en la puerta alerta a un guardia que pasaba por allí, que pilla al ladrón con las manos en la masa. O, si un templario sufre un gran fallo cuando intenta intimidar al ogro, el ogro monta en cólera y le suelta un puñetazo a traición al templario en un ataque sorpresa.
+En la narración, un gran fallo crea nuevos obstáculos que superar o entorpece gravemente el avance de las aventureras. Por ejemplo, si una ladrona obtiene un gran fallo mientras fuerza una cerradura, el ruido de la ganzúa rota al atascarse en la puerta alerta a una guardia que pasaba por allí, que pilla a la ladrona con las manos en la masa. O, si una templaria sufre un gran fallo cuando intenta intimidar al ogro, el ogro monta en cólera y le suelta un puñetazo a traición a la templaria en un ataque sorpresa.
 
-Además, un gran fallo impone una penalización mecánica al aventurero que ha fallado. Si la situación es peligrosa, el DJ puede infligirle una Herida al aventurero. Si, para empezar, la situación no pone en peligro su vida, puede ser más apropiado un efecto que represente frustración, pena, locura, esfuerzo o algún otro estado emocional. Por ejemplo, el DJ podría decir que el aventurero queda Agotado hasta su próxima acampada (sufre el efecto Agotar) porque se ha esforzado demasiado.
+Además, un gran fallo impone una penalización mecánica a la aventurera que ha fallado. Si la situación es peligrosa, el DJ puede infligirle una Herida a la aventurera. Si, para empezar, la situación no pone en peligro su vida, puede ser más apropiado un efecto que represente frustración, pena, locura, esfuerzo o algún otro estado emocional. Por ejemplo, el DJ podría decir que la aventurera queda Agotada hasta su próxima acampada (sufre el efecto Agotar) porque se ha esforzado demasiado.
 
 #### Tentar al destino con el Loco
 
@@ -415,9 +415,9 @@ Cuando se robe el Loco, recordad barajar tanto el mazo de Arcanos Menores como e
 
 A veces, las circunstancias pueden influir de forma positiva o negativa en una prueba del destino.
 
-Cuando hay factores beneficiosos que ayudarían a un aventurero, se dice que tiene **Ventaja**. La Ventaja otorga +3 al valor total en una prueba del destino.
+Cuando hay factores beneficiosos que ayudarían a una aventurera, se dice que tiene **Ventaja**. La Ventaja otorga +3 al valor total en una prueba del destino.
 
-Cuando hay factores negativos que estorbarían a un aventurero, este tiene **Desventaja**. La Desventaja resta –3 al valor total en una prueba del destino.
+Cuando hay factores negativos que estorbarían a una aventurera, esta tiene **Desventaja**. La Desventaja resta –3 al valor total en una prueba del destino.
 
 La Ventaja y la Desventaja no son acumulativas. No se aplican ajustes adicionales por tener varios factores útiles o perjudiciales. Por ejemplo, si tienes varios factores favorables, anota simplemente que tienes Ventaja y suma +3.
 
@@ -429,17 +429,17 @@ Si uno de tus **Temas** guarda una relación significativa con la prueba del des
 
 #### Determinación
 
-La Determinación representa la fortaleza de un aventurero mientras persigue sus misiones, una fortaleza que mengua a medida que te adentras más y más en el Inframundo. Puedes elegir gastar un punto de **Determinación** *antes* de una prueba del destino para obtener Ventaja en esa prueba. Consulta «Determinación» en la [página 32](../02b-the-adventurer/#p-32) para más información.
+La Determinación representa la fortaleza de una aventurera mientras persigue sus misiones, una fortaleza que mengua a medida que te adentras más y más en el Inframundo. Puedes elegir gastar un punto de **Determinación** *antes* de una prueba del destino para obtener Ventaja en esa prueba. Consulta «Determinación» en la [página 32](../02b-the-adventurer/#p-32) para más información.
 
 #### Ayudar a otros
 
-Se suele dar por hecho que los aventureros cubren distintos huecos y asumen funciones diferentes durante la Exploración. Uno es el batidor y siempre se encarga del reconocimiento, otro suele ser el vigía del grupo y otro siempre va recogiendo hierbas. En estos casos, el aventurero más indicado para la tarea hace la prueba del destino y ya está. A veces, sin embargo, los jugadores tendrán la oportunidad de colaborar en una prueba del destino.
+Se suele dar por hecho que las aventureras cubren distintos huecos y asumen funciones diferentes durante la Exploración. Una hace de avanzadilla y siempre se encarga del reconocimiento, otra suele ser la vigía del grupo y otra siempre va recogiendo hierbas. En estos casos, la aventurera más indicada para la tarea hace la prueba del destino y ya está. A veces, sin embargo, los jugadores tendrán la oportunidad de colaborar en una prueba del destino.
 
 Si dos jugadores pueden colaborar de forma significativa, el jugador activo obtiene Ventaja (+3) en la prueba del destino.
 
-Meter a más gente en el asunto no tiene por qué ayudar. Normalmente lo mejor es que el aventurero más capacitado vaya en cabeza y que lo ayude la persona que más interés tenga en echar una mano.
+Meter a más gente en el asunto no tiene por qué ayudar. Normalmente lo mejor es que la aventurera más capacitada vaya en cabeza y que la ayude la persona que más interés tenga en echar una mano.
 
-La pega de ayudar a otro es que las consecuencias de la prueba afectan a los dos aventureros que participan. Si la prueba del destino tiene éxito, ambos tienen éxito. Si la prueba falla, ambos aventureros fallan. Con todo, es importante señalar que es el jugador que va en cabeza y que de verdad roba quien decide si tienta al destino o no. En el caso de los grandes fallos, ambos aventureros se ven afectados por igual.
+La pega de ayudar a otra es que las consecuencias de la prueba afectan a las dos aventureras que participan. Si la prueba del destino tiene éxito, ambas tienen éxito. Si la prueba falla, ambas aventureras fallan. Con todo, es importante señalar que es el jugador que va en cabeza y que de verdad roba quien decide si tienta al destino o no. En el caso de los grandes fallos, ambas aventureras se ven afectadas por igual.
 
 #### Ejemplo de prueba del destino con Ventaja
 
@@ -475,24 +475,24 @@ La pega de ayudar a otro es que las consecuencias de la prueba afectan a los dos
 
 ### Atado por el destino
 
-Tanto si tienes éxito como si fallas, tus resultados quedan **atados por el destino**. No puedes repetir la misma prueba a menos que las circunstancias cambien de forma significativa. Si no consigues forzar una cerradura, esa cerradura supera las capacidades de tu aventurero. Si no consigues escalar un muro, ese muro es imposible de escalar.
+Tanto si tienes éxito como si fallas, tus resultados quedan **atados por el destino**. No puedes repetir la misma prueba a menos que las circunstancias cambien de forma significativa. Si no consigues forzar una cerradura, esa cerradura supera las capacidades de tu aventurera. Si no consigues escalar un muro, ese muro es imposible de escalar.
 
-Pero a lo mejor el guerrero de la compañía puede echar la puerta abajo. Y a lo mejor el hechicero tiene una capa mágica que te permite pasar volando por encima del muro. Si fallas en la prueba, tendrás que encontrar otra forma de superar el obstáculo.
+Pero a lo mejor la guerrera de la compañía puede echar la puerta abajo. Y a lo mejor la hechicera tiene una capa mágica que te permite pasar volando por encima del muro. Si fallas en la prueba, tendrás que encontrar otra forma de superar el obstáculo.
 
 También puedes volver a intentar una prueba si las circunstancias cambian de forma significativa. Un cambio significativo suele suponer nuevas ideas, nuevas herramientas o un nuevo giro en una situación ya conocida.
 
-Como *Su Majestad la Sierpe* es un juego fundamentalmente colaborativo, los demás miembros del gremio también están atados por el destino. Si una persona intenta algo y falla, queda establecido que no es factible hacerlo por el momento. No vale que cada miembro del gremio lo vaya intentando uno detrás de otro hasta que alguien tenga éxito. Sin embargo, otros miembros del gremio pueden probar métodos alternativos para sortear el obstáculo.
+Como *Su Majestad la Sierpe* es un juego fundamentalmente colaborativo, las demás miembros del gremio también están atadas por el destino. Si una persona intenta algo y falla, queda establecido que no es factible hacerlo por el momento. No vale que cada miembro del gremio lo vaya intentando una detrás de otra hasta que alguien tenga éxito. Sin embargo, otras miembros del gremio pueden probar métodos alternativos para sortear el obstáculo.
 
-Es importante señalar que el DJ también está atado por el destino. El DJ no puede pedir un montón de pruebas frívolas para ver si un aventurero logra realizar una única tarea. Cuantas más veces se vuelva a intentar una prueba superada, más posibilidades de fallar tiene el jugador. El DJ solo puede pedir pruebas repetidas cuando la situación cambie de forma significativa.
+Es importante señalar que el DJ también está atado por el destino. El DJ no puede pedir un montón de pruebas frívolas para ver si una aventurera logra realizar una única tarea. Cuantas más veces se vuelva a intentar una prueba superada, más posibilidades de fallar tiene el jugador. El DJ solo puede pedir pruebas repetidas cuando la situación cambie de forma significativa.
 
 ### Pruebas de grupo
 
-Ante desafíos concretos, lo mejor es que un aventurero sea audaz y haga una prueba del destino. Hay veces, sin embargo, en las que todo el gremio debe hacer una prueba del destino en conjunto. Por ejemplo, cuando todo el gremio debe colarse en la Torre Gnóstica para robar un artefacto o debe interpretar a la perfección la Operetta d’Serpentis para el director del Teatro de la Ópera de las Sonrisas Rotas. En esos casos, el DJ pide una prueba de grupo.
+Ante desafíos concretos, lo mejor es que una aventurera sea audaz y haga una prueba del destino. Hay veces, sin embargo, en las que todo el gremio debe hacer una prueba del destino en conjunto. Por ejemplo, cuando todo el gremio debe colarse en la Torre Gnóstica para robar un artefacto o debe interpretar a la perfección la Operetta d’Serpentis para la directora del Teatro de la Ópera de las Sonrisas Rotas. En esos casos, el DJ pide una prueba de grupo.
 
-Las pruebas de grupo se resuelven con las pruebas del destino de dos aventureros: el más cualificado y el menos cualificado. Si parece que hay empates, habladlo para decidir quiénes deben hacer las pruebas.
+Las pruebas de grupo se resuelven con las pruebas del destino de dos aventureras: la más cualificada y la menos cualificada. Si parece que hay empates, habladlo para decidir quiénes deben hacer las pruebas.
 
-- Si uno de los aventureros tiene éxito en una prueba del destino, aporta **1 acierto** a la prueba de grupo. Si obtiene un gran éxito, aporta **2 aciertos**.
-- Si uno de los aventureros falla en una prueba del destino, no aporta **ningún acierto** a la prueba de grupo. Si sufre un gran fallo, resta **-1 acierto**.
+- Si una de las aventureras tiene éxito en una prueba del destino, aporta **1 acierto** a la prueba de grupo. Si obtiene un gran éxito, aporta **2 aciertos**.
+- Si una de las aventureras falla en una prueba del destino, no aporta **ningún acierto** a la prueba de grupo. Si sufre un gran fallo, resta **-1 acierto**.
 
 El DJ suma la cantidad de aciertos para determinar el éxito de la prueba de grupo.
 
@@ -549,7 +549,7 @@ Las criaturas Controladas obedecen la orden que se les da. En cuanto se cumple l
 
 ### Maldición
 
-Maldición es un término genérico para «algo malo», a criterio del DJ. ¿Una medusa te ha convertido en piedra? ¿Te has fusionado con un miembro del grupo? ¿Te has transformado en un bebé? Todo eso son Maldiciones. El DJ te dirá lo que significa.
+Maldición es un término genérico para «algo malo», a criterio del DJ. ¿Una medusa te ha convertido en piedra? ¿Te has fusionado con una miembro del grupo? ¿Te has transformado en un bebé? Todo eso son Maldiciones. El DJ te dirá lo que significa.
 
 ### Ensordecer
 
@@ -564,7 +564,7 @@ Los objetos Destruidos están rotos y no se pueden usar.
 Las criaturas Desarmadas sueltan un objeto que tengan en la mano, a su elección.
 
 - Durante los Desafíos, hace falta una acción de Recuperarse para recoger un objeto caído.
-- Si un aventurero no lleva ni arma cuerpo a cuerpo ni escudo, todos los ataques contra él obtienen Ventaja.
+- Si una aventurera no lleva ni arma cuerpo a cuerpo ni escudo, todos los ataques contra ella obtienen Ventaja.
 
 ### Desplazar
 
@@ -610,7 +610,7 @@ Cuando un objeto sufre un ataque que compromete su durabilidad, recibe una Muesc
 Las criaturas Inmovilizadas no pueden moverse del punto en el que están.
 
 - No pueden Eludir, Correr, Esquivar ni Moverse.
-- Cualquiera que esté trabado con una criatura Inmovilizada se destraba de inmediato ([pág. 109](../07a-the-challenge-phase/#p-109)).
+- Cualquiera que esté trabada con una criatura Inmovilizada se destraba de inmediato ([pág. 109](../07a-the-challenge-phase/#p-109)).
 
 ### Velar
 
@@ -637,11 +637,11 @@ Las criaturas Derribadas caen y quedan tumbadas.
 - Las criaturas tumbadas no pueden Eludir, Moverse ni Correr.
 - Los ataques cuerpo a cuerpo contra objetivos tumbados tienen Ventaja.
 - Los ataques a distancia contra objetivos tumbados tienen Desventaja.
-- Cualquiera que esté trabado con una criatura Derribada se destraba de inmediato ([pág. 109](../07a-the-challenge-phase/#p-109)).
+- Cualquiera que esté trabada con una criatura Derribada se destraba de inmediato ([pág. 109](../07a-the-challenge-phase/#p-109)).
 
 > **No solo para los Desafíos**
 >
-> Muchos efectos tienen consecuencias importantes durante los Desafíos. Sin embargo, los efectos no son reglas «solo para el combate». Por ejemplo, fuera de un Desafío, una trampa con el efecto Desplazar puede arrojar a un aventurero a un foso con pinchos. Si ese aventurero sobrevive, un hechicero puede lanzar Ráfaga de Viento para aplicar el efecto Desplazar y sacarlo de allí. El DJ decide cómo se resuelven los efectos durante el transcurso normal de la partida.
+> Muchos efectos tienen consecuencias importantes durante los Desafíos. Sin embargo, los efectos no son reglas «solo para el combate». Por ejemplo, fuera de un Desafío, una trampa con el efecto Desplazar puede arrojar a una aventurera a un foso con pinchos. Si esa aventurera sobrevive, una hechicera puede lanzar Ráfaga de Viento para aplicar el efecto Desplazar y sacarla de allí. El DJ decide cómo se resuelven los efectos durante el transcurso normal de la partida.
 >
 > El DJ y los jugadores interpretan el aspecto narrativo de cómo interactúan los efectos con el mundo. Por ejemplo, un dardo untado con un veneno somnífero y un golpe en la nuca pueden Noquear al objetivo por igual; sin embargo, quizá baste con zarandear a la persona dormida para despertarla, mientras que la que ha recibido el golpe en la cabeza necesitaría atención médica.
 
