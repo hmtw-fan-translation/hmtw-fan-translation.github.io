@@ -1,0 +1,9 @@
+.main-content {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+// A link to a page of the book must not stop below the header on a phone.
+.main-content [id^="p-"] {
+  scroll-margin-top: 4rem;
+}

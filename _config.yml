@@ -1,0 +1,13 @@
+# tools/build_site.py adds the title and the address from book.toml.
+theme: just-the-docs
+lang: es
+color_scheme: dark
+search_enabled: true
+search:
+  heading_level: 3
+kramdown:
+  toc_levels: 2..3
+exclude: [Gemfile, Gemfile.lock, vendor]
+
+title: "Su Majestad la Sierpe"
+url: "https://hmtw-fan-translation.github.io"
