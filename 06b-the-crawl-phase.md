@@ -24,19 +24,19 @@ Borrador
 
 ## Estrés
 
-La vida de aventurera es dura e incómoda. Cuando pases por una experiencia traumática o sufras penalidades físicas, marca el estado **Estresada**. En resumen: si estás tiritando, hambrienta o aterrorizada, estás Estresada.
+La vida de aventurero es dura e incómoda. Cuando pases por una experiencia traumática o sufras penalidades físicas, marca el estado **Estresado**. En resumen: si estás tiritando, hambrienta o aterrorizada, estás Estresada.
 
-Estar Estresada no tiene efectos negativos inmediatos, pero hace más penosa la recuperación durante la Fase de Campamento. ***Tienes que* eliminar Estresada antes de curar cualquier otro estado.**
+Estar Estresado no tiene efectos negativos inmediatos, pero hace más penosa la recuperación durante la Fase de Campamento. ***Tienes que* eliminar Estresado antes de curar cualquier otro estado.**
 
-La DJ tiene la última palabra sobre lo que provoca Estrés y lo que no. En general, estar Estresada es menos grave que sufrir un daño físico de verdad, pero deja a tu aventurera enfadada, débil, dolorida o hundida.
+La DJ tiene la última palabra sobre lo que provoca Estrés y lo que no. En general, estar Estresado es menos grave que sufrir un daño físico de verdad, pero deja a tu aventurero enfadado, débil, dolorido o hundido.
 
 **Ejemplos de factores de estrés:** exponerse a condiciones extremas sin el equipo adecuado; monstruos que infunden un terror mágico, como los liches o los dragones; autolesionarse; tareas extremadamente rutinarias, aburridas y repetitivas; el aislamiento social prolongado; presenciar una tortura; etc.
 
 ## Durabilidad de los objetos
 
-La vida de aventurera castiga tanto tu cuerpo como tu equipo. En una aventura, los objetos pueden acabar con Muescas o Destruidos ([pág. 12](../01-the-basics/#p-12)).
+La vida de aventurero castiga tanto tu cuerpo como tu equipo. En una aventura, los objetos pueden acabar con Muescas o Destruidos ([pág. 12](../01-the-basics/#p-12)).
 
-Los peligros del entorno pueden dañar los objetos. Por ejemplo, una trampa que lanza un chorro de fuego podría causar una Muesca a cualquier objeto inflamable que lleves en el cinturón. Los objetos también pueden dañarse como consecuencia de tus acciones. Por ejemplo, si le echas la red encima a una mantícora que embiste, para que tu compañera pueda escapar, la mantícora hace trizas la red. La DJ decide cuándo se dañan los objetos.
+Los peligros del entorno pueden dañar los objetos. Por ejemplo, una trampa que lanza un chorro de fuego podría causar una Muesca a cualquier objeto inflamable que lleves en el cinturón. Los objetos también pueden dañarse como consecuencia de tus acciones. Por ejemplo, si le echas la red encima a una mantícora que embiste, para que tu compañero pueda escapar, la mantícora hace trizas la red. La DJ decide cuándo se dañan los objetos.
 
 Los objetos Frágiles quedan Destruidos tras 1 Muesca. Los objetos pensados para durar quedan Destruidos tras 2 Muescas. Los objetos de acero templado quedan Destruidos tras 3 Muescas.
 
@@ -53,11 +53,11 @@ Siempre que caigas, puedes hacer una prueba de Pentáculos.
 
 > **La lógica del Estrés**
 >
-> ¿Has tenido alguna vez en la mesa a una jugadora empeñada en que su personaje se pasaría doce horas tan feliz, sentada en una sala de una mazmorra, contando monedas hasta dar con la que estaba maldita? ¿O en que su personaje saltaría a una cloaca abierta para buscar la daga que se le acaba de caer? ¿Y esa misma amiga ha rechazado alguna vez una porción de pizza porque llevaba piña?
+> ¿Has tenido alguna vez en la mesa a una jugadora empeñada en que su personaje se pasaría doce horas tan feliz, sentado en una sala de una mazmorra, contando monedas hasta dar con la que estaba maldita? ¿O en que su personaje saltaría a una cloaca abierta para buscar la daga que se le acaba de caer? ¿Y esa misma amiga ha rechazado alguna vez una porción de pizza porque llevaba piña?
 >
-> El estado Estresada cumple dos funciones. Primero, representa el trauma de la experiencia humana en el Inframundo mítico. Segundo, desincentiva las decisiones que rozan el límite de lo que un ser humano puede tolerar, pero que no tienen ningún otro peso mecánico.
+> El estado Estresado cumple dos funciones. Primero, representa el trauma de la experiencia humana en el Inframundo mítico. Segundo, desincentiva las decisiones que rozan el límite de lo que un ser humano puede tolerar, pero que no tienen ningún otro peso mecánico.
 >
-> Si una jugadora quiere que su aventurera vadee el río helado, adelante. Sin embargo, algo así pasaría factura al cuerpo. Por eso, la DJ debería advertir a la jugadora de que, si lo hace, su aventurera quedará Estresada.
+> Si una jugadora quiere que su aventurero vadee el río helado, adelante. Sin embargo, algo así pasaría factura al cuerpo. Por eso, la DJ debería advertir a la jugadora de que, si lo hace, su aventurero quedará Estresado.
 >
 > **Reparar objetos**
 >
@@ -110,7 +110,7 @@ Las dolencias avanzan a la siguiente etapa al final de cada Fase de Campamento, 
 #### En resumen
 
 - Tu dolencia empieza en la etapa 1.
-- Durante la Fase de Exploración, tienes la oportunidad de buscar objetos curativos o cirujanas que te ayuden a recuperarte durante la Fase de Campamento.
+- Durante la Fase de Exploración, tienes la oportunidad de buscar objetos curativos o cirujanos que te ayuden a recuperarte durante la Fase de Campamento.
 - Durante el paso 1 de tu siguiente Fase de Campamento, puedes Descansar y Recuperarte y quemar cargas para intentar recuperarte de la dolencia. Estas cargas pueden venir de Vínculos con carga o de objetos beneficiosos para la salud. Se destinan a curar primero la última etapa (las secciones del reloj de la dolencia se rellenan de negro en sentido contrario a las agujas del reloj).
 - Al final de la Fase de Campamento, tu dolencia avanza una etapa (en el sentido de las agujas del reloj en el reloj de la dolencia). Si la etapa siguiente ya está curada, te quedas en la etapa actual de la dolencia.
 - Si curas la etapa en la que ya estás, tu dolencia retrocede una etapa.
@@ -155,7 +155,7 @@ Requiere 1 carga para calmarte y volver a la etapa 1.
 
 #### Loto fantasma
 
-Las semillas del loto fantasma reescriben las conexiones del cerebro de quien lo consume. La sensación es increíblemente adictiva. Las consumidoras habituales del loto (llamadas lotófagas) se vuelven muy extrañas, como de otro mundo: les cambia la personalidad, se les distorsionan los recuerdos y les cuesta distinguir entre la vigilia y los sueños.
+Las semillas del loto fantasma reescriben las conexiones del cerebro de quien lo consume. La sensación es increíblemente adictiva. Los consumidores habituales del loto (llamados lotófagos) se vuelven muy extraños, como de otro mundo: les cambia la personalidad, se les distorsionan los recuerdos y les cuesta distinguir entre la vigilia y los sueños.
 
 **Etapa 1:** Sientes euforia. Este efecto anula cualquier efecto que te dificulte dormir.
 
@@ -165,7 +165,7 @@ Requiere 1 PX para recuperarse de la etapa 1. Por lo demás, no hacen falta carg
 
 Requiere 2 cargas para curarse.
 
-**Etapa 3:** Te pierdes en una ensoñación. Reescribe uno de los descriptores de tus Temas. Por ejemplo, si tienes el Tema «Espadachina Seductora», sustituye «Seductora» por otra palabra (p. ej., Ambiciosa, Atolondrada, Somnolienta, Sádica, etc.).
+**Etapa 3:** Te pierdes en una ensoñación. Reescribe uno de los descriptores de tus Temas. Por ejemplo, si tienes el Tema «Espadachín Seductor», sustituye «Seductor» por otra palabra (p. ej., Ambicioso, Atolondrado, Somnoliento, Sádico, etc.).
 
 Requiere 1 carga para curarse.
 
@@ -189,7 +189,7 @@ Requiere 2 cargas para curarse.
 
 ## Encuentros sociales y Disposición
 
-En el Inframundo te encontrarás con los extravagantes moradores de las mazmorras y con las aventureras que hacen todo lo posible por matarlos (o por matarte a ti).
+En el Inframundo te encontrarás con los extravagantes moradores de las mazmorras y con los aventureros que hacen todo lo posible por matarlos (o por matarte a ti).
 
 Interpretar a los personajes con los que te encuentras es una de las muchas tareas de la DJ. Para ello cuenta con unas pautas de interpretación llamadas Disposición. En la página 180 hay consejos para que la DJ cree personajes con personalidades interesantes y dirija encuentros sociales.
 
@@ -279,11 +279,11 @@ La tristeza es un dolor emocional asociado a la pérdida, la desesperación, la 
 
 #### Aburrimiento | Desagrado | Aborrecimiento
 
-El asco es una reacción ante algo ofensivo, repulsivo o desagradable. Esta repugnancia suele ser fruto de una transgresión de las normas de higiene o de los códigos morales. Es una Disposición inicial común en las criaturas potencialmente antagónicas con las que te encuentras. Recuerda que la vida de aventurera es un oficio sucio, muy sucio.
+El asco es una reacción ante algo ofensivo, repulsivo o desagradable. Esta repugnancia suele ser fruto de una transgresión de las normas de higiene o de los códigos morales. Es una Disposición inicial común en las criaturas potencialmente antagónicas con las que te encuentras. Recuerda que la vida de aventurero es un oficio sucio, muy sucio.
 
 **Sinónimos:** reprobadora, repugnada, criticona, escandalizada, asqueada, horrorizada, reticente
 
-**En un Desafío:** Las criaturas llenas de aborrecimiento se deleitan en la violencia contra los objetivos de su desagrado. El deseo principal de la criatura es causar daño o dolor. Este daño podría centrarse en un tipo de criatura en particular (una cazadora de brujas que persigue a una bruja), o quizá sea más general (el desdén de un vampiro por toda vida mortal).
+**En un Desafío:** Las criaturas llenas de aborrecimiento se deleitan en la violencia contra los objetivos de su desagrado. El deseo principal de la criatura es causar daño o dolor. Este daño podría centrarse en un tipo de criatura en particular (un cazador de brujas que persigue a un brujo), o quizá sea más general (el desdén de un vampiro por toda vida mortal).
 
 
 <div id="p-102"></div>
@@ -299,7 +299,7 @@ El miedo es una respuesta emocional ante lo que se percibe como un peligro o una
 
 #### Distracción | Sorpresa | Asombro
 
-Cuando hay un desajuste entre las expectativas y la realidad, una criatura reacciona con sorpresa. La sorpresa puede aparecer cuando el gremio interactúa con la sociedad más «normal» de la Ciudad: no todo el mundo está acostumbrado a la vida de aventurera. También puede darse durante encuentros confusos o desconcertantes en el Inframundo.
+Cuando hay un desajuste entre las expectativas y la realidad, una criatura reacciona con sorpresa. La sorpresa puede aparecer cuando el gremio interactúa con la sociedad más «normal» de la Ciudad: no todo el mundo está acostumbrado a la vida de aventurero. También puede darse durante encuentros confusos o desconcertantes en el Inframundo.
 
 **Sinónimos:** sobresaltada, confundida, maravillada, conmocionada, consternada, perpleja, emocionada
 
@@ -311,7 +311,7 @@ Cuando sus necesidades están cubiertas, las criaturas sienten alegría o felici
 
 **Sinónimos:** feliz, tranquila, cariñosa, excitada, orgullosa, agradecida, poderosa, respetada
 
-**En un Desafío:** Las criaturas alegres no suelen tener ganas de meterse en un conflicto. Sin embargo, si la situación lo exige, podrían ponerse chulas o pasarse de atrevidas y tomarse el combate como un juego. Las criaturas que se ponen chulas podrían jugar con las aventureras, provocarlas o burlarse de ellas durante la batalla.
+**En un Desafío:** Las criaturas alegres no suelen tener ganas de meterse en un conflicto. Sin embargo, si la situación lo exige, podrían ponerse chulas o pasarse de atrevidas y tomarse el combate como un juego. Las criaturas que se ponen chulas podrían jugar con los aventureros, provocarlos o burlarse de ellos durante la batalla.
 
 
 <div id="p-103"></div>
@@ -323,7 +323,7 @@ Cuando sus necesidades están cubiertas, las criaturas sienten alegría o felici
 
 **Jaesh:** Venga ya, nena. No te pongas así.
 
-*Toda la mesa se ríe y Jaesh carga sus Vínculos con las aventureras que son sus Aliadas.*
+*Toda la mesa se ríe y Jaesh carga sus Vínculos con los aventureros que son sus Aliados.*
 
 **DJ:** Espera, ¿estás intentando camelarte a la puerta mágica con cara para que se abra?
 
@@ -335,7 +335,7 @@ Cuando sus necesidades están cubiertas, las criaturas sienten alegría o felici
 
 **DJ:** La puerta parece sorprendida. Da la impresión de que nadie la ha tratado bien en la vida. Venga, roba para una prueba de Bastos con Ventaja.
 
-*El jugador de Jaesh roba del mazo de Arcanos Menores y saca una Sota de Pentáculos. Jaesh suma su atributo de Bastos, que es 4, y obtiene un total de 15.*
+*La jugadora de Jaesh roba del mazo de Arcanos Menores y saca una Sota de Pentáculos. Jaesh suma su atributo de Bastos, que es 4, y obtiene un total de 15.*
 
 *La DJ decide que el éxito mueve la Disposición de la sorpresa a una emoción relacionada y elige alegría leve (satisfacción).*
 
@@ -379,7 +379,7 @@ El gremio está formado por Daria la chamana (orca, Senda de Bastos), Fergus Cro
 
 **DJ:** Por supuesto.
 
-*El jugador de Fergus borra una botella de aceite de su mochila y borra los parpadeos anteriores del registro de luz de su hoja de aventurero.*
+*La jugadora de Fergus borra una botella de aceite de su mochila y borra los parpadeos anteriores del registro de luz de su hoja de aventurero.*
 
 **Chirm:** Quiero ver más de cerca una de las estatuas. Me acerco a una y la miro bien, pero sin tocarla.
 
