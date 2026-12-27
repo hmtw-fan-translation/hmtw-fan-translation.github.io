@@ -24,7 +24,7 @@ Borrador
 
 ## El Mercado Onfálico
 
-Ningún relato cuenta qué antiguo poder acuñó las omnipresentes monedas de oro marcadas con una estrella que llenan los tesoros del Inframundo. Pero todo el mundo sabe que estas monedas se han convertido en el patrón de facto de la Ciudad. Las monedas de metales inferiores ya no valen nada. Los gremios han traído a cuestas tantísimo oro reluciente que los mercaderes del gran Mercado Onfálico solo aceptan como pago el oro del Inframundo.
+Ningún relato cuenta qué antiguo poder acuñó las omnipresentes monedas de oro marcadas con una estrella que llenan los tesoros del Inframundo. Pero todo el mundo sabe que estas monedas se han convertido en el patrón de facto de la Ciudad. Las monedas de metales inferiores ya no valen nada. Los gremios han traído a cuestas tantísimo oro reluciente que las mercaderas del gran Mercado Onfálico solo aceptan como pago el oro del Inframundo.
 
 > «En la Plaza de los Placeres Oscuros, que se halla siete manzanas al sur de la Puerta del Pantano y se extiende desde la Fuente de la Oscura Abundancia hasta el Santuario de la Virgen Negra, las luces de las tiendas no titilaban hacia lo alto con más brillo que las estrellas hacia abajo. Pues allí los vendedores de drogas, los buhoneros de curiosidades y los pregoneros de citas galantes alumbran sus puestos y sus escondrijos con hongos luminosos, luciérnagas y braseros con una única y diminuta ventana, y llevan sus negocios casi con el mismo silencio con que las estrellas llevan los suyos».
 >
@@ -67,8 +67,8 @@ Durante el paso 5 de la Fase de Ciudad (Mantenimiento), decides qué compras par
 
 En el Mercado Onfálico se puede comprar prácticamente de todo.
 
-- Los objetos humildes son cosas que puedes encontrar en la cocina de un labriego.
-- Los objetos comunes son cosas que podrías encontrar en casa de un mercader rico.
+- Los objetos humildes son cosas que puedes encontrar en la cocina de una labriega.
+- Los objetos comunes son cosas que podrías encontrar en casa de una mercadera rica.
 - Los objetos de lujo son cosas que solo poseen el clero o la nobleza.
 
 Jugadores: si queréis un objeto normal y corriente que no aparece en esta lista, preguntad a vuestro DJ si existe. El DJ fijará su nivel de precio (humilde, común o de lujo).
@@ -87,7 +87,7 @@ Los objetos con Muescas o Destruidos se pueden reparar en la Ciudad. El nivel de
 
 ### Lista incompleta de cosas bonitas
 
-Esta es una lista básica del equipo que suelen usar los aventureros. Todos los objetos ocupan 1 hueco, salvo que se indique lo contrario. Las reglas para llevar equipo están en la [página 37](../02b-the-adventurer/#p-37).
+Esta es una lista básica del equipo que suelen usar las aventureras. Todos los objetos ocupan 1 hueco, salvo que se indique lo contrario. Las reglas para llevar equipo están en la [página 37](../02b-the-adventurer/#p-37).
 
 #### Kit de alquimia
 
@@ -99,7 +99,7 @@ El pienso viene a ser las raciones de los animales. En cada Fase de Campamento, 
 
 #### Armadura
 
-La armadura es lo único que se interpone entre una espada y tus órganos, tan blanditos ellos. Hay armaduras de muy diversos estilos, hechuras y materiales. Su aspecto lo decide el aventurero que la encarga y la lleva.
+La armadura es lo único que se interpone entre una espada y tus órganos, tan blanditos ellos. Hay armaduras de muy diversos estilos, hechuras y materiales. Su aspecto lo decide la aventurera que la encarga y la lleva.
 
 Las armaduras se dividen en **armadura ligera, armadura de hierro** y **armadura de acero.** Puedes hacer una Muesca en la armadura en vez de sufrir una Herida. Cada tipo de armadura puede recibir un número determinado de Muescas antes de quedar Destruida. Como las armaduras abultan y pesan, ocupan cierto número de huecos de cinturón mientras las llevas puestas.
 
@@ -109,7 +109,7 @@ La **armadura ligera** está pensada para moverse con comodidad; por lo general,
 
 La **armadura de hierro** consiste en una cota de malla de hierro que se lleva sobre un gambesón acolchado. La armadura de hierro puede **absorber 2 Muescas.**
 
-- La armadura de hierro es la pesadilla de los hechiceros: **los hechizos no pueden tener como objetivo a nadie que lleve armadura de hierro;** sin embargo, los efectos de los hechizos sí pueden hacerte daño (p. ej., puedes quemarte con un muro de fuego).
+- La armadura de hierro es la pesadilla de las hechiceras: **los hechizos no pueden tener como objetivo a nadie que lleve armadura de hierro;** sin embargo, los efectos de los hechizos sí pueden hacerte daño (p. ej., puedes quemarte con un muro de fuego).
 - **No puedes lanzar hechizos si llevas armadura de hierro.**
 - La armadura de hierro ocupa 2 huecos de cinturón mientras la llevas puesta.
 - Debido al peso del hierro, es imposible nadar o moverse con sigilo con una armadura de hierro puesta.
@@ -134,11 +134,11 @@ Los libros en blanco vienen bien para tomar notas o incluso para escribir unas m
 
 #### Licor
 
-Se considera licor cualquier bebida alcohólica rica, fuerte y cara. Puedes usarlo para comerciar con los moradores del Inframundo, regalárselo a un noble o descorcharlo en una ocasión especial. Las bebidas de poca graduación, como la cerveza floja, la sidra o el vino aguado, se consideran parte de una ración.
+Se considera licor cualquier bebida alcohólica rica, fuerte y cara. Puedes usarlo para comerciar con los moradores del Inframundo, regalárselo a una noble o descorcharlo en una ocasión especial. Las bebidas de poca graduación, como la cerveza floja, la sidra o el vino aguado, se consideran parte de una ración.
 
 #### Abrojos
 
-Los abrojos son clavos diseñados para esparcirlos por el suelo. Cierran el paso a tus enemigos, sobre todo a la caballería. Cuando están esparcidos, cualquier criatura descalza que camine por la zona sufre una Herida.
+Los abrojos son clavos diseñados para esparcirlos por el suelo. Cierran el paso a tus enemigas, sobre todo a la caballería. Cuando están esparcidos, cualquier criatura descalza que camine por la zona sufre una Herida.
 
 
 <div id="p-165"></div>
@@ -158,13 +158,13 @@ La cadena viene en tramos de 10’ por hueco. Es útil para atar y arrastrar tod
 
 #### Tiza
 
-Con la tiza se pueden hacer marcas casi en cualquier sitio: es útil para orientarte por un laberinto, avisar de las trampas a otros aventureros o hacer dibujos groseros de las madres de tus rivales.
+Con la tiza se pueden hacer marcas casi en cualquier sitio: es útil para orientarte por un laberinto, avisar de las trampas a otras aventureras o hacer dibujos groseros de las madres de tus rivales.
 
 #### Ropa
 
 Hay varios tipos de ropa.
 
-- Los **harapos** preservan tu dignidad más básica, pero te dan pinta de campesino de la peor calaña.
+- Los **harapos** preservan tu dignidad más básica, pero te dan pinta de campesina de la peor calaña.
 - La **ropa común** no te hará triunfar en las fiestas, pero es práctica y va bien para el trabajo sucio.
 - La **ropa elegante** te distingue de la chusma. Pero ten cuidado: con las aventuras, uno tiende a acabar sucio y ensangrentado.
 
@@ -224,7 +224,7 @@ Los frascos herméticos mantienen los reactivos alquímicos frescos y potentes. 
 
 #### Reloj de arena
 
-Los relojes de arena son una de las mejores formas de medir el tiempo en el extraño Inframundo. Aun así, los aventureros notarán que el tiempo corre de forma curiosa. Una hora en el Inframundo puede ser un día en la Ciudad.
+Los relojes de arena son una de las mejores formas de medir el tiempo en el extraño Inframundo. Aun así, las aventureras notarán que el tiempo corre de forma curiosa. Una hora en el Inframundo puede ser un día en la Ciudad.
 
 #### Clavo de hierro
 
@@ -232,7 +232,7 @@ Los clavos de hierro se pueden usar para atrancar puertas, como clavos de escala
 
 #### Farol
 
-Los faroles dan **luz brillante** a la persona que los sostiene y **luz tenue** a todos los demás miembros del gremio. Funcionan con aceite, que hay que llevar aparte. Los faroles se hacen añicos cuando se caen. Puedes atarte un farol al cinturón, pero, si sufres una Herida, el farol se hace añicos y acabas cubierto de aceite. Un farol puede **parpadear 4 veces** antes de que se le agote el aceite ([pág. 95](../06a-the-crawl-phase/#p-95)).
+Los faroles dan **luz brillante** a la persona que los sostiene y **luz tenue** a todas las demás miembros del gremio. Funcionan con aceite, que hay que llevar aparte. Los faroles se hacen añicos cuando se caen. Puedes atarte un farol al cinturón, pero, si sufres una Herida, el farol se hace añicos y acabas cubierto de aceite. Un farol puede **parpadear 4 veces** antes de que se le agote el aceite ([pág. 95](../06a-the-crawl-phase/#p-95)).
 
 #### Manteca de cerdo
 
@@ -240,7 +240,7 @@ La manteca es la grasa del cerdo. Arde bien, se puede usar como lubricante para 
 
 #### Sanguijuelas
 
-Las sanguijuelas extraen la mala sangre y dejan que la buena flema amarilla y la bilis reinen en tu cuerpo envenenado. Puedes aplicarle sanguijuelas a otro aventurero con la Acción de Campamento Usar un Objeto. Si lo haces, roba una carta. Si robas una carta de Espadas o de Pentáculos, no pasa nada. Si robas una carta de Copas o de Bastos, cuenta como si el aventurero al que se las has aplicado hubiera quemado **2 cargas** para **curar una dolencia** ([pág. 97](../06b-the-crawl-phase/#p-97)).
+Las sanguijuelas extraen la mala sangre y dejan que la buena flema amarilla y la bilis reinen en tu cuerpo envenenado. Puedes aplicarle sanguijuelas a otra aventurera con la Acción de Campamento Usar un Objeto. Si lo haces, roba una carta. Si robas una carta de Espadas o de Pentáculos, no pasa nada. Si robas una carta de Copas o de Bastos, cuenta como si la aventurera a la que se las has aplicado hubiera quemado **2 cargas** para **curar una dolencia** ([pág. 97](../06b-the-crawl-phase/#p-97)).
 
 #### Ganzúa
 
@@ -256,7 +256,7 @@ Los espejos los llevan quienes todavía intentan mantener una mínima apariencia
 
 #### Instrumento musical
 
-Muchos aventureros llevan instrumentos musicales, porque las canciones alegran las hogueras en un entorno oscuro y opresivo. Pueden ser laúdes, arpas, flautas, violas, tambores o cualquier otro que se encuentre en el Ancho Mundo.
+Muchas aventureras llevan instrumentos musicales, porque las canciones alegran las hogueras en un entorno oscuro y opresivo. Pueden ser laúdes, arpas, flautas, violas, tambores o cualquier otro que se encuentre en el Ancho Mundo.
 
 
 <div id="p-168"></div>
@@ -299,11 +299,11 @@ La parafernalia religiosa es un cajón de sastre en el que entran los iconos, am
 
 #### Cuerda
 
-La cuerda viene en tramos de 50’. Todo aventurero con algo de sal en la mollera lleva encima un poco de cuerda.
+La cuerda viene en tramos de 50’. Toda aventurera con algo de sal en la mollera lleva encima un poco de cuerda.
 
 #### Sal
 
-Gasta un hueco de sal para **convertir carne de caza en raciones**. La sal también reseca a los cienos y las gelatinas si se la tiras. Esto se trata como un **Ataque** y, con un éxito, inflige **dos Heridas** a los monstruos de tipo **cieno**. Todo aventurero con algo de cuerda en la mollera lleva encima un poco de sal.
+Gasta un hueco de sal para **convertir carne de caza en raciones**. La sal también reseca a los cienos y las gelatinas si se la tiras. Esto se trata como un **Ataque** y, con un éxito, inflige **dos Heridas** a los monstruos de tipo **cieno**. Toda aventurera con algo de cuerda en la mollera lleva encima un poco de sal.
 
 #### Escudo
 
@@ -312,7 +312,7 @@ Hay escudos de muchos estilos y métodos de fabricación, pero todos se consider
 - Los **escudos ligeros** están hechos de madera. Pueden **absorber 1 Muesca.**
 - Los **escudos pesados** están hechos de metal o de materiales igual de resistentes y pueden **absorber 2 Muescas.**
 
-**En un Desafío, en caso de empate gana el atacante, a menos que el defensor lleve un escudo.**
+**En un Desafío, en caso de empate gana la atacante, a menos que la defensora lleve un escudo.**
 
 **Si tienes un escudo, puedes sustituir tu Iniciativa por cualquier carta de tu mano como acción diversa. Tu Iniciativa anterior se descarta.**
 
@@ -338,11 +338,11 @@ Las herramientas de hojalatero consisten en chatarra y útiles para trabajar el 
 
 #### Antorcha
 
-Las antorchas dan **luz brillante** a la persona que las sostiene y **luz tenue** a todos los demás miembros del gremio. Cuando se caen, tienen un 50 % de probabilidades de apagarse. Es casi imposible volver a encender una antorcha apagada. Las antorchas pueden **parpadear 3 veces** antes de agotarse ([pág. 95](../06a-the-crawl-phase/#p-95)).
+Las antorchas dan **luz brillante** a la persona que las sostiene y **luz tenue** a todas las demás miembros del gremio. Cuando se caen, tienen un 50 % de probabilidades de apagarse. Es casi imposible volver a encender una antorcha apagada. Las antorchas pueden **parpadear 3 veces** antes de agotarse ([pág. 95](../06a-the-crawl-phase/#p-95)).
 
 #### Varita de archimadera
 
-Las varitas de archimadera son instrumentos rituales que permiten a los hechiceros canalizar su potencial mágico. Si tienes el talento Gramática Arcana ([pág. 82](../05-the-four-paths/#p-82)), puedes usar una varita de archimadera como arma a distancia para crear descargas de energía mágica con un alcance de hasta una zona de distancia.
+Las varitas de archimadera son instrumentos rituales que permiten a las hechiceras canalizar su potencial mágico. Si tienes el talento Gramática Arcana ([pág. 82](../05-the-four-paths/#p-82)), puedes usar una varita de archimadera como arma a distancia para crear descargas de energía mágica con un alcance de hasta una zona de distancia.
 
 #### Armas
 
@@ -381,7 +381,7 @@ La mayoría de las armas son objetos de 1 hueco, salvo las armas de asta (que oc
 
 #### Hacha
 
-Las hachas incluyen todo tipo de armas de tajo, como hachas de batalla, berdiches o zapapicos. Cuando empuñas un hacha y tu **Ataque abate a un enemigo,** puedes **usar el mismo valor de Ataque contra otro oponente** de la misma zona.
+Las hachas incluyen todo tipo de armas de tajo, como hachas de batalla, berdiches o zapapicos. Cuando empuñas un hacha y tu **Ataque abate a una enemiga,** puedes **usar el mismo valor de Ataque contra otra oponente** de la misma zona.
 
 #### Hoja
 
@@ -393,13 +393,13 @@ Los arcos son armas a distancia que usan flechas. Cuando empuñas un arco, tiene
 
 - Apuntar es una acción de Espadas. Declara quién es tu objetivo y juega tu carta bocabajo. La próxima vez que **Ataques con el arco,** puedes mostrar la carta y **sumar su valor al total de tu Ataque.**
 
-Si te atacan con un arma cuerpo a cuerpo mientras empuñas un arma a distancia, el atacante tiene Ventaja contra ti.
+Si te atacan con un arma cuerpo a cuerpo mientras empuñas un arma a distancia, la atacante tiene Ventaja contra ti.
 
 #### Ballesta
 
 Las ballestas son armas a distancia mecánicas con un seguro que mantiene tensa la cuerda. **Todos los Ataques con ballesta infligen daño Perforante.** Sin embargo, después de disparar tienes que recargar la ballesta y tensarla con el cranequín como acción diversa.
 
-Si te atacan con un arma cuerpo a cuerpo mientras empuñas un arma a distancia, el atacante tiene Ventaja contra ti.
+Si te atacan con un arma cuerpo a cuerpo mientras empuñas un arma a distancia, la atacante tiene Ventaja contra ti.
 
 ##### Flechas y virotes
 
@@ -513,7 +513,7 @@ Cubiertos de barro y sangre, los Cuatro Ases vuelven a la superficie dando tumbo
 
 **Weela:** Yo quiero vender el ídolo del elefante.
 
-**DJ:** Un mercader te da 150 de oro por él.
+**DJ:** Una mercadera te da 150 de oro por él.
 
 **Lucind:** ¿Y el libro este que pillé? Lo vendo.
 
@@ -597,7 +597,7 @@ Cubiertos de barro y sangre, los Cuatro Ases vuelven a la superficie dando tumbo
 
 *El DJ repasa sus mapas y se asegura de que estén todos al día.*
 
-*Por lo general, el DJ no crea «trama» nueva. Se limita a pensar en el entorno y a anotar consecuencias potencialmente interesantes que podrían derivarse de las acciones de los aventureros.*
+*Por lo general, el DJ no crea «trama» nueva. Se limita a pensar en el entorno y a anotar consecuencias potencialmente interesantes que podrían derivarse de las acciones de las aventureras.*
 
 
 <div id="p-174"></div>
