@@ -36,7 +36,7 @@ Estas intrusiones nunca son sutiles. Igual que el agua y el aceite se repelen, l
 
 Hay personas, sin embargo, que participan por voluntad propia en esta blasfemia cósmica. Buscan ver más allá del velo de este mundo. Abren la puerta a las cosas que acechan en el umbral y les ofrecen entrar.
 
-Esas personas son las hechiceras. No le caen bien a nadie.
+Esas personas son los hechiceros. No le caen bien a nadie.
 
 
 <div id="p-198"></div>
@@ -82,7 +82,7 @@ La **Espesura** es un lugar salvaje. Está viva. Es el caos. Es un lugar de enre
 
 ### El Ensueño
 
-El **Ensueño** es un lugar en cambio constante. Es sueño. Es locura. El reino del Ensueño es mitad alegoría y mitad disparate. A veces, las soñadoras visitan el Ensueño mientras duermen; las profetas viven a medias en el Ensueño y a medias en el reino de la Carne.
+El **Ensueño** es un lugar en cambio constante. Es sueño. Es locura. El reino del Ensueño es mitad alegoría y mitad disparate. A veces, los soñadores visitan el Ensueño mientras duermen; los profetas viven a medias en el Ensueño y a medias en el reino de la Carne.
 
 **Hechizos del Ensueño ([pág. 217](../11b-sorcery/#p-217))**
 
@@ -122,16 +122,16 @@ El **Empíreo** es un lugar luminoso y terrible. Es el orden. Es la ley. Es un l
 
 Cuando la energía de uno de los reinos lejanos entra en el plano de la Carne, quema nuestra realidad y provoca una reacción extraña, impredecible y violenta. Esto se llama **hechizo.**
 
-Las hechiceras se dedican a los hechizos. Los estudian, los aprenden, los intercambian y los usan. Puedes lanzar hechizos si tienes uno de los talentos de **«Magia de…»** de la Senda de Bastos.
+Los hechiceros se dedican a los hechizos. Los estudian, los aprenden, los intercambian y los usan. Puedes lanzar hechizos si tienes uno de los talentos de **«Magia de…»** de la Senda de Bastos.
 
 Los hechizos se invocan a nuestro mundo mediante objetos representativos e icónicos llamados **componentes**.
 
-- Los componentes no se consumen al usarlos. Si el componente es algo como un polvo, la hechicera solo gasta una pizca y tiene suficiente para lanzar el hechizo innumerables veces.
+- Los componentes no se consumen al usarlos. Si el componente es algo como un polvo, el hechicero solo gasta una pizca y tiene suficiente para lanzar el hechizo innumerables veces.
 - Los componentes *pueden* destruirse, perderse o ser robados.
 
-Las hechiceras usan la Acción de Ciudad **Preparar Componentes** ([pág. 159](../09b-the-city-phase/#p-159)) para llenar la mochila de componentes. Cuando la hechicera prepara componentes, puede llenar la mochila con tantos componentes de hechizo como quiera, y cada uno ocupa un hueco de mochila.
+Los hechiceros usan la Acción de Ciudad **Preparar Componentes** ([pág. 159](../09b-the-city-phase/#p-159)) para llenar la mochila de componentes. Cuando el hechicero prepara componentes, puede llenar la mochila con tantos componentes de hechizo como quiera, y cada uno ocupa un hueco de mochila.
 
-Un hechizo se lanza cuando una hechicera **sostiene el componente en la mano** y hace un esfuerzo de voluntad gastando **1 o más puntos de Determinación.**
+Un hechizo se lanza cuando un hechicero **sostiene el componente en la mano** y hace un esfuerzo de voluntad gastando **1 o más puntos de Determinación.**
 
 - Puedes lanzar un hechizo sobre cualquier cosa que puedas **tocar** o **ver.**
 - Debes poder **hablar** alto y claro. Lanzar un hechizo canta muchísimo.
@@ -155,7 +155,7 @@ En resumen, para lanzar un hechizo debes:
 
 ### Lanzar hechizos durante la Exploración
 
-Durante la Fase de Exploración, puedes lanzar con facilidad hechizos que tengan como objetivo a tus aliadas, objetos desatendidos o el entorno. Esto no requiere ninguna prueba, solo un gasto de Determinación.
+Durante la Fase de Exploración, puedes lanzar con facilidad hechizos que tengan como objetivo a tus aliados, objetos desatendidos o el entorno. Esto no requiere ninguna prueba, solo un gasto de Determinación.
 
 Si tu hechizo tiene como objetivo a una criatura reacia o cualquier cosa que alguien lleve encima o puesta, debes gastar 1 punto de Determinación y hacer una prueba de Bastos. Con un éxito, el hechizo surte efecto. Con un fallo, el objetivo evita o resiste el hechizo.
 
@@ -165,7 +165,7 @@ Durante los Desafíos, debes gastar 1 punto de Determinación y **Recitar Conjur
 
 > **Buscar componentes en el Inframundo**
 >
-> Puede que una hechicera con recursos consiga preparar un componente en el Inframundo (aunque es raro y difícil). Para ello tendría que encontrar los objetos necesarios y prepararlos de forma ritual en el transcurso de la partida, probablemente como Acción de Campamento. La DJ lo arbitra según sea necesario.
+> Puede que un hechicero con recursos consiga preparar un componente en el Inframundo (aunque es raro y difícil). Para ello tendría que encontrar los objetos necesarios y prepararlos de forma ritual en el transcurso de la partida, probablemente como Acción de Campamento. La DJ lo arbitra según sea necesario.
 
 
 <div id="p-200"></div>
@@ -175,7 +175,7 @@ Durante los Desafíos, debes gastar 1 punto de Determinación y **Recitar Conjur
 
 Hay diez hechizos por cada rama de la hechicería.
 
-Las descripciones de los hechizos son, por lo general, minimalistas. Están pensadas para ser versátiles y permitir que las hechiceras les encuentren usos ingeniosos.
+Las descripciones de los hechizos son, por lo general, minimalistas. Están pensadas para ser versátiles y permitir que los hechiceros les encuentren usos ingeniosos.
 
 - Quizá Ráfaga de Viento pueda abrir de golpe una puerta cerrada.
 - Quizá una Llamarada pueda privar por un momento a una medusa de su mirada petrificante.
@@ -185,8 +185,8 @@ Estos usos no se mencionan de forma explícita, pero parecen aplicaciones válid
 
 Algunos hechizos tienen efectos variables según cuánta Determinación se gaste para lanzarlos. Por ejemplo, el hechizo Nube Apestosa llena 1 zona por cada punto de Determinación gastado.
 
-- La hechicera elige cuánta Determinación quiere gastar cuando lanza el hechizo.
-- Si un hechizo especifica un solo objetivo, una hechicera siempre puede añadir +1 objetivo por cada punto adicional de Determinación que gaste.
+- El hechicero elige cuánta Determinación quiere gastar cuando lanza el hechizo.
+- Si un hechizo especifica un solo objetivo, un hechicero siempre puede añadir +1 objetivo por cada punto adicional de Determinación que gaste.
 - A veces es admisible negociar un poco con la DJ para conseguir efectos extra u objetivos más grandes gastando Determinación adicional.
 
 Varios hechizos hacen referencia a la idea de **zonas** ([pág. 109](../07a-the-challenge-phase/#p-109)). Las zonas son una forma sencilla de delimitar distintas áreas conceptuales tanto durante los Desafíos como en la Exploración. La DJ debería dejar claro cómo funcionan estos hechizos si no se han establecido antes zonas en la escena.
@@ -197,7 +197,7 @@ Varios hechizos hacen referencia a la idea de **zonas** ([pág. 109](../07a-the-
 
 ### Concentración
 
-Algunos hechizos surten efecto de inmediato y terminan. Otros mantienen sus efectos mientras la hechicera se concentre en ellos, murmurando conjuros sin cesar y enfocando su voluntad. **Solo puedes concentrarte en un hechizo a la vez.**
+Algunos hechizos surten efecto de inmediato y terminan. Otros mantienen sus efectos mientras el hechicero se concentre en ellos, murmurando conjuros sin cesar y enfocando su voluntad. **Solo puedes concentrarte en un hechizo a la vez.**
 
 Si te hieren mientras te concentras en un hechizo, pierdes el hechizo y sufres un **maleficio**, a menos que tengas éxito en una prueba de Bastos. Durante los Desafíos, esto requiere que uses la acción **Hacer una Prueba del Destino**.
 
@@ -214,7 +214,7 @@ La magia no puede afectar a los objetos hechos de hierro. No se puede lanzar nin
 
 ¿Qué se considera un trozo de hierro de tamaño significativo? Una moneda es aceptable. Una sartén de hierro fundido, no. Una espada de acero, tampoco. Una armadura metálica, desde luego que no.
 
-Si alguien lleva una armadura de hierro que le cubra al menos el 75 % del cuerpo, no puede ser **objetivo** de ningún hechizo. (Aun así, la magia puede tener efecto sobre esa persona: un muro de fuego conjurado por un hechizo quema igualmente a una caballera cubierta de hierro, pero la propia caballera no puede ser objetivo de un hechizo que prenda su ropa con fuego celestial).
+Si alguien lleva una armadura de hierro que le cubra al menos el 75 % del cuerpo, no puede ser **objetivo** de ningún hechizo. (Aun así, la magia puede tener efecto sobre esa persona: un muro de fuego conjurado por un hechizo quema igualmente a un caballero cubierto de hierro, pero el propio caballero no puede ser objetivo de un hechizo que prenda su ropa con fuego celestial).
 
 ### Maleficio
 
@@ -222,16 +222,16 @@ Cuando la magia se tuerza, roba en la **tabla de maleficios** correspondiente ([
 
 Estas son algunas de las circunstancias en las que la magia se tuerce:
 
-- Una hechicera resulta herida mientras se concentra en un hechizo
+- Un hechicero resulta herido mientras se concentra en un hechizo
 - Dos hechizos se anulan entre sí
-- Se interrumpe a una hechicera mientras lanza un hechizo
+- Se interrumpe a un hechicero mientras lanza un hechizo
 - Otros casos, según lo que se le ocurra a la DJ
 
 Cuando el maleficio entra en juego, las cosas se ponen interesantes.
 
 > **Horror corporal y otras cosas perturbadoras**
 >
-> Muchos efectos de los maleficios cambian o alteran el cuerpo de una aventurera, a veces de formas perturbadoras. A algunas jugadoras les parecerá divertido; a otras, no tanto.
+> Muchos efectos de los maleficios cambian o alteran el cuerpo de un aventurero, a veces de formas perturbadoras. A algunas jugadoras les parecerá divertido; a otras, no tanto.
 >
 > Manejar los temas delicados y negociar con qué se sienten cómodas las jugadoras es una de las habilidades sociales que necesita la DJ. Cuando alguien tenga un problema, muestra un entusiasmo sincero por intentar resolverlo juntas. Avisa sin rodeos de esta posibilidad durante la sesión 0 y estate dispuesta a cambiar el funcionamiento del maleficio en *tu* mesa para tener en cuenta los sentimientos de tus compañeras de juego. Sé amable.
 
@@ -244,37 +244,37 @@ Cuando el maleficio entra en juego, las cosas se ponen interesantes.
 |  |  |
 | --- | --- |
 | I | Aparece un número de diablillos (apéndice C, pág. 266) igual al valor de la carta superior de la pila de descartes de los Arcanos Menores. |
-| II | La hechicera vomita una rata preñada, que cae al suelo y explota cuando una profusión de crías de rata se le derrama, sanguinolenta, del vientre. La masa ondulante rezuma enfermedad. |
-| III | El hedor pútrido de una fosa común inunda el lugar. Si las aventureras se quedan en él, todas pasan a estar Estresadas por culpa del olor. |
+| II | El hechicero vomita una rata preñada, que cae al suelo y explota cuando una profusión de crías de rata se le derrama, sanguinolenta, del vientre. La masa ondulante rezuma enfermedad. |
+| III | El hedor pútrido de una fosa común inunda el lugar. Si los aventureros se quedan en él, todos pasan a estar Estresados por culpa del olor. |
 | IV | Se alza una niebla verde y gélida. Todos los objetos de metal expuestos que lleve el gremio sufren dos Muescas, pues la niebla oxida y corrompe el metal. |
 | V | La sala se llena de moscas demoníacas. Todos los objetos perecederos serán devorados en breve, cuando las moscas invadan las mochilas en enjambre y dejen tras de sí larvas demoníacas. |
 | VI | Las Heridas dejan de cerrarse. El gremio no puede curar los talentos Heridos ni el estado Malherido hasta que el Loco haga que se barajen los mazos. |
-| VII | La hechicera empieza a llorar sangre sin control. Cuesta ver algo a través de las lágrimas de sangre (Desventaja en combate y en cualquier actividad que dependa de la vista). Y, por supuesto, le echan a perder la túnica. Esto persiste hasta que el Loco haga que se barajen los mazos. |
-| VIII | Una marca invisible aparece en la frente de la hechicera, que se convierte en el objetivo principal de todas las criaturas muertas vivientes. Desean hablarle, tocarla, besarla, hacerle daño, hacerle comprender. Esto dura hasta que se purifique la marca (a discreción de la DJ). |
-| IX | La sombra de la hechicera se marcha a hacer alguna trastada. Volverá cuando se haya metido en algún lío. Hasta entonces, la hechicera carece de sombra. |
-| X | La hechicera empieza de inmediato a vomitar a trozos un gemelo parásito: manitas, ojos, pelo, dientes. Apenas puede hacer nada hasta que lo haya echado entero. En un Desafío, esto causa a la hechicera el efecto Aturdida. Este maleficio dura una guardia entera. |
-| Sota | Los iris de la hechicera se vuelven dorados, como los de un lobo. Este cambio es permanente. |
-| Caballo | A la hechicera le crecen unos cuernos negros de cabra. Son permanentes, pero se pueden serrar sin ningún dolor. Solo quedarán los muñones. |
-| Reina | El reflejo de la hechicera (en espejos y otras superficies reflectantes) empieza a descomponerse con rapidez. Al final, cuando se mire en un espejo, solo verá su calavera blanqueada. Esto es permanente. |
-| Rey | Toda la región queda asolada. Las plantas se marchitan y mueren. Las madres solo dan a luz criaturas muertas. Si la hechicera está cerca de la civilización, habrá consecuencias. |
+| VII | El hechicero empieza a llorar sangre sin control. Cuesta ver algo a través de las lágrimas de sangre (Desventaja en combate y en cualquier actividad que dependa de la vista). Y, por supuesto, le echan a perder la túnica. Esto persiste hasta que el Loco haga que se barajen los mazos. |
+| VIII | Una marca invisible aparece en la frente del hechicero, que se convierte en el objetivo principal de todas las criaturas muertas vivientes. Desean hablarle, tocarlo, besarlo, hacerle daño, hacerle comprender. Esto dura hasta que se purifique la marca (a discreción de la DJ). |
+| IX | La sombra del hechicero se marcha a hacer alguna trastada. Volverá cuando se haya metido en algún lío. Hasta entonces, el hechicero carece de sombra. |
+| X | El hechicero empieza de inmediato a vomitar a trozos un gemelo parásito: manitas, ojos, pelo, dientes. Apenas puede hacer nada hasta que lo haya echado entero. En un Desafío, esto causa al hechicero el efecto Aturdido. Este maleficio dura una guardia entera. |
+| Sota | Los iris del hechicero se vuelven dorados, como los de un lobo. Este cambio es permanente. |
+| Caballo | Al hechicero le crecen unos cuernos negros de cabra. Son permanentes, pero se pueden serrar sin ningún dolor. Solo quedarán los muñones. |
+| Reina | El reflejo del hechicero (en espejos y otras superficies reflectantes) empieza a descomponerse con rapidez. Al final, cuando se mire en un espejo, solo verá su calavera blanqueada. Esto es permanente. |
+| Rey | Toda la región queda asolada. Las plantas se marchitan y mueren. Las madres solo dan a luz criaturas muertas. Si el hechicero está cerca de la civilización, habrá consecuencias. |
 
 #### Maleficios de la Espesura
 
 |  |  |
 | --- | --- |
-| I | Un simio sin pelo entra a rastras en la realidad. Se destripa y le ofrece los intestinos a la hechicera con una sonrisa zalamera. Luego muere, sin dejar de sonreír. |
-| II | Alrededor de la hechicera brotan con rapidez setas chillonas. Cualquier movimiento por los alrededores arma un tremendo escándalo que obliga a robar en la tabla de la Trituradora para un encuentro aleatorio. |
-| III | Brotan espinos que llenan la zona de la hechicera e Inmovilizan a todo el mundo. Cada cual debe desenredarse. Durante un Desafío, esto requiere la acción de Recuperarse. |
+| I | Un simio sin pelo entra a rastras en la realidad. Se destripa y le ofrece los intestinos al hechicero con una sonrisa zalamera. Luego muere, sin dejar de sonreír. |
+| II | Alrededor del hechicero brotan con rapidez setas chillonas. Cualquier movimiento por los alrededores arma un tremendo escándalo que obliga a robar en la tabla de la Trituradora para un encuentro aleatorio. |
+| III | Brotan espinos que llenan la zona del hechicero e Inmovilizan a todo el mundo. Cada cual debe desenredarse. Durante un Desafío, esto requiere la acción de Recuperarse. |
 | IV | Un tiempo maligno se manifiesta físicamente en el Inframundo: las cavernas se llenan de lluvias torrenciales, ventiscas o simunes. |
-| V | Todas las pociones que lleve la hechicera explotan. Los frascos quedan Destruidos. Esto hace que se estropeen los objetos anotados junto a ellos en la hoja de aventurera. |
-| VI | Del cuerpo de la hechicera saltan rayos que Hieren a todo el que lleve metal en la sala, sea amigo o enemigo. |
-| VII | Todos los animales de la tabla de la Trituradora de esta región se ven atraídos hacia la hechicera. La siguiente guardia es automáticamente un encuentro con todos los animales de la zona. |
-| VIII | Todos los objetos de madera (varitas, puertas, cofres, bastones, antorchas, arcos, etc.) cercanos a la hechicera se comban y se retuercen, como si los doblaran las manos de un gigante. Todos los objetos de madera de la sala quedan Destruidos. Las trampas de las puertas o los cofres de madera se activan y afectan a lo que tengan más cerca, según corresponda. |
-| IX | Un terremoto sacude la zona en una milla a la redonda de la hechicera. Las estructuras que no se construyeron para durar quedan destruidas. |
-| X | La ropa y el equipo de la hechicera se prenden fuego. Sufre una Herida de inmediato. La hechicera debe apagar las llamas o seguirá ardiendo; durante un Desafío, esto es una acción de Recuperarse. La DJ debería arbitrar cómo se hace y las posibles consecuencias. |
-| Sota | Las piernas de la hechicera se doblan hacia atrás y les crece pelo, como si fueran las patas de una cabra. Esto es permanente. |
-| Caballo | A la hechicera le brota un hongo grueso y carnoso que le crece en la piel como un cáncer insípido. Esto es permanente hasta que se pueda curar la enfermedad. Comérselo es adictivo. |
-| Reina | La hechicera queda Maldita con la licantropía. Cuando brilla la luna, sufre una transformación: es sucia, descontrolada y violenta. La licantropía es permanente a menos que se descubra una cura. |
+| V | Todas las pociones que lleve el hechicero explotan. Los frascos quedan Destruidos. Esto hace que se estropeen los objetos anotados junto a ellos en la hoja de aventurero. |
+| VI | Del cuerpo del hechicero saltan rayos que Hieren a todo el que lleve metal en la sala, sea amigo o enemigo. |
+| VII | Todos los animales de la tabla de la Trituradora de esta región se ven atraídos hacia el hechicero. La siguiente guardia es automáticamente un encuentro con todos los animales de la zona. |
+| VIII | Todos los objetos de madera (varitas, puertas, cofres, bastones, antorchas, arcos, etc.) cercanos al hechicero se comban y se retuercen, como si los doblaran las manos de un gigante. Todos los objetos de madera de la sala quedan Destruidos. Las trampas de las puertas o los cofres de madera se activan y afectan a lo que tengan más cerca, según corresponda. |
+| IX | Un terremoto sacude la zona en una milla a la redonda del hechicero. Las estructuras que no se construyeron para durar quedan destruidas. |
+| X | La ropa y el equipo del hechicero se prenden fuego. Sufre una Herida de inmediato. El hechicero debe apagar las llamas o seguirá ardiendo; durante un Desafío, esto es una acción de Recuperarse. La DJ debería arbitrar cómo se hace y las posibles consecuencias. |
+| Sota | Las piernas del hechicero se doblan hacia atrás y les crece pelo, como si fueran las patas de una cabra. Esto es permanente. |
+| Caballo | Al hechicero le brota un hongo grueso y carnoso que le crece en la piel como un cáncer insípido. Esto es permanente hasta que se pueda curar la enfermedad. Comérselo es adictivo. |
+| Reina | El hechicero queda Maldito con la licantropía. Cuando brilla la luna, sufre una transformación: es sucia, descontrolada y violenta. La licantropía es permanente a menos que se descubra una cura. |
 | Rey | El gremio es ahora la presa de una Cacería Salvaje. Un gnomo informa educadamente al gremio de que tiene un día de ventaja antes de que un ejército de elfos silvanos haga todo lo posible por matar a sus miembros. Buena suerte. |
 
 
@@ -285,38 +285,38 @@ Cuando el maleficio entra en juego, las cosas se ponen interesantes.
 
 |  |  |
 | --- | --- |
-| I | La hechicera pierde la voz. Está Silenciada hasta que el Loco haga que se barajen los mazos. Más adelante, los parientes de la hechicera juran que la oyeron llamarlos desde la oscuridad. |
-| II | Unas manos invisibles construyen a toda prisa ídolos de pesadilla de manifestaciones junguianas con cualquier material disponible cerca de la hechicera. |
-| III | Todo el mundo en la sala (incluida la hechicera) debe hacer de inmediato una prueba de Bastos. Quienes fallen sufren el efecto Noquear y caen en un sueño profundo. |
-| IV | Todo el mundo en la zona de la hechicera (incluida ella) queda Inspirado de inmediato con una Disposición al azar ([pág. 99](../06b-the-crawl-phase/#p-99)). Interpretadla como corresponda. |
-| V | Se abre una boca en la parte posterior del cráneo de la hechicera. Balbucea en Tylwyth. La DJ cuenta de inmediato un rumor a cualquiera que pueda entender lo que dice la boca. La boca, babeante, permanece hasta que el Loco haga que se barajen los mazos. |
-| VI | La hechicera empieza a llorar lágrimas viscosas de sabor salino. También llora varios cienos pequeños que se alejan arrastrándose para comer y hacerse grandes. |
-| VII | La piel, los órganos y los músculos de la hechicera se vuelven invisibles. Hasta que el Loco haga que se barajen los mazos, la hechicera parece un esqueleto animado con un sistema entretejido de nervios y venas. Da un mal rollo de cojones. Los personajes de la DJ se horrorizan. |
-| VIII | La hechicera se convierte en una ilusión viviente. Una ilusión no es más que un holograma. No puede interactuar con el plano de la Carne ni lanzar hechizos, pero puede ver y ser vista. Sin embargo, todo lo ilusorio es real para la hechicera. Una espada ilusoria puede cortarla, un dragón ilusorio puede comérsela. Esto persiste hasta que el Loco haga que se barajen los mazos. |
-| IX | La hechicera ya no es capaz de hablar si no es en rima. Todo lo que diga dentro del personaje debe tener forma de pareados. Esto dura hasta después de la siguiente Fase de Campamento. |
-| X | La peor pesadilla de la hechicera se manifiesta físicamente en el reino de la Carne durante el paso 3 de la siguiente Fase de Campamento. La DJ y la jugadora de la hechicera deberían hablar de antemano sobre cuál es. |
-| Sota | La hechicera pierde el color. El pelo, la piel y los iris se le vuelven de un blanco lechoso. Esto es permanente. |
-| Caballo | A la hechicera le crece un tercer ojo en el centro de la frente. Siempre que usa Taumaturgia, este ojo se abre. El resto del tiempo pasa desapercibido. Esto es permanente. |
-| Reina | Un hecatéfago (un espíritu Velado e intangible que devora la magia) empieza a seguir a la hechicera. La hechicera debe encontrar alguna forma de desterrarlo o derrotarlo; si no, todo hechizo que no sea de concentración termina antes de tiempo. |
-| Rey | La hechicera queda Maldita con el Silencio de forma permanente. Sin embargo, cuando habla, un texto ilusorio flota sobre su cabeza unos instantes, como los bocadillos de un cómic. Por suerte, todavía puede lanzar hechizos. |
+| I | El hechicero pierde la voz. Está Silenciado hasta que el Loco haga que se barajen los mazos. Más adelante, los parientes del hechicero juran que lo oyeron llamarlos desde la oscuridad. |
+| II | Unas manos invisibles construyen a toda prisa ídolos de pesadilla de manifestaciones junguianas con cualquier material disponible cerca del hechicero. |
+| III | Todo el mundo en la sala (incluido el hechicero) debe hacer de inmediato una prueba de Bastos. Quienes fallen sufren el efecto Noquear y caen en un sueño profundo. |
+| IV | Todo el mundo en la zona del hechicero (incluido él) queda Inspirado de inmediato con una Disposición al azar ([pág. 99](../06b-the-crawl-phase/#p-99)). Interpretadla como corresponda. |
+| V | Se abre una boca en la parte posterior del cráneo del hechicero. Balbucea en Tylwyth. La DJ cuenta de inmediato un rumor a cualquiera que pueda entender lo que dice la boca. La boca, babeante, permanece hasta que el Loco haga que se barajen los mazos. |
+| VI | El hechicero empieza a llorar lágrimas viscosas de sabor salino. También llora varios cienos pequeños que se alejan arrastrándose para comer y hacerse grandes. |
+| VII | La piel, los órganos y los músculos del hechicero se vuelven invisibles. Hasta que el Loco haga que se barajen los mazos, el hechicero parece un esqueleto animado con un sistema entretejido de nervios y venas. Da un mal rollo de cojones. Los personajes de la DJ se horrorizan. |
+| VIII | El hechicero se convierte en una ilusión viviente. Una ilusión no es más que un holograma. No puede interactuar con el plano de la Carne ni lanzar hechizos, pero puede ver y ser visto. Sin embargo, todo lo ilusorio es real para el hechicero. Una espada ilusoria puede cortarlo, un dragón ilusorio puede comérselo. Esto persiste hasta que el Loco haga que se barajen los mazos. |
+| IX | El hechicero ya no es capaz de hablar si no es en rima. Todo lo que diga dentro del personaje debe tener forma de pareados. Esto dura hasta después de la siguiente Fase de Campamento. |
+| X | La peor pesadilla del hechicero se manifiesta físicamente en el reino de la Carne durante el paso 3 de la siguiente Fase de Campamento. La DJ y la jugadora del hechicero deberían hablar de antemano sobre cuál es. |
+| Sota | El hechicero pierde el color. El pelo, la piel y los iris se le vuelven de un blanco lechoso. Esto es permanente. |
+| Caballo | Al hechicero le crece un tercer ojo en el centro de la frente. Siempre que usa Taumaturgia, este ojo se abre. El resto del tiempo pasa desapercibido. Esto es permanente. |
+| Reina | Un hecatéfago (un espíritu Velado e intangible que devora la magia) empieza a seguir al hechicero. El hechicero debe encontrar alguna forma de desterrarlo o derrotarlo; si no, todo hechizo que no sea de concentración termina antes de tiempo. |
+| Rey | El hechicero queda Maldito con el Silencio de forma permanente. Sin embargo, cuando habla, un texto ilusorio flota sobre su cabeza unos instantes, como los bocadillos de un cómic. Por suerte, todavía puede lanzar hechizos. |
 
 #### Maleficios del Empíreo
 
 |  |  |
 | --- | --- |
-| I | Las aventureras de las jugadoras sentadas a la izquierda y a la derecha de la hechicera quedan Curadas de todos sus estados. La hechicera sufre un número igual de Heridas. (Si esto mata a la hechicera, la canonizan). |
-| II | A la hechicera le salen en la piel unos forúnculos dolorosos, un efecto secundario de la radiación celestial sin diluir. La hechicera sufre una Herida y pasa a estar Estresada. |
+| I | Los aventureros de las jugadoras sentadas a la izquierda y a la derecha del hechicero quedan Curados de todos sus estados. El hechicero sufre un número igual de Heridas. (Si esto mata al hechicero, lo canonizan). |
+| II | Al hechicero le salen en la piel unos forúnculos dolorosos, un efecto secundario de la radiación celestial sin diluir. El hechicero sufre una Herida y pasa a estar Estresado. |
 | III | Las raciones de la sala actual se contaminan de forma extraña: el agua se convierte en sangre y la carne seca pasa a ser carne palpitante. Solo se libran las raciones puramente veganas. |
 | IV | Aparece un enjambre de langostas divinas, con caparazones duros, dorados y metálicos y rostros humanos. Destruyen todo el follaje y la vida vegetal de todo el nivel de la mazmorra. |
-| V | Un cántico angelical se manifiesta alrededor de la hechicera. La música es hermosa, pero está muy alta. El sigilo es imposible. El cántico se apaga la próxima vez que el Loco haga que se barajen los mazos. |
-| VI | La hechicera manifiesta los lastimosos estigmas de Mythrys. Está Agotada hasta que use una Acción de Ciudad para rezar en un mythreo. |
-| VII | Todas las armas (salvo las que sean explícitamente de hierro) de la sala en la que está la hechicera se transforman de forma permanente en herramientas de tamaño o forma similar. Por ejemplo, una espada podría transformarse en una reja de arado, o una lanza, en una podadera. |
-| VIII | Un halo ilumina la frente de la hechicera. Todo el mundo queda debidamente impresionado, excepto los espíritus. Todos los espíritus tienen una reacción negativa automática ante la hechicera y, en combate, la elegirán como objetivo por encima de los demás. Este halo dura hasta que la hechicera use una Acción de Ciudad para rezar en un mythreo. |
+| V | Un cántico angelical se manifiesta alrededor del hechicero. La música es hermosa, pero está muy alta. El sigilo es imposible. El cántico se apaga la próxima vez que el Loco haga que se barajen los mazos. |
+| VI | El hechicero manifiesta los lastimosos estigmas de Mythrys. Está Agotado hasta que use una Acción de Ciudad para rezar en un mythreo. |
+| VII | Todas las armas (salvo las que sean explícitamente de hierro) de la sala en la que está el hechicero se transforman de forma permanente en herramientas de tamaño o forma similar. Por ejemplo, una espada podría transformarse en una reja de arado, o una lanza, en una podadera. |
+| VIII | Un halo ilumina la frente del hechicero. Todo el mundo queda debidamente impresionado, excepto los espíritus. Todos los espíritus tienen una reacción negativa automática ante el hechicero y, en combate, lo elegirán como objetivo por encima de los demás. Este halo dura hasta que el hechicero use una Acción de Ciudad para rezar en un mythreo. |
 | IX | Una mano fantasmal se manifiesta cerca y empieza a escribir una profecía en Vetus en una superficie próxima, en la que augura la perdición a menos que se cumpla una serie de requisitos muy específicos (e improbables). |
-| X | Al regresar a la Ciudad, a las miembros del gremio que tengan hijos se les informa de que su primogénito ha muerto. Según cuentan, el nombre de la hechicera está escrito con runas en la frente del niño difunto. |
-| Sota | La codicia es un pecado vil. Las monedas preciosas y las gemas que la hechicera lleve encima se convierten en escarabajos de forma permanente. |
-| Caballo | Una estatua animada surge de la piedra. Es casi idéntica a la hechicera, como una gemela pétrea. Su misión es matar a la hechicera y reemplazarla. |
-| Reina | La hechicera pasa a estar embarazada de 8 meses, tenga o no el equipamiento que normalmente hace falta. Mientras esté embarazada, está Agotada. Si el embarazo llega a término, viene al mundo un bebé semidivino. |
+| X | Al regresar a la Ciudad, a los miembros del gremio que tengan hijos se les informa de que su primogénito ha muerto. Según cuentan, el nombre del hechicero está escrito con runas en la frente del niño difunto. |
+| Sota | La codicia es un pecado vil. Las monedas preciosas y las gemas que el hechicero lleve encima se convierten en escarabajos de forma permanente. |
+| Caballo | Una estatua animada surge de la piedra. Es casi idéntica al hechicero, como un gemelo pétreo. Su misión es matar al hechicero y reemplazarlo. |
+| Reina | El hechicero pasa a estar embarazado de 8 meses, tenga o no el equipamiento que normalmente hace falta. Mientras esté embarazado, está Agotado. Si el embarazo llega a término, viene al mundo un bebé semidivino. |
 | Rey | Aparece en el cielo una estrella de color marrón flujo. Al final de la tercera noche, un meteoro tremendo destruye un distrito al azar de la Ciudad, lo que deja la Ciudad inhabitable durante semanas y semanas. |
 
 
@@ -333,7 +333,7 @@ Cuando el maleficio entra en juego, las cosas se ponen interesantes.
 
 **Componente:** *Una bolsita de polvo hecho con hojas de mejorana silvestre, tomillo, verbena y mirto*
 
-La hechicera toma una pizca del polvo del componente y la sopla hacia el objetivo de este hechizo. El **objetivo monta en cólera.**
+El hechicero toma una pizca del polvo del componente y la sopla hacia el objetivo de este hechizo. El **objetivo monta en cólera.**
 
 - **El objetivo obtiene Ventaja en los Ataques,** pero siempre debe jugar como **Iniciativa** la **carta de menor valor** que robe.
 - Este hechizo no afecta a las criaturas que no sienten emociones (como los constructos sin consciencia).
@@ -344,10 +344,10 @@ Este hechizo se mantiene con concentración.
 
 **Componente:** *Un monigote tejido con ramas y atado con hierba arrancada de un cementerio en noche de luna nueva*
 
-Este hechizo permite a la hechicera **Controlar** a un muerto viviente y darle una sola orden.
+Este hechizo permite al hechicero **Controlar** a un muerto viviente y darle una sola orden.
 
-- Esta orden puede tener un **número de palabras igual** al atributo de **Bastos** de la hechicera.
-- Cada punto de Determinación adicional que se gaste permite alargar la orden en un número de palabras igual al atributo de Bastos de la hechicera.
+- Esta orden puede tener un **número de palabras igual** al atributo de **Bastos** del hechicero.
+- Cada punto de Determinación adicional que se gaste permite alargar la orden en un número de palabras igual al atributo de Bastos del hechicero.
 
 Este hechizo dura hasta que se cumple la orden. La Determinación gastada en lanzar este hechizo no se puede recuperar mientras el hechizo continúe.
 
@@ -366,7 +366,7 @@ Este hechizo se mantiene con concentración.
 
 **Componente:** *Una vela hecha con la grasa de una serpiente negra y con una mecha de cabello de una mujer asesinada*
 
-La hechicera teje una **ilusión** que solo ve el objetivo y que le hace percibir a un **segundo objetivo, este voluntario,** como un esperpento aterrador. El objetivo principal queda **Inspirado con miedo** hacia la criatura envuelta en la ilusión.
+El hechicero teje una **ilusión** que solo ve el objetivo y que le hace percibir a un **segundo objetivo, este voluntario,** como un esperpento aterrador. El objetivo principal queda **Inspirado con miedo** hacia la criatura envuelta en la ilusión.
 
 - Las criaturas con miedo intentan huir de aquello que las asusta y evitan el combate, salvo que sea necesario para escapar. Para su Iniciativa, dan prioridad a las cartas de valor alto.
 - Este hechizo no afecta a las criaturas que no sienten emociones o a las que no les afectan las ilusiones.
@@ -381,7 +381,7 @@ Este hechizo se mantiene con concentración, pero cualquier acción que cambie l
 
 **Componente:** *Un athame de plata*
 
-La hechicera usa el cuchillo de plata para **cortarse una parte del cuerpo,** que a partir de entonces puede **moverse de forma independiente,** aunque con torpeza.
+El hechicero usa el cuchillo de plata para **cortarse una parte del cuerpo,** que a partir de entonces puede **moverse de forma independiente,** aunque con torpeza.
 
 - Si la parte cortada fuera a sufrir daño, el objetivo sufre 1 Herida Perforante y el hechizo termina.
 - Si la parte cortada se coloca en su sitio original, se vuelve a unir de buen grado al cuerpo del objetivo.
@@ -396,9 +396,9 @@ Este hechizo se mantiene con concentración para que la parte cortada siga anima
 
 **Componente:** *El ojo en salmuera de un avaro enterrado en una fosa de pobres*
 
-El objetivo sufre una **Maldición al azar**: roba en la tabla de la página contigua para averiguar cuál. Las hechiceras suelen usar este hechizo para obligar a otras personas a completar misiones o a hacer su voluntad.
+El objetivo sufre una **Maldición al azar**: roba en la tabla de la página contigua para averiguar cuál. Los hechiceros suelen usar este hechizo para obligar a otras personas a completar misiones o a hacer su voluntad.
 
-A diferencia de otros hechizos, la Maldición permanece hasta que la hechicera la retira (cosa que puede hacer en cualquier momento) *o* hasta que es contrarrestada. La Maldición no se puede superar con la acción de Recuperarse.
+A diferencia de otros hechizos, la Maldición permanece hasta que el hechicero la retira (cosa que puede hacer en cualquier momento) *o* hasta que es contrarrestada. La Maldición no se puede superar con la acción de Recuperarse.
 
 Este hechizo no se mantiene con concentración. La Determinación gastada en lanzar este hechizo no se puede recuperar nunca mientras el hechizo continúe.
 
@@ -431,7 +431,7 @@ Este hechizo no se mantiene con concentración. La Determinación gastada en lan
 
 **Componente:** *Una lengua en salmuera tatuada con sellos del habla*
 
-Coloca la lengua del componente dentro del cráneo de una persona muerta. Ahora la hechicera puede **hablar con el objetivo** como si estuviera vivo.
+Coloca la lengua del componente dentro del cráneo de una persona muerta. Ahora el hechicero puede **hablar con el objetivo** como si estuviera vivo.
 
 - Nada obliga al objetivo a ayudar ni a decir la verdad, pero se puede negociar con él de la forma normal. A veces, a los muertos les importa zanjar sus asuntos pendientes, vengarse, despedirse de sus seres queridos u otros menesteres variados.
 
@@ -441,12 +441,12 @@ Este hechizo se mantiene con concentración.
 
 **Componente:** *Tinta de mitril*
 
-La hechicera **gasta una guardia** en trazar símbolos arcanos con tinta de mitril alrededor de un cuerpo. Mediante este ritual, la hechicera llama a un diablo del Erial para que se meta en el cadáver y lo liga a su servicio. Esto **crea un zombi** (consulta el apéndice C, pág. 286).
+El hechicero **gasta una guardia** en trazar símbolos arcanos con tinta de mitril alrededor de un cuerpo. Mediante este ritual, el hechicero llama a un diablo del Erial para que se meta en el cadáver y lo liga a su servicio. Esto **crea un zombi** (consulta el apéndice C, pág. 286).
 
 - Un zombi no tiene atributos. Es carne podrida. Sin embargo, por lo general conserva todas las capacidades físicas que tenía en vida.
-- La hechicera puede dar órdenes a un zombi ligado durante los Desafíos con la acción de **Ordenar**. El zombi obedecerá la mayoría de las órdenes con auténtica buena fe y con una inteligencia razonable. Los zombis obedecen incluso órdenes suicidas.
-- Un zombi permanece ligado hasta que ha obedecido un número de órdenes o realizado un número de tareas igual al atributo de **Bastos** de la hechicera.
-- Cada punto de Determinación adicional que se gaste otorga un número de órdenes adicionales igual al atributo de Bastos de la hechicera.
+- El hechicero puede dar órdenes a un zombi ligado durante los Desafíos con la acción de **Ordenar**. El zombi obedecerá la mayoría de las órdenes con auténtica buena fe y con una inteligencia razonable. Los zombis obedecen incluso órdenes suicidas.
+- Un zombi permanece ligado hasta que ha obedecido un número de órdenes o realizado un número de tareas igual al atributo de **Bastos** del hechicero.
+- Cada punto de Determinación adicional que se gaste otorga un número de órdenes adicionales igual al atributo de Bastos del hechicero.
 - Cuando se ha realizado el número requerido de servicios, el diablo reclama el cuerpo para sus propios fines. Entonces el zombi puede atacar, marcharse arrastrando los pies o deshacerse en un montón de ceniza.
 
 Este hechizo dura hasta que el zombi ha completado sus servicios. La Determinación gastada en lanzar este hechizo no se puede recuperar nunca mientras el hechizo continúe.
@@ -455,11 +455,11 @@ Este hechizo dura hasta que el zombi ha completado sus servicios. La Determinaci
 
 **Componente:** *Una rana verde momificada y rellena de tierra de tumba*
 
-De la boca de la hechicera sale el miasma de mil ataúdes abiertos. La **zona actual de la hechicera o una zona adyacente** se llena de una **nube apestosa.**
+De la boca del hechicero sale el miasma de mil ataúdes abiertos. La **zona actual del hechicero o una zona adyacente** se llena de una **nube apestosa.**
 
 - Todas las criaturas que **empiecen la ronda en la nube** quedan **Aturdidas** y roban 1 carta menos al principio de la ronda.
 - Este efecto es acumulativo. Por ejemplo, si una criatura permanece en la nube una segunda ronda, queda Aturdida una vez más y roba 2 cartas menos en esa ronda. Si una criatura se queda en la nube cuatro rondas, queda **Noqueada.**
-- La hechicera puede agrandar la nube apestosa si gasta más Determinación en este hechizo. Cada punto de Determinación adicional que se gaste aumenta en una el número de zonas afectadas.
+- El hechicero puede agrandar la nube apestosa si gasta más Determinación en este hechizo. Cada punto de Determinación adicional que se gaste aumenta en una el número de zonas afectadas.
 - Las criaturas que no respiran son inmunes a este hechizo.
 
 Este hechizo se mantiene con concentración.
