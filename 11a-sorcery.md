@@ -218,7 +218,7 @@ Si alguien lleva una armadura de hierro que le cubra al menos el 75 % del cuerpo
 
 ### Maleficio
 
-Cuando la magia se tuerza, roba en la **tabla de maleficios** correspondiente ([págs. 202](#p-202)-[203](#p-203)). Esto representa una intrusión catastrófica de las energías de los reinos lejanos en el reino de la Carne.
+Cuando la magia se tuerza, saca carta en la **tabla de maleficios** correspondiente ([págs. 202](#p-202)-[203](#p-203)). Esto representa una intrusión catastrófica de las energías de los reinos lejanos en el reino de la Carne.
 
 Estas son algunas de las circunstancias en las que la magia se tuerce:
 
@@ -263,7 +263,7 @@ Cuando el maleficio entra en juego, las cosas se ponen interesantes.
 |  |  |
 | --- | --- |
 | I | Un simio sin pelo entra a rastras en la realidad. Se destripa y le ofrece los intestinos al hechicero con una sonrisa zalamera. Luego muere, sin dejar de sonreír. |
-| II | Alrededor del hechicero brotan con rapidez setas chillonas. Cualquier movimiento por los alrededores arma un tremendo escándalo que obliga a robar en la tabla de la Trituradora para un encuentro aleatorio. |
+| II | Alrededor del hechicero brotan con rapidez setas chillonas. Cualquier movimiento por los alrededores arma un tremendo escándalo que obliga a sacar carta en la tabla de la Trituradora para un encuentro aleatorio. |
 | III | Brotan espinos que llenan la zona del hechicero e Inmovilizan a todo el mundo. Cada cual debe desenredarse. Durante un Desafío, esto requiere la acción de Recuperarse. |
 | IV | Un tiempo maligno se manifiesta físicamente en el Inframundo: las cavernas se llenan de lluvias torrenciales, ventiscas o simunes. |
 | V | Todas las pociones que lleve el hechicero explotan. Los frascos quedan Destruidos. Esto hace que se estropeen los objetos anotados junto a ellos en la hoja de aventurero. |
@@ -396,7 +396,7 @@ Este hechizo se mantiene con concentración para que la parte cortada siga anima
 
 **Componente:** *El ojo en salmuera de un avaro enterrado en una fosa de pobres*
 
-El objetivo sufre una **Maldición al azar**: roba en la tabla de la página contigua para averiguar cuál. Los hechiceros suelen usar este hechizo para obligar a otras personas a completar misiones o a hacer su voluntad.
+El objetivo sufre una **Maldición al azar**: saca carta en la tabla de la página contigua para averiguar cuál. Los hechiceros suelen usar este hechizo para obligar a otras personas a completar misiones o a hacer su voluntad.
 
 A diferencia de otros hechizos, la Maldición permanece hasta que el hechicero la retira (cosa que puede hacer en cualquier momento) *o* hasta que es contrarrestada. La Maldición no se puede superar con la acción de Recuperarse.
 

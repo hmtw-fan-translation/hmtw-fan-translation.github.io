@@ -72,7 +72,7 @@ Cuando se han resuelto todas las acciones de un número de Iniciativa concreto, 
 
 ### 5. Terminar la ronda
 
-Cuando todos han tenido su turno y se han resuelto las acciones menores posteriores, la ronda termina. Todos descartan las cartas de Desafío sin usar que les queden en la mano. Todos descartan su carta de Iniciativa actual. Las cartas bocabajo siguen en juego. Si durante la ronda que acaba de terminar se robó el Loco, se barajan tanto el mazo de Arcanos Menores como el de Arcanos Mayores. Empieza una nueva ronda.
+Cuando todos han tenido su turno y se han resuelto las acciones menores posteriores, la ronda termina. Todos descartan las cartas de Desafío sin usar que les queden en la mano. Todos descartan su carta de Iniciativa actual. Las cartas bocabajo siguen en juego. Si durante la ronda que acaba de terminar salió el Loco, se barajan tanto el mazo de Arcanos Menores como el de Arcanos Mayores. Empieza una nueva ronda.
 
 > **Aprender la Fase de Desafío**
 >
@@ -374,7 +374,7 @@ El Loco no se juega como las demás cartas de Desafío. **El Loco tiene un valor
 
 En esencia, robar el Loco te permite jugar dos turnos (pero ninguna acción menor) durante una ronda.
 
-**Cuando alguien robe el Loco, barajad tanto el mazo de Arcanos Menores como el de Arcanos Mayores al final de la ronda.**
+**Cuando salga el Loco, barajad tanto el mazo de Arcanos Menores como el de Arcanos Mayores al final de la ronda.**
 
 #### Pasar el turno
 
@@ -614,7 +614,7 @@ Si intentas una proeza que parece más compleja que una Acción Trivial y que ti
 
 Juega cualquier carta para intentar una prueba del destino. Sin embargo, la **carta jugada no cuenta** como parte de la prueba.
 
-Para resolver la prueba del destino, roba una carta nueva de la parte superior del mazo de Arcanos Menores. La prueba del destino sigue las reglas de la [página 8](../01-the-basics/#p-8): puedes gastar Determinación para tener Ventaja. Puedes tentar al destino. Puedes apelar a tus Temas.
+Para resolver la prueba del destino, saca una carta nueva de la parte superior del mazo de Arcanos Menores. La prueba del destino sigue las reglas de la [página 8](../01-the-basics/#p-8): puedes gastar Determinación para tener Ventaja. Puedes tentar al destino. Puedes apelar a tus Temas.
 
 #### Acción Trivial
 

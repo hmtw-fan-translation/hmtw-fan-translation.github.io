@@ -386,7 +386,7 @@ El hechicero toma una pizca del polvo del componente y la sopla hacia el objetiv
 
 El hechicero recibe una sabiduría sobrenatural que le permite intuir el significado de señales y presagios mediante la práctica de la rapsodomancia, una forma de adivinación basada en los libros. Así puede **evitar las consecuencias de los fallos o los grandes fallos,** pues ve el futuro y se anticipa al destino fatal.
 
-Si corresponde hacer una prueba del destino y el hechicero tiene tiempo de consultar una página al azar del Codex Sophia y lanzar este hechizo, la DJ roba una carta para la prueba del destino en lugar de la jugadora. Sin enseñársela a las jugadoras, **la DJ describe el contenido de la carta** como si fuera una parábola del Codex Sophia.
+Si corresponde hacer una prueba del destino y el hechicero tiene tiempo de consultar una página al azar del Codex Sophia y lanzar este hechizo, la DJ saca una carta para la prueba del destino en lugar de la jugadora. Sin enseñársela a las jugadoras, **la DJ describe el contenido de la carta** como si fuera una parábola del Codex Sophia.
 
 - Por ejemplo, el X de Espadas podría dar lugar a la descripción: «Y decía que / un hombre apuñalado muchas veces, tendido boca abajo, / puede estar muy herido o muy muerto. / Tiene el rostro vuelto hacia otro lado».
 - La jugadora que lleva al hechicero usa lo que sabe fuera del personaje sobre la iconografía del tarot para interpretar estos resultados dentro del personaje. No se le permite recurrir a ayuda externa (nada de mirar el móvil).

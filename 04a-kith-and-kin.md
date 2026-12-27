@@ -334,7 +334,7 @@ Gasta un punto de Determinación para preguntarle a la DJ: «Si hago X, ¿qué p
 
 #### Talento de areté de los elfos silvanos: Percepción del Entorno
 
-Gasta 2 puntos de Determinación para meditar durante una guardia ([pág. 90](../06a-the-crawl-phase/#p-90)). Roba una carta. Durante la meditación, la DJ te describe tantas «visiones» interesantes como el valor de la carta robada. (Recuerda que las sotas tienen un valor de 11, los caballos tienen un valor de 12, etc.).
+Gasta 2 puntos de Determinación para meditar durante una guardia ([pág. 90](../06a-the-crawl-phase/#p-90)). Saca una carta. Durante la meditación, la DJ te describe tantas «visiones» interesantes como el valor de la carta que haya salido. (Recuerda que las sotas tienen un valor de 11, los caballos tienen un valor de 12, etc.).
 
 Estas visiones son experiencias sensoriales. Por ejemplo, podrías oír el repiqueteo de los dados con los que matan el aburrimiento unos cruzados, oler a un goblin que está cagando por allí cerca, escuchar a dos centinelas que hablan de quién vigila esta noche, sentir la tensión vibrante de una trampa de pinchos encajada en el techo, etcétera.
 

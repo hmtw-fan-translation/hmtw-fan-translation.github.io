@@ -86,7 +86,7 @@ El juego consiste en que uses la cabeza, la tuya, la de la vida real, para resol
 
 Las estadísticas más esenciales de la hoja de aventurero no son los talentos ni los Temas. Las más esenciales son los Vínculos con tus compañeros de gremio.
 
-La economía de cargar Vínculos durante la Exploración y gastarlos durante la Fase de Campamento es esencial para el ritmo de *Su Majestad la Sierpe*. Por eso, no dejes de pensar en formas de implicar a las demás jugadoras.
+La economía de recargar Vínculos durante la Exploración y gastarlos durante la Fase de Campamento es esencial para el ritmo de *Su Majestad la Sierpe*. Por eso, no dejes de pensar en formas de implicar a las demás jugadoras.
 
 - Juega para que los demás aventureros se luzcan. Cuando veas que otro aventurero tiene ocasión de brillar, da un paso atrás. Repartíos el peso de los problemas. Disfrutad de los éxitos de las demás.
 - Sé respetuosa y considerada. Si quieres explorar una historia concreta, habla con las demás jugadoras para asegurarte de que se sienten cómodas con los asuntos que estás explorando. No seas «la típica pesada». Fíjate un poco en el ambiente, joder.

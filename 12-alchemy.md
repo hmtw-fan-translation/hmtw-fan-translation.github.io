@@ -360,7 +360,7 @@ A continuación encontrarás una lista de sustancias de ejemplo para los monstru
 
 **Poción**: Puedes **preguntarle al DJ** por la **ubicación** de una **persona, lugar** o **cosa** cualquiera. El DJ responderá a tu aventurera con un repentino destello de clarividencia profética.
 
-**Aceite**: Todo lo que toca el aceite empieza a **emitir un sonido** como el ladrido de muchos perros. Roba dos veces en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)). Los encuentros que salgan han oído el ruido y se dirigen a esta zona para ver qué pasa. Este efecto dura una guardia.
+**Aceite**: Todo lo que toca el aceite empieza a **emitir un sonido** como el ladrido de muchos perros. Saca dos cartas en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)). Los encuentros que salgan han oído el ruido y se dirigen a esta zona para ver qué pasa. Este efecto dura una guardia.
 
 ### Limo
 
@@ -390,7 +390,7 @@ A continuación encontrarás una lista de sustancias de ejemplo para los monstru
 
 **Poción**: **No puedes ser objetivo de hechizos** (como si llevaras una armadura de hierro) durante una guardia. Tampoco puedes lanzar hechizos.
 
-**Bomba**: El objetivo roba de inmediato en una **tabla de Maleficios** al azar ([pág. 201](../11a-sorcery/#p-201)). El efecto que salga, sea cual sea, tiene su centro en el objetivo.
+**Bomba**: El objetivo saca carta de inmediato en una **tabla de Maleficios** al azar ([pág. 201](../11a-sorcery/#p-201)). El efecto que salga, sea cual sea, tiene su centro en el objetivo.
 
 **Aceite**: Durante una guardia, el aceite **anula cualquier hechizo activo** que afecte a aquello en lo que se unta.
 

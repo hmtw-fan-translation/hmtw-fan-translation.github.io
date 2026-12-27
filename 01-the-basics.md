@@ -56,7 +56,7 @@ El juego se desarrolla en cuatro fases diferenciadas, cada una con su propio est
 
 ### La Fase de Exploración
 
-Durante la Fase de Exploración, el gremio explora una red de mazmorras conectadas entre sí llamada el Inframundo ([pág. 85](../06a-the-crawl-phase/#p-85)). En esta fase, las aventureras ponen a prueba su ingenio y sus habilidades contra fuerzas hostiles para cumplir sus misiones. Durante la Exploración, los jugadores cargan los Vínculos con sus compañeras de gremio ([pág. 26](../02b-the-adventurer/#p-26)). En la Exploración pasarás la mayor parte del tiempo.
+Durante la Fase de Exploración, el gremio explora una red de mazmorras conectadas entre sí llamada el Inframundo ([pág. 85](../06a-the-crawl-phase/#p-85)). En esta fase, las aventureras ponen a prueba su ingenio y sus habilidades contra fuerzas hostiles para cumplir sus misiones. Durante la Exploración, los jugadores recargan los Vínculos con sus compañeras de gremio ([pág. 26](../02b-the-adventurer/#p-26)). En la Exploración pasarás la mayor parte del tiempo.
 
 ### La Fase de Desafío
 
@@ -94,16 +94,16 @@ La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y ap
 
   - Persigue tu misión
   - Acumula riquezas, evita peligros
-  - Carga Vínculos interpretando y cumpliendo condiciones
+  - Recarga Vínculos interpretando y cumpliendo condiciones
 
   1. *Declara una misión activa*
   2. *Transcurre una guardia cuando viajas a la sala siguiente*
-  3. *El DJ roba en la tabla de la Trituradora cada guardia*
+  3. *El DJ saca carta en la tabla de la Trituradora cada guardia*
 
 - **Desafío**
 
   - Lucha contra los moradores del Inframundo
-  - Haz Muescas en la armadura
+  - Marca Muescas en tu armadura
   - Sufre Heridas
 
   0. *Preparar la Escena*
@@ -120,7 +120,7 @@ La Fase de Ciudad ([pág. 147](../09a-the-city-phase/#p-147)) pone el punto y ap
   - Gana Determinación
 
   1. *Acciones de Campamento*
-  2. *Partir el Pan*
+  2. *Compartir una Comida*
   3. *No Hay Descanso para los Malvados*
   4. *Recuperación*
   5. *Terminar la Fase de Campamento*
@@ -198,7 +198,7 @@ El DJ arbitra cómo afectan al mundo las acciones de las aventureras. Para ello,
 
 - «Sí, puedes hacerlo».
 - «Cuéntame más sobre lo que estás haciendo».
-- «Roba para ver si puedes hacerlo».
+- «Saca carta para ver si puedes hacerlo».
 - «No, no puedes hacerlo».
 
 Estas frases (y sus variantes) son las cuatro respuestas básicas que tiene un DJ para contestar a un jugador cuando pregunta: «¿Puede mi personaje hacer…?».
@@ -225,8 +225,8 @@ Si falta uno de estos factores, es hora de pasar a una de las otras respuestas.
 
 Si las acciones de una aventurera fueran a acarrear algún tipo de penalización, el DJ debería dejarlo claro y darle a elegir.
 
-- Si las acciones de una aventurera fueran a llevar mucho tiempo, el DJ debería dejarlo claro. Si el jugador decide emplear ese tiempo, el DJ roba en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)) para representar el paso del tiempo, de forma similar a las reglas de «Avanzar con cuidado» de la [página 91](../06a-the-crawl-phase/#p-91). Roba de los Arcanos Mayores: **las antorchas flaquean** con un resultado de I-V.
-- Si las acciones de una aventurera fueran a hacer mucho ruido, el DJ debería informar de ello. Si el jugador decide arriesgarse a hacer ruido, el DJ roba en la tabla de la Trituradora para representar a un depredador interesado que investiga el alboroto, de forma similar a las reglas de «Ruidos fuertes» de la [página 91](../06a-the-crawl-phase/#p-91). El DJ roba de los Arcanos Mayores: se produce un **encuentro aleatorio** con un resultado de XV-XX.
+- Si las acciones de una aventurera fueran a llevar mucho tiempo, el DJ debería dejarlo claro. Si el jugador decide emplear ese tiempo, el DJ saca carta en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)) para representar el paso del tiempo, de forma similar a las reglas de «Avanzar con cuidado» de la [página 91](../06a-the-crawl-phase/#p-91). Saca carta de los Arcanos Mayores: **las antorchas flaquean** con un resultado de I-V.
+- Si las acciones de una aventurera fueran a hacer mucho ruido, el DJ debería informar de ello. Si el jugador decide arriesgarse a hacer ruido, el DJ saca carta en la tabla de la Trituradora para representar a un depredador interesado que investiga el alboroto, de forma similar a las reglas de «Ruidos fuertes» de la [página 91](../06a-the-crawl-phase/#p-91). El DJ saca carta de los Arcanos Mayores: se produce un **encuentro aleatorio** con un resultado de XV-XX.
 
 #### «Cuéntame más sobre lo que estás haciendo»
 
@@ -246,7 +246,7 @@ El DJ también puede hacer preguntas para aclarar las tácticas que emplearía e
 
 Una vez que el DJ lo tiene claro gracias a «Cuéntame más», puede pasar a una de las otras tres respuestas básicas.
 
-#### «Roba para ver si puedes hacerlo»
+#### «Saca carta para ver si puedes hacerlo»
 
 Cuando una acción está cargada de peligro o su desenlace es incierto, es hora de **hacer una prueba del destino.** Encontrarás una visión general de las pruebas del destino en la [página 8](#p-8).
 
@@ -291,7 +291,7 @@ Al principio de cada sesión, separad los Arcanos Menores y los Mayores en sus d
 
 Hay dos pilas de descartes: una para los Arcanos Menores y otra para los Arcanos Mayores. A medida que se jueguen las cartas, colocadlas en la pila de descartes correspondiente. (De vez en cuando, ciertas reglas os pedirán que miréis la carta superior de una pila de descartes, así que puede ser importante tenerlo en cuenta).
 
-**Siempre que se roba el Loco, se vuelven a barajar los dos mazos al final de la ronda.**
+**Siempre que sale el Loco, se vuelven a barajar los dos mazos al final de la ronda.**
 
 > **¿No tenéis tarot?**
 >
@@ -301,10 +301,10 @@ Hay dos pilas de descartes: una para los Arcanos Menores y otra para los Arcanos
 >
 > Si queréis, podéis reproducir con cartas del tarot el azar de los dados poliédricos.
 >
-> - Los Arcanos Mayores pueden hacer de d20 (si volvéis a robar cuando salga el Mundo [XXI]).
+> - Los Arcanos Mayores pueden hacer de d20 (si sacáis otra carta cuando salga el Mundo [XXI]).
 > - Los palos de los Arcanos Menores pueden reproducir un d4.
 > - Los Arcanos Menores son, en esencia, un d14.
-> - Si dividís los Arcanos Menores por la mitad, obtenéis un d7 un poco raro. Puede hacer de d6 si volvéis a robar con la reina y el rey.
+> - Si dividís los Arcanos Menores por la mitad, obtenéis un d7 un poco raro. Puede hacer de d6 si sacáis otra carta cuando salga la reina o el rey.
 >
 > Y, por último, uno de los tipos de generación más aleatorios y evocadores que se pueden obtener del tarot es la *inspiración*. Si conocéis los «significados» del tarot, podéis usarlos para dar forma a los entornos, los personajes y los acontecimientos de vuestra partida. Si no conocéis la interpretación tradicional del tarot, podéis limitaros a mirar las ilustraciones, que molan mucho, y dejaros inspirar.
 
@@ -329,12 +329,12 @@ El DJ determina qué atributo es el más relevante para el resultado de la prueb
 
 Si el jugador describe que actúa con sigilo o rapidez, el DJ pedirá una prueba de Pentáculos; si describe que actúa con misticismo o elocuencia, el DJ pedirá una prueba de Bastos, y así sucesivamente.
 
-Para hacer una prueba del destino, el jugador roba una carta de Arcanos Menores y suma el atributo asociado al valor de la carta.
+Para hacer una prueba del destino, el jugador saca una carta de Arcanos Menores y suma el atributo asociado al valor de la carta.
 
 ### Ejemplo
 
-- Haces una prueba de Pentáculos y robas un IV de Pentáculos. La puntuación de Pentáculos de tu aventurera es 2. Tu valor total es 6.
-- Haces una prueba de Pentáculos y robas un Caballo de Bastos. La puntuación de Pentáculos de tu aventurera es 2 y un Caballo tiene un valor de 12. Tu valor total es 14.
+- Haces una prueba de Pentáculos y sacas un IV de Pentáculos. La puntuación de Pentáculos de tu aventurera es 2. Tu valor total es 6.
+- Haces una prueba de Pentáculos y sacas un Caballo de Bastos. La puntuación de Pentáculos de tu aventurera es 2 y un Caballo tiene un valor de 12. Tu valor total es 14.
 
 Una prueba del destino tiene cuatro resultados posibles.
 
@@ -348,7 +348,7 @@ Si el valor total es **13 o menos**, el resultado es un **fallo**. El DJ describ
 
 ### Gran éxito
 
-Si el valor total es **14+** *y* el jugador sacó el palo que se ponía a prueba en el robo inicial (no al tentar al destino ni por otra vía), el resultado es un **gran éxito**. La aventurera no solo tiene éxito, sino que lo tiene a lo grande, muy por encima de lo que se esperaba.
+Si el valor total es **14+** *y* el jugador sacó con la primera carta el palo que se ponía a prueba (no al tentar al destino ni por otra vía), el resultado es un **gran éxito**. La aventurera no solo tiene éxito, sino que lo tiene a lo grande, muy por encima de lo que se esperaba.
 
 El DJ debería invitar al jugador a recrearse en lo *impresionante*, lo *fácil*, lo *rápido* o lo *minucioso* que ha sido su éxito.
 
@@ -368,7 +368,7 @@ En la página 182 hay más consejos para el DJ sobre cómo arbitrar las pruebas 
 
 ### Tentar al destino
 
-Si el resultado de la prueba es un fallo, el jugador puede optar por **tentar al destino**. Roba una carta adicional y suma su valor al total original. Si el resultado total de las dos cartas más el atributo es **14+**, la prueba tiene éxito de la forma normal. Nunca puedes lograr un gran éxito si tientas al destino. Si el resultado total es **13 o menos**, la prueba se convierte en un **gran fallo**.
+Si el resultado de la prueba es un fallo, el jugador puede optar por **tentar al destino**. Saca una carta adicional y suma su valor al total original. Si el resultado total de las dos cartas más el atributo es **14+**, la prueba tiene éxito de la forma normal. Nunca puedes lograr un gran éxito si tientas al destino. Si el resultado total es **13 o menos**, la prueba se convierte en un **gran fallo**.
 
 Cuando tientas al destino y obtienes un gran fallo, no solo no consigues lo que te proponías, sino que empeoras aún más las cosas.
 
@@ -380,10 +380,10 @@ Además, un gran fallo impone una penalización mecánica a la aventurera que ha
 
 El Loco tiene un valor de 0.
 
-- Si sacas el Loco en el robo inicial de una prueba del destino, puedes tentar al destino de la forma normal. Esto podría convertir el fallo en un éxito o en un gran fallo.
+- Si sacas el Loco como primera carta de una prueba del destino, puedes tentar al destino de la forma normal. Esto podría convertir el fallo en un éxito o en un gran fallo.
 - Si sacas el Loco al tentar al destino, tu resultado se convierte automáticamente en un gran fallo.
 
-Cuando se robe el Loco, recordad barajar tanto el mazo de Arcanos Menores como el de Arcanos Mayores.
+Cuando salga el Loco, recordad barajar tanto el mazo de Arcanos Menores como el de Arcanos Mayores.
 
 ### Ejemplo de prueba del destino
 
@@ -397,11 +397,11 @@ Cuando se robe el Loco, recordad barajar tanto el mazo de Arcanos Menores como e
 
 **DJ:** Vale, eso será una prueba del destino. Haz una prueba de Pentáculos.
 
-*Phynn roba del mazo de Arcanos Menores y saca un 8 de Espadas. Se da cuenta de que tiene buenas probabilidades, ya que necesita un total de 14.*
+*Phynn saca un 8 de Espadas del mazo de Arcanos Menores. Se da cuenta de que tiene buenas probabilidades, ya que necesita un total de 14.*
 
 **Phynn:** Es un 8 de Espadas más mi puntuación de Pentáculos, que es 2. Eso hace un total de 10. Voy a tentar al destino.
 
-*Phynn vuelve a robar y saca un 10 de Bastos.*
+*Phynn saca otra carta: un 10 de Bastos.*
 
 **Phynn:** Genial. Eso hace un total de 20. Es un éxito.
 
@@ -439,7 +439,7 @@ Si dos jugadores pueden colaborar de forma significativa, el jugador activo obti
 
 Meter a más gente en el asunto no tiene por qué ayudar. Normalmente lo mejor es que la aventurera más capacitada vaya en cabeza y que la ayude la persona que más interés tenga en echar una mano.
 
-La pega de ayudar a otra es que las consecuencias de la prueba afectan a las dos aventureras que participan. Si la prueba del destino tiene éxito, ambas tienen éxito. Si la prueba falla, ambas aventureras fallan. Con todo, es importante señalar que es el jugador que va en cabeza y que de verdad roba quien decide si tienta al destino o no. En el caso de los grandes fallos, ambas aventureras se ven afectadas por igual.
+La pega de ayudar a otra es que las consecuencias de la prueba afectan a las dos aventureras que participan. Si la prueba del destino tiene éxito, ambas tienen éxito. Si la prueba falla, ambas aventureras fallan. Con todo, es importante señalar que es el jugador que va en cabeza y que de verdad saca la carta quien decide si tienta al destino o no. En el caso de los grandes fallos, ambas aventureras se ven afectadas por igual.
 
 #### Ejemplo de prueba del destino con Ventaja
 
@@ -459,7 +459,7 @@ La pega de ayudar a otra es que las consecuencias de la prueba afectan a las dos
 
 **DJ:** Claro, siendo artífice, me cuadra que sepa mucho de cerraduras y mecanismos. Dorian, tienes Ventaja.
 
-*El jugador de Dorian roba y saca un As de Bastos.*
+*El jugador de Dorian saca un As de Bastos.*
 
 **Dorian:** Ay, no. He sacado un 1. Vale, incluso con la Ventaja y mi puntuación de Pentáculos, eso es solo un 7 en total. ¿Queremos tentar al destino?
 
@@ -505,7 +505,7 @@ Como las demás pruebas del destino, las pruebas de grupo están atadas por el d
 
 #### Ejemplo de prueba de grupo
 
-**DJ:** Vale, entonces, por lo que decís, vais a intentar entre todos mantener la puerta cerrada mientras el peritio se estampa contra ella. Creo que eso es una prueba de grupo. ¿Pueden robar el que tenga más Espadas y el que tenga menos?
+**DJ:** Vale, entonces, por lo que decís, vais a intentar entre todos mantener la puerta cerrada mientras el peritio se estampa contra ella. Creo que eso es una prueba de grupo. ¿Pueden sacar carta el que tenga más Espadas y el que tenga menos?
 
 **Dorian:** Yo tengo 3 en Espadas.
 
@@ -515,11 +515,11 @@ Como las demás pruebas del destino, las pruebas de grupo están atadas por el d
 
 **DJ:** Vale, pues os toca a vosotros, Phynn y Chirm.
 
-*El jugador de Chirm roba del mazo de Arcanos Menores y saca un IX de Pentáculos. Al sumar su 2 en Espadas, el total es 11. Chirm tienta al destino y saca un IV de Bastos. Eso da un total de 15. Un éxito.*
+*El jugador de Chirm saca un IX de Pentáculos del mazo de Arcanos Menores. Al sumar su 2 en Espadas, el total es 11. Chirm tienta al destino y saca un IV de Bastos. Eso da un total de 15. Un éxito.*
 
 **Chirm:** Vale, tengo un 15 en total. Es un éxito.
 
-*El jugador de Phynn roba un V de Espadas del mazo de Arcanos Menores. Con su 4 en Espadas, el total es 9. Él también tienta al destino y vuelve a robar: un III de Espadas. A pesar de tener la puntuación de Espadas más alta, solo llega a un total de 12. Es un fallo crítico.*
+*El jugador de Phynn saca un V de Espadas del mazo de Arcanos Menores. Con su 4 en Espadas, el total es 9. Él también tienta al destino y saca otra carta: un III de Espadas. A pesar de tener la puntuación de Espadas más alta, solo llega a un total de 12. Es un fallo crítico.*
 
 **Phynn:** Me cago en la leche. Creía que lo tenía. Pero no, fallo crítico.
 

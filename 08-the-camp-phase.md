@@ -68,7 +68,7 @@ La Fase de Campamento se desarrolla así:
 
 Monta el campamento y realiza una Acción de Campamento.
 
-### 2. Partir el pan
+### 2. Compartir una comida
 
 Consume una ración. Si no puedes, marca el estado Estresado.
 
@@ -107,7 +107,7 @@ Elige a un compañero de gremio y ponte a interpretar con él.
 
 - Comparte un recuerdo. Habla de sus misiones. Pregúntale por su infancia; háblale de la tuya.
 - Termina la conversación de forma significativa, para que la mesa sepa que habéis acabado de hablar.
-- Al final de este intercambio, ambos cargáis el Vínculo que tenéis con el otro.
+- Al final de este intercambio, ambos recargáis el Vínculo que tenéis con el otro.
 
 #### Fabricar Flechas
 
@@ -129,7 +129,7 @@ Explora los alrededores del campamento para intentar encontrar alguna presa que 
 
 Monta guardia, patrulla alrededor de la acampada y prepara medidas contra posibles asaltos.
 
-Si un aventurero realiza la acción de Patrullar, durante el paso 3 de la Fase de Campamento (No Hay Descanso para los Malvados) la DJ roba dos veces en la tabla de la Trituradora y, si lo hay, se queda con un resultado que no sea un encuentro aleatorio.
+Si un aventurero realiza la acción de Patrullar, durante el paso 3 de la Fase de Campamento (No Hay Descanso para los Malvados) la DJ saca dos cartas en la tabla de la Trituradora y, si lo hay, se queda con un resultado que no sea un encuentro aleatorio.
 
 #### Leer un Libro
 
@@ -158,10 +158,10 @@ Sal del campamento sin hacer ruido, asómate a los pasillos y escucha tras las p
 
 Cuando montas el campamento, tienes la oportunidad de llevar a cabo una actividad significativa. Esta no es una lista exhaustiva, sino una estructura para resolver las peticiones más habituales.
 
-- **Camaradería:** Interpreta con otra jugadora. Ambas cargáis vuestros vínculos.
+- **Camaradería:** Interpreta con otra jugadora. Ambas recargáis vuestros vínculos.
 - **Fabricar Flechas:** Rellena tu carcaj hasta tener doce.
 - **Caza:** Si tienes un arma a distancia, haz una prueba de Espadas para conseguir comida.
-- **Patrullar:** La DJ roba dos veces para los encuentros aleatorios y se queda con el resultado sin combate.
+- **Patrullar:** La DJ saca dos cartas para los encuentros aleatorios y se queda con el resultado sin combate.
 - **Leer un Libro:** Hazle a la DJ una pregunta sobre el tema de tu libro.
 - **Descansar y Recuperarse:** Gasta vínculos con carga para curar una dolencia.
 - **Reconocer el Terreno:** Haz una prueba de Pentáculos para obtener pistas sobre las zonas cercanas.
@@ -201,7 +201,7 @@ Si tienes un talento que se pueda usar durante la Fase de Campamento (p. ej., Se
 <div id="p-140"></div>
 
 
-### 2. Partir el pan
+### 2. Compartir una comida
 
 Una vez declaradas las Acciones de Campamento, el gremio se sienta a comer en compañía. **Cada aventurero debe consumir 1 ración en este paso o pasará a estar Estresado.** Si la última vez tampoco comiste, empiezas a **estar famélica** (consulta el recuadro).
 
@@ -213,7 +213,7 @@ La DJ puede aprovechar este paso para introducir una propuesta de interpretació
 
 ### 3. No hay descanso para los malvados
 
-Mientras los aventureros descansan, el Inframundo sigue con sus siniestros asuntos. La DJ debe robar en la tabla de la Trituradora de la mazmorra en la que estén acampados los aventureros ([pág. 91](../06a-the-crawl-phase/#p-91)). Los eventos aleatorios, como una tormenta o una niebla que se levanta, darán ambiente a la Fase de Campamento, pero lo más probable es que no impongan ninguna regla especial. Si sale un encuentro aleatorio, un Desafío interrumpe la Fase de Campamento.
+Mientras los aventureros descansan, el Inframundo sigue con sus siniestros asuntos. La DJ debe sacar carta en la tabla de la Trituradora de la mazmorra en la que estén acampados los aventureros ([pág. 91](../06a-the-crawl-phase/#p-91)). Los eventos aleatorios, como una tormenta o una niebla que se levanta, darán ambiente a la Fase de Campamento, pero lo más probable es que no impongan ninguna regla especial. Si sale un encuentro aleatorio, un Desafío interrumpe la Fase de Campamento.
 
 Se da por hecho que los aventureros se turnan para vigilar el campamento mientras descansan. Si se produce un encuentro aleatorio, la DJ debe determinar al azar quién está de guardia. Una forma sencilla de hacerlo es mirar la carta superior de la pila de descartes de Arcanos Menores: el palo que muestra se corresponde con la senda del aventurero que está de guardia. Si hay varios aventureros de la misma senda, las cartas impares señalan a la jugadora que está a la izquierda de la DJ y las pares, a la que está a su derecha.
 
@@ -224,7 +224,7 @@ Se da por hecho que los aventureros se turnan para vigilar el campamento mientra
   - Un gremio al que pillan durmiendo es muy vulnerable: nadie lleva puesta la armadura ni empuña un arma.
   - Consulta las reglas de sorpresa en la [página 110](../07a-the-challenge-phase/#p-110).
 
-Si una de las jugadoras ha realizado la acción de Patrullar, la DJ roba dos veces en la tabla de la Trituradora y elige, si es posible, un resultado que no sea un encuentro. Solo se produce un Desafío si las dos cartas muestran un encuentro aleatorio; la DJ elige cuál de los dos utiliza.
+Si una de las jugadoras ha realizado la acción de Patrullar, la DJ saca dos cartas en la tabla de la Trituradora y elige, si es posible, un resultado que no sea un encuentro. Solo se produce un Desafío si las dos cartas muestran un encuentro aleatorio; la DJ elige cuál de los dos utiliza.
 
 Una vez resuelto el Desafío, la Fase de Campamento continúa con el paso 4.
 
@@ -283,7 +283,7 @@ El gremio elige una única acción de superficie.
 
 ### 2. Trituradora
 
-La DJ roba en su tabla de la Trituradora y obtiene un evento o encuentro aleatorio.
+La DJ saca carta en su tabla de la Trituradora y obtiene un evento o encuentro aleatorio.
 
 ### 3. Preparar la escena
 
@@ -375,7 +375,7 @@ El gremio está, en general, magullado y hecho polvo. Espera que una Fase de Cam
 
 **DJ:** Guay. La hoguera proyecta vuestras sombras, enormes, sobre los árboles gigantes que os rodean. Crepita alegremente. El canto de las ranas arborícolas casi no se oye, ahogado por el zumbido de esas langostas terribles que os habéis ido encontrando.
 
-### Paso 2: Partir el pan
+### Paso 2: Compartir una comida
 
 **DJ:** ¿Todo el mundo se come una ración?
 
@@ -389,7 +389,7 @@ El gremio está, en general, magullado y hecho polvo. Espera que una Fase de Cam
 
 ### Paso 3: No hay descanso para los malvados
 
-*Como nadie ha realizado la acción de Patrullar, la DJ solo roba una carta del mazo de Arcanos Mayores y saca el Emperador [IV]. La DJ mira la tabla de la Trituradora de la mazmorra para comprobar qué evento va ligado a este resultado. Ve que no es un encuentro aleatorio, así que describe cómo la noche transcurre en calma.*
+*Como nadie ha realizado la acción de Patrullar, la DJ solo saca una carta del mazo de Arcanos Mayores: el Emperador [IV]. La DJ mira la tabla de la Trituradora de la mazmorra para comprobar qué evento va ligado a este resultado. Ve que no es un encuentro aleatorio, así que describe cómo la noche transcurre en calma.*
 
 ### Paso 4: Recuperación
 

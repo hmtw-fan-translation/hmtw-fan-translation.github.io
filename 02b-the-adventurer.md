@@ -24,9 +24,9 @@ Borrador
 
 ### 5 Vínculos
 
-Las relaciones que tienes con cada uno de los demás integrantes de tu gremio se llaman **Vínculos**. Los Vínculos se reflejan en la hoja de aventurero con frases sencillas: «Soy el mentor de Petyr» o «Grendel es mi aliado». Tus Vínculos se cargan cuando los *interpretas a fondo* o cuando *te ponen en peligro*.
+Las relaciones que tienes con cada uno de los demás integrantes de tu gremio se llaman **Vínculos**. Los Vínculos se reflejan en la hoja de aventurero con frases sencillas: «Soy el mentor de Petyr» o «Grendel es mi aliado». Tus Vínculos se recargan cuando los *interpretas a fondo* o cuando *te ponen en peligro*.
 
-Si interpretas un Vínculo a fondo, encarnas la relación que representa ese Vínculo. Las descripciones de los Vínculos de ejemplo que hay más abajo dan sugerencias básicas para interpretarlos; no obstante, la DJ también puede indicar que se cargue el Vínculo por otras muestras de interpretación excelente.
+Si interpretas un Vínculo a fondo, encarnas la relación que representa ese Vínculo. Las descripciones de los Vínculos de ejemplo que hay más abajo dan sugerencias básicas para interpretarlos; no obstante, la DJ también puede indicar que se recargue el Vínculo por otras muestras de interpretación excelente.
 
 - Jugadoras, cuando creáis que lo habéis hecho genial, preguntadle a la DJ sin más. DJ, sed generosas y sinceras.
 
@@ -44,7 +44,7 @@ Tus aliados son compañeros de gremio con los que tienes un trato profesional y 
 
 Ejemplos: Wash y Kaylee, Aragorn y Gandalf
 
-- Carga este Vínculo cuando hagas reír a tu aliado tanto dentro como fuera del personaje.
+- Recarga este Vínculo cuando hagas reír a tu aliado tanto dentro como fuera del personaje.
 
 #### Adversario
 
@@ -52,7 +52,7 @@ Si tienes un problema serio con un compañero de gremio, seguramente seas su adv
 
 Ejemplos: Mal y Jayne, Boromir y Aragorn
 
-- Carga este Vínculo cuando presencies cómo tu adversario falla una prueba del destino.
+- Recarga este Vínculo cuando presencies cómo tu adversario falla una prueba del destino.
 
 #### Grande/Pequeño
 
@@ -60,7 +60,7 @@ Entre una mediana diminuta y su enorme «hermano» trol hay una relación especi
 
 Ejemplo: Éowyn y Merry
 
-- Los dos cargáis este Vínculo cuando tu grande/pequeño te ayuda en una prueba del destino con tu atributo más débil.
+- Los dos recargáis este Vínculo cuando tu grande/pequeño te ayuda en una prueba del destino con tu atributo más débil.
 
 #### Mejor Amigo
 
@@ -68,7 +68,7 @@ No dejarías que tu mejor amigo se fuera de aventuras sin ti. Estáis ahí el un
 
 Ejemplos: Mal y Zoe, Merry y Pippin
 
-- Los dos cargáis este Vínculo cuando le revelas un secreto a tu mejor amigo.
+- Los dos recargáis este Vínculo cuando le revelas un secreto a tu mejor amigo.
 
 #### Amor
 
@@ -76,7 +76,7 @@ Si a las dos jugadoras les parece bien, usa este Vínculo para representar a alg
 
 Ejemplos: Zoe y Wash, Faramir y Éowyn
 
-- Carga este Vínculo cuando hagas algo romántico y empalagoso por tu pareja, ya sea escribirle un soneto de amor desde el personaje o jugarte el cuello para recogerle un ramo de flores.
+- Recarga este Vínculo cuando hagas algo romántico y empalagoso por tu pareja, ya sea escribirle un soneto de amor desde el personaje o jugarte el cuello para recogerle un ramo de flores.
 
 #### Jefe/Secuaz
 
@@ -84,8 +84,8 @@ Las jugadoras pueden ser asalariadas. Cuando otro compañero de gremio y tú ten
 
 Ejemplos: Mal y Wash, Frodo y Sam
 
-- Los jefes cargan este Vínculo cuando le dan a su secuaz un pago o una compensación que hayan acordado.
-- Los secuaces cargan este Vínculo cuando usan una de sus Acciones de Campamento para beneficiar a su jefe, pero no a sí mismos.
+- Los jefes recargan este Vínculo cuando le dan a su secuaz un pago o una compensación que hayan acordado.
+- Los secuaces recargan este Vínculo cuando usan una de sus Acciones de Campamento para beneficiar a su jefe, pero no a sí mismos.
 
 
 <div id="p-27"></div>
@@ -97,8 +97,8 @@ Ya sea su padre, una figura paterna o simplemente el líder del gremio, un mento
 
 Ejemplos: el pastor Book y River, Gandalf y Frodo
 
-- Los discípulos cargan este Vínculo cuando le piden consejo a su mentor y este se lo da.
-- Los mentores cargan este Vínculo cuando un discípulo sigue su consejo.
+- Los discípulos recargan este Vínculo cuando le piden consejo a su mentor y este se lo da.
+- Los mentores recargan este Vínculo cuando un discípulo sigue su consejo.
 
 #### Rival
 
@@ -106,7 +106,7 @@ Compites con tu rival. Puede que los dos vayáis detrás de la misma mujer, del 
 
 Ejemplo: Legolas y Gimli
 
-- Carga este Vínculo cuando presencies cómo tu rival supera una prueba del destino.
+- Recarga este Vínculo cuando presencies cómo tu rival supera una prueba del destino.
 
 #### Hermano
 
@@ -114,7 +114,7 @@ Vuestras primeras aventuras fueron los asaltos al tarro de las galletas de vuest
 
 Ejemplos: Simon y River, Boromir y Faramir
 
-- Carga este Vínculo cuando ayudes a tu hermano en una prueba del destino.
+- Recarga este Vínculo cuando ayudes a tu hermano en una prueba del destino.
 
 #### Amor No Correspondido
 
@@ -122,7 +122,7 @@ Es que no le gustas tanto. Si a las dos jugadoras les parece bien, usa este Vín
 
 Ejemplos: Simon y Kaylee, Aragorn y Éowyn
 
-- Carga este Vínculo cuando tengas un detalle con tu amor y te haga un desaire o te rechace.
+- Recarga este Vínculo cuando tengas un detalle con tu amor y te haga un desaire o te rechace.
 
 #### Protegido
 
@@ -130,7 +130,7 @@ Tienes un compañero de gremio por el que velas. Es importante que sobreviva.
 
 Ejemplo: Frodo, River
 
-- Cuando tu Protegido sobreviva a un Desafío entero sin recibir ninguna Herida, carga este Vínculo.
+- Cuando tu Protegido sobreviva a un Desafío entero sin recibir ninguna Herida, recarga este Vínculo.
 
 > **Los vínculos negativos y «la típica pesada»**
 >
@@ -295,7 +295,7 @@ Hacen falta agallas para sobrevivir. Eso se representa con un recurso llamado **
 
 Puedes usar la Determinación de las siguientes formas:
 
-- Cuando la DJ pide una prueba del destino, puedes gastar un punto de Determinación para obtener Ventaja en la prueba. **Esto solo se puede hacer antes de realizar la prueba**. La Ventaja te permite sumar +3 al resultado total del robo.
+- Cuando la DJ pide una prueba del destino, puedes gastar un punto de Determinación para obtener Ventaja en la prueba. **Esto solo se puede hacer antes de realizar la prueba**. La Ventaja te permite sumar +3 al resultado total de la prueba.
 - Puedes gastar un punto de Determinación para obtener Ventaja en una Acción de Desafío y sumar +3 al valor total.
 - Algunos talentos exigen gastar Determinación.
 

@@ -145,7 +145,7 @@ Cuando todos los jugadores y todos los personajes del DJ han tenido un turno (y 
 
 Evalúa rápidamente cómo está el Desafío en ese momento. Si parece claro que el gremio ha vencido, haz que las enemigas se rindan. Si el gremio está en una mala situación, pregunta a los jugadores si quieren retirarse.
 
-Si el Desafío continúa, las acciones bocabajo de cada enemiga y aventurera se dejan bocabajo. Las cartas de Desafío que te queden en la mano se descartan. Si en esta ronda se robó el Loco (tanto si se jugó como si no), baraja tanto el mazo de Arcanos Menores como el de Arcanos Mayores antes de repartir cartas nuevas.
+Si el Desafío continúa, las acciones bocabajo de cada enemiga y aventurera se dejan bocabajo. Las cartas de Desafío que te queden en la mano se descartan. Si en esta ronda ha salido el Loco (tanto si se jugó como si no), baraja tanto el mazo de Arcanos Menores como el de Arcanos Mayores antes de repartir cartas nuevas.
 
 Al empezar la nueva ronda, repite dónde está cada personaje y qué está pasando para que nadie en la mesa se pierda.
 
@@ -175,13 +175,13 @@ Para escapar con éxito, el gremio tiene que hacer una **prueba de grupo de Pent
 
 Cuando una enemiga o un peligro daña a una aventurera, esta sufre una Herida. Cuando recibas una Herida, elige una de las siguientes opciones:
 
-- Hacer una Muesca en una pieza de armadura
+- Marcar una Muesca en una pieza de armadura
 - Herir un talento (hasta dos, como máximo)
 - Marcar el estado Tambaleante
 - Marcar el estado Malherido
 - Marcar el estado Puertas de la Muerte
 
-Puedes elegir las opciones anteriores en el orden que quieras: marcar cualquier estado, Herir cualquier talento o hacer una Muesca en cualquier armadura que lleves puesta. Sin embargo, a medida que recibas Heridas y marques estados, tendrás menos opciones disponibles. Por ejemplo, si ya has Herido dos talentos, no puedes Herir ninguno más y debes elegir otra opción. Del mismo modo, si ya estás Malherido, *debes* marcar Puertas de la Muerte la próxima vez que recibas una Herida. Ten en cuenta que las Heridas no pueden hacerte marcar el estado Estresado.
+Puedes elegir las opciones anteriores en el orden que quieras: marcar cualquier estado, Herir cualquier talento o marcar una Muesca en cualquier armadura que lleves puesta. Sin embargo, a medida que recibas Heridas y marques estados, tendrás menos opciones disponibles. Por ejemplo, si ya has Herido dos talentos, no puedes Herir ninguno más y debes elegir otra opción. Del mismo modo, si ya estás Malherido, *debes* marcar Puertas de la Muerte la próxima vez que recibas una Herida. Ten en cuenta que las Heridas no pueden hacerte marcar el estado Estresado.
 
 **Consulta la [página 31](../02b-the-adventurer/#p-31) para obtener más información sobre los estados.**
 
@@ -191,11 +191,11 @@ Puedes elegir las opciones anteriores en el orden que quieras: marcar cualquier 
 >
 > – William Shakespeare, Ricardo II
 
-### Hacer Muescas en la armadura
+### Marcar Muescas en la armadura
 
 Las armaduras y los escudos pueden absorber Heridas.
 
-Cuando vayas a sufrir una Herida, puedes optar por hacer una Muesca en cualquier armadura, yelmo o escudo que lleves puesto. Cuando a una pieza de armadura le quedan 0 Muescas, queda Destruida.
+Cuando vayas a sufrir una Herida, puedes optar por marcar una Muesca en cualquier armadura, yelmo o escudo que lleves puesto. Cuando a una pieza de armadura le quedan 0 Muescas, queda Destruida.
 
 Los objetos Destruidos solo se pueden reparar durante la Fase de Ciudad y no proporcionan ningún beneficio hasta que se reparan.
 
@@ -305,7 +305,7 @@ Más adelante, tus compañeras de gremio pueden realizar la Acción de Ciudad Ce
 
 Un gremio llamado las Serpientes Acorazadas se ha topado con seis saqueadores goblins en un pasillo largo y oscuro del Castillo de los Destinos Cruzados.
 
-El DJ robó una Disposición al azar para los goblins ([pág. 100](../06b-the-crawl-phase/#p-100)) y resultó que tenían ganas de discutir (es decir, estaban enfadados). El gremio habló con los goblins y descubrió que los habían contratado para vigilar la guarida de una esfinge que en ese momento estaba en otra parte. El gremio tiene asuntos que atender en las salas que hay más allá de los goblins, y los goblins no están dispuestos a dejarlos pasar. Las relaciones diplomáticas se rompen.
+El DJ sacó una Disposición al azar para los goblins ([pág. 100](../06b-the-crawl-phase/#p-100)) y resultó que tenían ganas de discutir (es decir, estaban enfadados). El gremio habló con los goblins y descubrió que los habían contratado para vigilar la guarida de una esfinge que en ese momento estaba en otra parte. El gremio tiene asuntos que atender en las salas que hay más allá de los goblins, y los goblins no están dispuestos a dejarlos pasar. Las relaciones diplomáticas se rompen.
 
 El gremio está formado por Daria la chamana (orca, Senda de Bastos), Fergus Crowell el alquimista (humano, Senda de Copas) y Chirm la acróbata (una asesina elfa silvana, Senda de Pentáculos).
 
@@ -399,7 +399,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 
 *Fergus no ha sufrido ningún daño en lo que va de esta Exploración, así que marca Tambaleante.*
 
-*Chirm ya está Tambaleante. Lleva armadura ligera y yelmo, así que hace una Muesca en el yelmo. Los yelmos solo pueden absorber 1 Herida, así que el suyo queda Destruido. El jugador de Chirm borra el yelmo de su hoja.*
+*Chirm ya está Tambaleante. Lleva armadura ligera y yelmo, así que marca una Muesca en el yelmo. Los yelmos solo pueden absorber 1 Herida, así que el suyo queda Destruido. El jugador de Chirm borra el yelmo de su hoja.*
 
 *El DJ pone la carta que ha jugado encima de la pila de descartes de Arcanos Mayores.*
 
@@ -587,7 +587,7 @@ Para pasar la hoja del péndulo, tendréis que usar una acción de Eludir. O sea
 
 *Como Daria es la última en actuar, el Desafío continúa con el paso 5 (terminar la ronda) una vez resueltas las acciones menores.*
 
-*Como se ha robado el Loco, se vuelven a barajar tanto el mazo de Arcanos Menores como el de Arcanos Mayores.*
+*Como ha salido el Loco, se vuelven a barajar tanto el mazo de Arcanos Menores como el de Arcanos Mayores.*
 
 *En la práctica, la mayoría de los Desafíos terminan en cuanto uno de los bandos intenta destrabarse. Si los jugadores quisieran aprovechar que van ganando y el DJ quisiera seguir usando la Fase de Desafío, la partida continuaría así:*
 

@@ -77,7 +77,7 @@ aspirante a caballera, reina depuesta, pirata encantadora, gladiadora retirada, 
 
 #### Égida
 
-Si llevas un escudo intacto y vas a sufrir un efecto de origen físico (un ataque, una trampa, etc.), puedes optar por **hacerle una Muesca al escudo en lugar de sufrir el efecto.**
+Si llevas un escudo intacto y vas a sufrir un efecto de origen físico (un ataque, una trampa, etc.), puedes optar por **marcar una Muesca en el escudo en lugar de sufrir el efecto.**
 
 #### Ojo Fatídico
 
@@ -152,7 +152,7 @@ Si empuñas un arma cuerpo a cuerpo con ambas manos durante un Desafío, puedes 
 
 Como Acción de Campamento, cuéntale a tu gremio la historia de alguna de tus aventuras pasadas. Puede ser una aventura que hayas jugado con este personaje o una de su trasfondo. Cada uno de vosotros (tú y todos los que te escuchen e interpreten un poco contigo) puede elegir **uno** de los siguientes beneficios:
 
-- Puede **cargar un Vínculo sin carga**.
+- Puede **recargar un Vínculo sin carga**.
 - Obtiene un **punto adicional de Determinación;** esto puede hacer que su Determinación llegue a 5.
 
 > **Un recordatorio**
@@ -305,7 +305,7 @@ Puedes usar este talento una vez por ronda.
 
 #### Canto Elevado
 
-Este talento te da una nueva Acción de Campamento: **Entonar el Canto Elevado.** Cuando Entones el Canto Elevado, recita para la mesa al menos dos estrofas de poesía épica. Si lo haces, puedes elegir de la pila de descartes de Arcanos Menores tantas cartas como tus Copas. Estas cartas se llaman **cartas de inspiración**. Repártelas entre los demás jugadores; puedes quedarte una. Ningún jugador puede tener nunca más de una carta de inspiración. Las cartas de inspiración se pueden gastar como acciones durante un Desafío. También puedes gastar tu carta de inspiración en vez de robar del mazo cuando hagas una prueba del destino o tientes al destino. Las cartas de inspiración duran hasta que se usan o hasta el final de la sesión, lo que ocurra primero.
+Este talento te da una nueva Acción de Campamento: **Entonar el Canto Elevado.** Cuando Entones el Canto Elevado, recita para la mesa al menos dos estrofas de poesía épica. Si lo haces, puedes elegir de la pila de descartes de Arcanos Menores tantas cartas como tus Copas. Estas cartas se llaman **cartas de inspiración**. Repártelas entre los demás jugadores; puedes quedarte una. Ningún jugador puede tener nunca más de una carta de inspiración. Las cartas de inspiración se pueden gastar como acciones durante un Desafío. También puedes gastar tu carta de inspiración en vez de sacar una del mazo cuando hagas una prueba del destino o tientes al destino. Las cartas de inspiración duran hasta que se usan o hasta el final de la sesión, lo que ocurra primero.
 
 #### Maestro del Saber
 
@@ -347,7 +347,7 @@ Puedes contrarrestar los efectos de la hechicería con un esfuerzo de voluntad. 
 
 - Puedes impedir que las hechiceras enemigas lancen hechizos en combate. Durante los Desafíos, si puedes percibir a una hechicera lanzando un hechizo, puedes **gastar un punto de Determinación para Recitar Conjuro como interrupción.**
   - Si tu valor de Recitar Conjuro es mayor que el valor total de la hechicera enemiga, su hechizo se disipa.
-  - Si tu valor de Recitar Conjuro es igual o menor que el valor total de la enemiga, el hechizo se disipa, pero la magia se tuerce y debes robar en la **tabla de maleficios** (apéndice A, [pág. 201](../11a-sorcery/#p-201)).
+  - Si tu valor de Recitar Conjuro es igual o menor que el valor total de la enemiga, el hechizo se disipa, pero la magia se tuerce y debes sacar carta en la **tabla de maleficios** (apéndice A, [pág. 201](../11a-sorcery/#p-201)).
 - Puedes anular un hechizo que ya esté en juego. Puedes gastar un punto de Determinación para poner fin de inmediato a los efectos en curso de un hechizo.
 
 #### Taumaturgia
@@ -396,7 +396,7 @@ Puedes lanzar hechizos del Empíreo. El Empíreo es un lugar luminoso y sagrado.
 
 Cuando uses la Acción de Campamento Hacer un Pacto, carga un **componente** de hechizo de tu elección por cada pacto que hagas. Puedes gastar esta carga en lugar de un punto de Determinación para lanzar el hechizo, aunque para darle mayor potencia tendrás que seguir gastando Determinación adicional.
 
-Cada componente solo se puede cargar una vez. Tu pacto dura hasta que se rompe o hasta que se lanza el hechizo. Los componentes permanecen con carga hasta que se lanza el hechizo o hasta que rompes el pacto. Si rompes el pacto, roba en la tabla de **maleficios** (apéndice A, [pág. 201](../11a-sorcery/#p-201)).
+Cada componente solo se puede cargar una vez. Tu pacto dura hasta que se rompe o hasta que se lanza el hechizo. Los componentes permanecen con carga hasta que se lanza el hechizo o hasta que rompes el pacto. Si rompes el pacto, saca carta en la tabla de **maleficios** (apéndice A, [pág. 201](../11a-sorcery/#p-201)).
 
 #### Devorar a los vivos
 

@@ -105,7 +105,7 @@ Este juego se centra en las experiencias personales de los aventureros que explo
 
 Las jugadoras interpretan a personajes fantásticos. Sin embargo, el juego está diseñado para que estos aventureros parezcan reales, y por eso insiste siempre en las necesidades «humanas» básicas. Los aventureros pasarán frío y hambre, se emborracharán, se pondrán cachondos, se estresarán, serán felices, sufrirán heridas, etc. Así, las jugadoras pueden meterse de lleno en la experiencia de su aventurero.
 
-La metamoneda esencial del juego son los Vínculos que los aventureros comparten entre sí. Cuando las jugadoras interpretan con sus compañeros de gremio, cargan estos Vínculos. Después, gastan estas cargas para recuperarse de los males físicos y mentales que han acumulado en sus incursiones en la mazmorra.
+La metamoneda esencial del juego son los Vínculos que los aventureros comparten entre sí. Cuando las jugadoras interpretan con sus compañeros de gremio, recargan estos Vínculos. Después, gastan estas cargas para recuperarse de los males físicos y mentales que han acumulado en sus incursiones en la mazmorra.
 
 ## Criterio, no reglas
 

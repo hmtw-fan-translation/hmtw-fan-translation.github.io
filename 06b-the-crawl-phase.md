@@ -323,7 +323,7 @@ Cuando sus necesidades están cubiertas, las criaturas sienten alegría o felici
 
 **Jaesh:** Venga ya, nena. No te pongas así.
 
-*Toda la mesa se ríe y Jaesh carga sus Vínculos con los aventureros que son sus Aliados.*
+*Toda la mesa se ríe y Jaesh recarga sus Vínculos con los aventureros que son sus Aliados.*
 
 **DJ:** Espera, ¿estás intentando camelarte a la puerta mágica con cara para que se abra?
 
@@ -333,9 +333,9 @@ Cuando sus necesidades están cubiertas, las criaturas sienten alegría o felici
 
 *La DJ razona que la puerta mágica tiene motivaciones sociales básicas, porque en sus notas pone que la puerta puede mantener una conversación razonable, puede informar de lo que ve y sabe mucho sobre esta zona del Inframundo. Supone que nadie ha sido nunca amable de verdad con la puerta y que seguramente solo la han visto como un obstáculo que superar. Establece que la Disposición inicial de la puerta es sorpresa leve.*
 
-**DJ:** La puerta parece sorprendida. Da la impresión de que nadie la ha tratado bien en la vida. Venga, roba para una prueba de Bastos con Ventaja.
+**DJ:** La puerta parece sorprendida. Da la impresión de que nadie la ha tratado bien en la vida. Venga, saca carta para una prueba de Bastos con Ventaja.
 
-*La jugadora de Jaesh roba del mazo de Arcanos Menores y saca una Sota de Pentáculos. Jaesh suma su atributo de Bastos, que es 4, y obtiene un total de 15.*
+*La jugadora de Jaesh saca una Sota de Pentáculos del mazo de Arcanos Menores. Jaesh suma su atributo de Bastos, que es 4, y obtiene un total de 15.*
 
 *La DJ decide que el éxito mueve la Disposición de la sorpresa a una emoción relacionada y elige alegría leve (satisfacción).*
 
@@ -349,9 +349,9 @@ Cuando sus necesidades están cubiertas, las criaturas sienten alegría o felici
 
 **Jaesh:** Claro. Me voy a pasar un rato leyéndole un cuento de ese libro ilustrado que llevo. Y me aseguro de enseñarle los dibujos al pasar las páginas.
 
-**DJ:** Eso os va a llevar un ratito. Voy a robar en la Trituradora, a ver si vuestras antorchas parpadean, pero claro, puedes hacerlo.
+**DJ:** Eso os va a llevar un ratito. Voy a sacar carta en la Trituradora, a ver si vuestras antorchas parpadean, pero claro, puedes hacerlo.
 
-*La DJ roba del mazo de Arcanos Mayores para ver si la fuente de luz del gremio se atenúa mientras pierden el tiempo. No saca un I-V, así que continúa la escena.*
+*La DJ saca carta del mazo de Arcanos Mayores para ver si la fuente de luz del gremio se atenúa mientras pierden el tiempo. No saca un I-V, así que continúa la escena.*
 
 **DJ:** Vale, después del cuento, la puerta parece agradecidísima. Dice: «Ha sido magnífico. Qué voz tan potente tienes para leer. Te daré una pista. La contraseña es una palabra de seis letras que designa una herramienta o un arma para golpear».
 

@@ -43,7 +43,7 @@ Guarda ese dinero para cuando vengan mal dadas. Deja los objetos y las monedas q
 
 Canta por unas monedas en calles y tabernuchas.
 
-- Roba del mazo de Arcanos Menores. **Ganas tanto oro** como el **valor numérico de la carta que robes + tu atributo de Bastos**.
+- Saca una carta del mazo de Arcanos Menores. **Ganas tanto oro** como el **valor numérico de la carta + tu atributo de Bastos**.
 
 #### Construir
 
@@ -63,7 +63,7 @@ Fúndete todo lo que has ganado en vino y putas.
 
 - Si gastas el 50 % del oro que has traído, obtienes **1 PX.**
 - Si gastas el 100 % del oro que has traído, obtienes **2 PX**.
-- Además, el DJ roba un Arcano Mayor y consulta la tabla de **Resaca** de la página siguiente para ver si después surge alguna complicación.
+- Además, el DJ saca un Arcano Mayor y consulta la tabla de **Resaca** de la página siguiente para ver si después surge alguna complicación.
 
 Irse de Juerga es una forma fácil, y casi sin cuentas, de sacar un beneficio apreciable. Imita un clásico del género: héroes como Conan, o Fafhrd y el Ratonero Gris, que despilfarran el botín de la última aventura y empiezan cada historia sin un duro.
 
@@ -215,7 +215,7 @@ Los DJ deberían preguntarse: ¿cómo han cambiado el Inframundo las acciones de
 
 #### Contratos de ejemplo
 
-Aquí tienes unos cuantos contratos que podrían estar en el tablón de anuncios de la taberna del barrio. Roba ~5 cartas para crear un tablón de anuncios.
+Aquí tienes unos cuantos contratos que podrían estar en el tablón de anuncios de la taberna del barrio. Saca ~5 cartas para crear un tablón de anuncios.
 
 | Carta | Contrato |
 | --- | --- |

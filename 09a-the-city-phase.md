@@ -56,7 +56,7 @@ Borrad la hazaña más antigua de vuestro registro. Entre todos, anotad en el re
 
 ### 3. Eventos de Ciudad
 
-El DJ roba para determinar un evento aleatorio en su tabla de Eventos de Ciudad.
+El DJ saca carta para determinar un evento aleatorio en su tabla de Eventos de Ciudad.
 
 ### 4. Entregar contratos
 
@@ -134,7 +134,7 @@ Si volvéis a la Ciudad sin haber logrado nada desde vuestra última visita, bor
 
 En la Ciudad no hay quien se aburra. Cuando volvéis a la superficie a trompicones, os adentráis en una metrópolis caótica con todas sus intrigas, su política y su espectáculo.
 
-Antes de jugar, el DJ debería elaborar una **tabla de Eventos de Ciudad** que detalle los posibles eventos que enmarcan la visita del gremio. Durante este paso, el DJ roba una carta de los Arcanos Mayores, consulta esta tabla e interpreta el resultado.
+Antes de jugar, el DJ debería elaborar una **tabla de Eventos de Ciudad** que detalle los posibles eventos que enmarcan la visita del gremio. Durante este paso, el DJ saca una carta de los Arcanos Mayores, consulta esta tabla e interpreta el resultado.
 
 Los resultados no tienen por qué ocurrir al instante. Por ejemplo, si el DJ saca un rumor en la tabla de Eventos de Ciudad, puede hacer que una tendera o quien ofrece el contrato se lo cuente al gremio mientras se juega la Fase de Ciudad.
 
@@ -202,7 +202,7 @@ Consulta esta tabla cuando saques un XXI en la tabla de Eventos de Ciudad.
 | I. | **Rip Van Winkle:** El tiempo discurre de forma extraña en el Inframundo. Volvéis a la Ciudad 100 años enteros después de haberos marchado. Vuestra descendencia ha envejecido y vuestras amantes están muertas. |
 | II. | **La Estrella Rojo Sangre:** Un cometa pende sobre la Ciudad: un churretón menstrual que mancha el cielo de día y de noche. Su enfermiza luz pardorrojiza provoca insomnio en la Ciudad. Todo el mundo con quien os cruzáis está demacrado y ojeroso, aferrado a duras penas a la cordura. Vosotros tampoco podéis dormir. Empezad la siguiente Fase de Exploración Estresados. |
 | III. | **Brumas:** De las bocas del Inframundo se alza una niebla de color esmeralda que tapa el sol. Esta fase transcurre en una noche antinatural e interminable. |
-| IV. | **El Distrito Antiguo:** Un distrito de la Ciudad que llevaba siglos sin existir resurge de entre las brumas del tiempo. Sus habitantes son de otra época y no entienden en absoluto dónde están ni cómo han llegado aquí. Roba un distrito adicional, según las reglas del apéndice D: Creación de la Ciudad. Este distrito pasa a formar parte de la Ciudad actual. |
+| IV. | **El Distrito Antiguo:** Un distrito de la Ciudad que llevaba siglos sin existir resurge de entre las brumas del tiempo. Sus habitantes son de otra época y no entienden en absoluto dónde están ni cómo han llegado aquí. Saca carta para obtener un distrito adicional, según las reglas del apéndice D: Creación de la Ciudad. Este distrito pasa a formar parte de la Ciudad actual. |
 | V. | **La Lluvia de Sangre:** Unas nubes rojas, hinchadas como pústulas, empiezan a descargar sangre. La sangre corre en regueros por las calles, contamina los aljibes y lo mancha todo. Es un asco. |
 | VI. | **Sueños:** Los sueños empiezan a vagar por la Ciudad. Un marido empieza a tener los sueños de su mujer. Una mercadera de heno empieza de pronto a tener los sueños de su vecina, una pañera. La arzobispa empieza a tener los sueños de la princesa fruto de la endogamia encerrada en la Torre de la Prohibición. Cada jugador debe contarle a otro jugador un secreto, con el que sueña su aventurera. |
 | VII. | **La Catástrofe del Limo:** Alguna aventurera descerebrada se trajo a la Ciudad una cría de limo verde. Creció a toda prisa y se tragó la comida de la posada, los caballos, los establos y manzanas enteras de la ciudad. Antes de que lo derrotaran con un incendio, devoró un distrito entero. Elimina de la Ciudad un distrito al azar. |
@@ -270,7 +270,7 @@ Cuando el gremio visita la Ciudad, tiene algo de tiempo libre para que cada cual
 - **Pasar la Gorra:** Consigue tanto oro como una carta al azar + Bastos.
 - **Construir:** Construye una infraestructura pública por 50 mo por cada sílaba de su descripción.
 - **Acción de Campamento:** Aunque sea de menor alcance, puedes usar una Acción de Campamento si quieres.
-- **Irse de Juerga:** Gasta el 50 % de tu oro a cambio de 1 PX. Gasta el 100 % a cambio de 2 PX. En ambos casos, roba en la tabla de Resaca.
+- **Irse de Juerga:** Gasta el 50 % de tu oro a cambio de 1 PX. Gasta el 100 % a cambio de 2 PX. En ambos casos, saca carta en la tabla de Resaca.
 - **Encargar una Obra:** Habla con una artesana para encargarle un objeto personalizado, hecho a medida.
 - **Celebrar un Funeral:** Honra la vida de una compañera caída para que su jugador recupere 1 PX por cada 100 mo gastadas.
 - **Preparar Componentes:** Reúne los componentes necesarios para lanzar hechizos. Cada componente ocupa un hueco de mochila.

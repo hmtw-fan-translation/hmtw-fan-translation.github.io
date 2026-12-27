@@ -101,7 +101,7 @@ El pienso viene a ser las raciones de los animales. En cada Fase de Campamento, 
 
 La armadura es lo único que se interpone entre una espada y tus órganos, tan blanditos ellos. Hay armaduras de muy diversos estilos, hechuras y materiales. Su aspecto lo decide la aventurera que la encarga y la lleva.
 
-Las armaduras se dividen en **armadura ligera, armadura de hierro** y **armadura de acero.** Puedes hacer una Muesca en la armadura en vez de sufrir una Herida. Cada tipo de armadura puede recibir un número determinado de Muescas antes de quedar Destruida. Como las armaduras abultan y pesan, ocupan cierto número de huecos de cinturón mientras las llevas puestas.
+Las armaduras se dividen en **armadura ligera, armadura de hierro** y **armadura de acero.** Puedes marcar una Muesca en la armadura en vez de sufrir una Herida. Cada tipo de armadura puede recibir un número determinado de Muescas antes de quedar Destruida. Como las armaduras abultan y pesan, ocupan cierto número de huecos de cinturón mientras las llevas puestas.
 
 La **armadura ligera** está pensada para moverse con comodidad; por lo general, se puede llevar debajo de la ropa normal, o puede tener el aspecto de un atuendo refinado. Entre las formas habituales de armadura ligera están los jubones de cuero, las pieles al estilo orco y las armaduras de hueso. La armadura ligera puede **absorber 1 Muesca.**
 
@@ -240,7 +240,7 @@ La manteca es la grasa del cerdo. Arde bien, se puede usar como lubricante para 
 
 #### Sanguijuelas
 
-Las sanguijuelas extraen la mala sangre y dejan que la buena flema amarilla y la bilis reinen en tu cuerpo envenenado. Puedes aplicarle sanguijuelas a otra aventurera con la Acción de Campamento Usar un Objeto. Si lo haces, roba una carta. Si robas una carta de Espadas o de Pentáculos, no pasa nada. Si robas una carta de Copas o de Bastos, cuenta como si la aventurera a la que se las has aplicado hubiera quemado **2 cargas** para **curar una dolencia** ([pág. 97](../06b-the-crawl-phase/#p-97)).
+Las sanguijuelas extraen la mala sangre y dejan que la buena flema amarilla y la bilis reinen en tu cuerpo envenenado. Puedes aplicarle sanguijuelas a otra aventurera con la Acción de Campamento Usar un Objeto. Si lo haces, saca una carta. Si es de Espadas o de Pentáculos, no pasa nada. Si es de Copas o de Bastos, cuenta como si la aventurera a la que se las has aplicado hubiera quemado **2 cargas** para **curar una dolencia** ([pág. 97](../06b-the-crawl-phase/#p-97)).
 
 #### Ganzúa
 
@@ -463,7 +463,7 @@ Cubiertos de barro y sangre, los Cuatro Ases vuelven a la superficie dando tumbo
 
 ### Paso 3. Eventos de Ciudad
 
-*El DJ roba del mazo de Arcanos Mayores y consulta la tabla de Eventos de Ciudad. Saca el Colgado [XII], que da un rumor:*
+*El DJ saca carta del mazo de Arcanos Mayores y consulta la tabla de Eventos de Ciudad. Sale el Colgado [XII], que da un rumor:*
 
 > *Una estrella caída habita en una isla del Foso Infinito, y su hija la acompañó al exilio. Los dos seres estelares se hacen un lío adorable con la cultura humana. La estrella desea que alguien se case con su hija. Como dote, la estrella concederá un deseo a cualquiera que se case con ella. Eso sí, será la hija quien interprete el deseo. Más vale tenerla contenta si no quieres que el deseo te salga rana.*
 
@@ -559,9 +559,9 @@ Cubiertos de barro y sangre, los Cuatro Ases vuelven a la superficie dando tumbo
 
 **Lucind:** Pues, como lo mío es sobre todo lo académico, me voy a plantar en las plazas de la Ciudad a soltar peroratas a grito pelado sobre temas académicos.
 
-*Todos se echan unas buenas risas al imaginárselo. Tanto Weela como Alisander tienen el Vínculo de aliado con Lucind, así que el jugador de Lucind carga sus Vínculos con esos dos personajes.*
+*Todos se echan unas buenas risas al imaginárselo. Tanto Weela como Alisander tienen el Vínculo de aliado con Lucind, así que el jugador de Lucind recarga sus Vínculos con esos dos personajes.*
 
-*Lucind roba del mazo de Arcanos Menores y saca un Caballo de Espadas. Como los caballos tienen un valor de 12, le suma su 1 en Bastos y obtiene un total de 13 de oro en donativos por su actuación en público.*
+*Lucind saca un Caballo de Espadas del mazo de Arcanos Menores. Como los caballos tienen un valor de 12, le suma su 1 en Bastos y obtiene un total de 13 de oro en donativos por su actuación en público.*
 
 **DJ:** ¿Alisander?
 
@@ -583,7 +583,7 @@ Cubiertos de barro y sangre, los Cuatro Ases vuelven a la superficie dando tumbo
 
 **Lucind:** Yo me acerco, intento acariciar a la rata y luego leo el tablón de anuncios.
 
-*El DJ ha preparado de antemano una tabla de contratos. Roba 5 cartas y le lee al gremio los contratos correspondientes.*
+*El DJ ha preparado de antemano una tabla de contratos. Saca 5 cartas y le lee al gremio los contratos correspondientes.*
 
 *El gremio interpreta la escena en grupo. Por un motivo u otro, ninguno de los contratos les resulta muy apetecible. En la última Exploración no completaron la misión de Alisander, así que van a seguir persiguiendo ese objetivo. Comentan por encima qué pistas creen tener. El gremio decide intentar llegar a la mazmorra del Sepulcro de los Titanes.*
 

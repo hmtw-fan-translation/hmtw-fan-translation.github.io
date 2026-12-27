@@ -68,7 +68,7 @@ Las mazmorras se dividen en distintas **salas**. Una sala puede ser cualquier es
 
 Mientras el gremio explora cada sala, unos eventos aleatorios llamados la **Trituradora** crean tensión. La Trituradora representa el paso del tiempo: antorchas que se consumen, monstruos que patrullan y otros peligros.
 
-**Cada nivel de la mazmorra tiene un mapa y una tabla de la Trituradora, ambos llenos de cosas interesantes por descubrir.** Cuando las jugadoras viajan a una sala nueva, la DJ mira la descripción de la sala. Al mismo tiempo, roba una carta al azar del mazo de Arcanos Mayores y consulta la tabla de la Trituradora. Después describe la sala en la que acaban de entrar en el contexto del encuentro aleatorio de la Trituradora.
+**Cada nivel de la mazmorra tiene un mapa y una tabla de la Trituradora, ambos llenos de cosas interesantes por descubrir.** Cuando las jugadoras viajan a una sala nueva, la DJ mira la descripción de la sala. Al mismo tiempo, saca una carta al azar del mazo de Arcanos Mayores y consulta la tabla de la Trituradora. Después describe la sala en la que acaban de entrar en el contexto del encuentro aleatorio de la Trituradora.
 
 Este capítulo detalla lo que las jugadoras necesitan saber sobre la Fase de Exploración. Los consejos para que la DJ dirija la Fase de Exploración están en la página 178. Los procedimientos para que la DJ cree el Inframundo están en el apéndice E: Creación del Inframundo, en la página 330.
 
@@ -132,7 +132,7 @@ Los que *sí* mueren en el Inframundo vuelven a alzarse como muertos vivientes�
 
 Al explorar te toparás con peligros que tendrás que sortear o evitar, o ante los que tendrás que retirarte.
 
-Este juego consiste en interactuar con el mundo como si existiera de verdad. Los juegos de rol son conversaciones, así que el mundo del juego se explora haciendo preguntas. Puedes preguntar qué ve, qué siente, qué oye tu aventurero, etc. No hace falta robar cartas: pregunta qué percibes y la DJ te responderá con sinceridad. A medida que la DJ describa las cosas, hazle preguntas concretas para ahondar más en el mundo del juego.
+Este juego consiste en interactuar con el mundo como si existiera de verdad. Los juegos de rol son conversaciones, así que el mundo del juego se explora haciendo preguntas. Puedes preguntar qué ve, qué siente, qué oye tu aventurero, etc. No hace falta sacar cartas: pregunta qué percibes y la DJ te responderá con sinceridad. A medida que la DJ describa las cosas, hazle preguntas concretas para ahondar más en el mundo del juego.
 
 No hay ninguna lista de habilidades ni de capacidades que limite lo que puedes hacer en el mundo de ficción. No preguntes «¿Puedo hacer algún tipo de prueba para buscar…?» ni «¿Puedo hacer una prueba para desarmar…?». Pregunta más bien cosas como «¿Noto alguna resistencia al abrir la puerta despacio?» o «¿Oigo algo si doy unos golpecitos en esta pared?». Interroga a tu entorno a base de preguntas y di qué hace tu personaje: la DJ te avisará si tienes que hacer una prueba del destino.
 
@@ -160,7 +160,7 @@ Mira tu mapa. ¿Hay algún hueco en el que lo lógico sería que hubiera una sal
 
 Busca patrones. Las puertas secretas están escondidas en sitios donde tiene sentido que estén. Si encuentras una detrás de un retrato, busca detrás de los demás retratos por si hay un patrón.
 
-Si no pides información concreta y te limitas a decir «Dedico el tiempo que haga falta a registrar la sala en busca de puertas ocultas», la DJ puede usar las reglas de «Avanzar con cuidado» de la [página 91](#p-91). Te dirá si hay una puerta secreta, pero robará en la tabla de la Trituradora para ver si tus antorchas flaquean por el tiempo que dedicas a buscar.
+Si no pides información concreta y te limitas a decir «Dedico el tiempo que haga falta a registrar la sala en busca de puertas ocultas», la DJ puede usar las reglas de «Avanzar con cuidado» de la [página 91](#p-91). Te dirá si hay una puerta secreta, pero sacará carta en la tabla de la Trituradora para ver si tus antorchas flaquean por el tiempo que dedicas a buscar.
 
 #### Buscar trampas
 
@@ -168,7 +168,7 @@ Algunas puertas, salas o pasadizos tienen trampa. Las trampas se encuentran desc
 
 Abre la puerta muy despacio para notar si en las bisagras hay un detonante que active una trampa. Agáchate y comprueba si hay un cable trampa en el marco de la puerta. Camina con cuidado para ver si hay placas de presión en el pasillo.
 
-Si estableces un procedimiento como «Avanzamos por el pasillo tanteando el suelo que tenemos delante con la pértiga de diez pies», la DJ puede usar las reglas de «Avanzar con cuidado» de la [página 91](#p-91) por el tiempo que lleva la búsqueda. Te dirá si encuentras alguna trampa, pero robará en la tabla de la Trituradora para ver si tus antorchas flaquean por el tiempo que dedicas a buscar.
+Si estableces un procedimiento como «Avanzamos por el pasillo tanteando el suelo que tenemos delante con la pértiga de diez pies», la DJ puede usar las reglas de «Avanzar con cuidado» de la [página 91](#p-91) por el tiempo que lleva la búsqueda. Te dirá si encuentras alguna trampa, pero sacará carta en la tabla de la Trituradora para ver si tus antorchas flaquean por el tiempo que dedicas a buscar.
 
 
 <div id="p-89"></div>
@@ -259,7 +259,7 @@ Pasa una guardia:
 - siempre que el gremio dedica mucho tiempo a una tarea (como sacar una puerta de sus goznes, reparar una máquina rota o contar las gominolas de un tarro); y
 - en cada Fase de Campamento y en cada Fase de Desafío.
 
-Cuando pasa una guardia, la DJ roba una carta del mazo de Arcanos Mayores y consulta el resultado en la **tabla de la Trituradora** de esa mazmorra. Después describe el evento de la Trituradora en el contexto de la escena nueva o de la actual.
+Cuando pasa una guardia, la DJ saca una carta del mazo de Arcanos Mayores y consulta el resultado en la **tabla de la Trituradora** de esa mazmorra. Después describe el evento de la Trituradora en el contexto de la escena nueva o de la actual.
 
 
 <div id="p-91"></div>
@@ -286,11 +286,11 @@ En general, las tablas de la Trituradora siguen esta fórmula:
 
 ### Ruidos fuertes
 
-Cada vez que el gremio hace un ruido fuerte o llama la atención de cualquier otra forma, la DJ debería robar en la tabla de la Trituradora. Si el resultado es un **encuentro aleatorio** (resultados XVI–XX), la DJ describe un encuentro con la criatura errante a la que ha atraído el ruido. Si no, no ocurre nada.
+Cada vez que el gremio hace un ruido fuerte o llama la atención de cualquier otra forma, la DJ debería sacar carta en la tabla de la Trituradora. Si el resultado es un **encuentro aleatorio** (resultados XVI–XX), la DJ describe un encuentro con la criatura errante a la que ha atraído el ruido. Si no, no ocurre nada.
 
 ### Avanzar con cuidado
 
-Si el gremio avanza muy despacio o de forma metódica, tanteando el suelo con la pértiga de diez pies, la DJ debería volver a robar en la tabla de la Trituradora después de resolver los posibles encuentros. Si en este segundo robo **las antorchas flaquean** (resultados I–V), la DJ conserva el resultado para representar el tiempo adicional que ha pasado. Si no, no ocurre nada.
+Si el gremio avanza muy despacio o de forma metódica, tanteando el suelo con la pértiga de diez pies, la DJ debería volver a sacar carta en la tabla de la Trituradora después de resolver los posibles encuentros. Si con esta segunda carta **las antorchas flaquean** (resultados I–V), la DJ conserva el resultado para representar el tiempo adicional que ha pasado. Si no, no ocurre nada.
 
 
 <div id="p-92"></div>
@@ -388,7 +388,7 @@ Si se te cae la fuente de luz, es posible que se apague.
 
 ### ¡Estamos condenados!
 
-Si el gremio se queda *completamente* sin fuentes de luz, cada jugadora roba y consulta la tabla siguiente.
+Si el gremio se queda *completamente* sin fuentes de luz, cada jugadora saca carta en la tabla siguiente.
 
 | Carta | Destino fatal |
 | --- | --- |
