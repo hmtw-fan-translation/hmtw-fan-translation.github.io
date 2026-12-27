@@ -59,15 +59,15 @@ El último en hablar es el Rey de Espadas, el más zoquete y el más fuerte de l
 
 ## Senda de Espadas
 
-Las primeras incursiones en el Inframundo fueron una carnicería. El pasadizo que llevaba al primer nivel lo descubrieron unos mineros de yeso. Movidos por la curiosidad, se abrieron paso a golpe de cincel hasta las antecámaras. Como saqueadores de tumbas, descubrieron tesoros dorados y montones de monedas antiguas allí apiladas. Y entonces descubrieron al grue. No hubo supervivientes.
+Las primeras incursiones en el Inframundo fueron una carnicería. El pasadizo que llevaba al primer nivel lo descubrieron unas mineras de yeso. Movidas por la curiosidad, se abrieron paso a golpe de cincel hasta las antecámaras. Como saqueadoras de tumbas, descubrieron tesoros dorados y montones de monedas antiguas allí apiladas. Y entonces descubrieron al grue. No hubo supervivientes.
 
-Antes de que por fin se movilizara la Primera Cruzada, el número de muertos creció de forma terrible, pues el reclamo del Inframundo resultó irresistible para los muy valientes y los muy insensatos. A medida que salían a la luz más partes del Inframundo, más criaturas se deslizaban fuera de leyendas medio olvidadas para entrar en la realidad. Bestias extrañas y entes malévolos treparon desde las cámaras abiertas hasta la Ciudad aterrorizada. El Culto, desbordado al principio por los problemas prácticos y las cuestiones teológicas que planteaba el Inframundo, unió con discursos encendidos a las casas de la humanidad, orgullosas y de rancio abolengo. Bajo el liderazgo del Culto, la Primera Cruzada dio caza a los monstruos que habían escapado a la Ciudad y acampó en el umbral del Inframundo para proteger de nuevos ataques las tierras de los hombres.
+Antes de que por fin se movilizara la Primera Cruzada, el número de muertes creció de forma terrible, pues el reclamo del Inframundo resultó irresistible para las muy valientes y las muy insensatas. A medida que salían a la luz más partes del Inframundo, más criaturas se deslizaban fuera de leyendas medio olvidadas para entrar en la realidad. Bestias extrañas y entes malévolos treparon desde las cámaras abiertas hasta la Ciudad aterrorizada. El Culto, desbordado al principio por los problemas prácticos y las cuestiones teológicas que planteaba el Inframundo, unió con discursos encendidos a las casas de la humanidad, orgullosas y de rancio abolengo. Bajo el liderazgo del Culto, la Primera Cruzada dio caza a los monstruos que habían escapado a la Ciudad y acampó en el umbral del Inframundo para proteger de nuevos ataques las tierras de los hombres.
 
-No fue hasta la Segunda Cruzada cuando se descubrió que quienes mueren en el Inframundo no se quedan muertos...
+No fue hasta la Segunda Cruzada cuando se descubrió que quienes mueren en el Inframundo no se quedan muertas...
 
 ### Temas habituales:
 
-aspirante a caballero, rey depuesto, pirata encantador, gladiador retirado, cazador de vampiros fanático, poeta guerrero bárbaro
+aspirante a caballera, reina depuesta, pirata encantadora, gladiadora retirada, cazadora de vampiros fanática, poeta guerrera bárbara
 
 
 <div id="p-70"></div>
@@ -134,7 +134,7 @@ Especializaciones: cualquier tipo concreto de manifestación mágica (p. ej., ho
 
 > **Nota para el DJ**
 >
-> Es posible que las categorías de Cazador de Monstruos se solapen. Por ejemplo, un escarabajo gigante podría ser una especialidad tanto de un cazador de bestias como de un cazador de brujas. No pasa nada. No hay por qué meterse en minucias taxonómicas.
+> Es posible que las categorías de Cazador de Monstruos se solapen. Por ejemplo, un escarabajo gigante podría ser una especialidad tanto de una cazadora de bestias como de una cazadora de brujas. No pasa nada. No hay por qué meterse en minucias taxonómicas.
 
 
 <div id="p-71"></div>
@@ -157,7 +157,7 @@ Como Acción de Campamento, cuéntale a tu gremio la historia de alguna de tus a
 
 > **Un recordatorio**
 >
-> Durante la creación del aventurero, ordenarás por prioridad tus atributos (Espadas, Pentáculos, Copas o Bastos) de 1-4. El atributo que tenga un 4, la puntuación más alta posible, se convierte en tu senda.
+> Durante la creación de la aventurera, ordenarás por prioridad tus atributos (Espadas, Pentáculos, Copas o Bastos) de 1-4. El atributo que tenga un 4, la puntuación más alta posible, se convierte en tu senda.
 >
 > Tu senda determina los talentos iniciales a los que tienes acceso. Empezarás la partida con uno de los talentos de tu senda dominado y los demás talentos de tu senda en entrenamiento. En la [página 33](../02b-the-adventurer/#p-33) encontrarás más información sobre cómo aprender, entrenar y dominar talentos.
 
@@ -171,13 +171,13 @@ Como Acción de Campamento, cuéntale a tu gremio la historia de alguna de tus a
 
 ## Senda de Pentáculos
 
-El tesoro era, y sigue siendo, un poderoso aliciente para las expediciones al Inframundo. Las agujas del Castillo de los Destinos Cruzados estaban literalmente recubiertas de planchas de oro, hasta que los exploradores las arrancaron y las cargaron hasta la superficie. Los moradores del Inframundo poseen además unas monedas extrañas: piezas redondas de oro acuñadas con los rostros de tres hermosas mujeres y con una estrella de pentáculo en el reverso. Quiénes fueron aquellas antiguas soberanas es objeto de un gran debate entre los eruditos y de fantasiosas especulaciones entre el pueblo.
+El tesoro era, y sigue siendo, un poderoso aliciente para las expediciones al Inframundo. Las agujas del Castillo de los Destinos Cruzados estaban literalmente recubiertas de planchas de oro, hasta que las exploradoras las arrancaron y las cargaron hasta la superficie. Los moradores del Inframundo poseen además unas monedas extrañas: piezas redondas de oro acuñadas con los rostros de tres hermosas mujeres y con una estrella de pentáculo en el reverso. Quiénes fueron aquellas antiguas soberanas es objeto de un gran debate entre las eruditas y de fantasiosas especulaciones entre el pueblo.
 
-Del mismo modo, el tesoro es el principal aliciente del actual sistema de gremios de aventureros de la Ciudad. El impuesto gremial del cincuenta por ciento sobre el botín recuperado es una pesada carga para los aventureros, que no dejan de lamentarse por ello. Los recaudadores apostados en cada salida conocida del Inframundo son gente especialmente odiada, pero la Ciudad se ha enriquecido con este sistema. Por supuesto, unos impuestos tan altos han dado lugar a una floreciente industria del contrabando, el soborno y la venta de mercancía robada. Tanto para la caza de reliquias como para el mercado negro, la de «ladrón» se ha convertido en una profesión de lo más común.
+Del mismo modo, el tesoro es el principal aliciente del actual sistema de gremios de aventureras de la Ciudad. El impuesto gremial del cincuenta por ciento sobre el botín recuperado es una pesada carga para las aventureras, que no dejan de lamentarse por ello. Las recaudadoras apostadas en cada salida conocida del Inframundo son gente especialmente odiada, pero la Ciudad se ha enriquecido con este sistema. Por supuesto, unos impuestos tan altos han dado lugar a una floreciente industria del contrabando, el soborno y la venta de mercancía robada. Tanto para la caza de reliquias como para el mercado negro, la de «ladrona» se ha convertido en una profesión de lo más común.
 
 ### Temas habituales:
 
-duelista arrogante, carroñero asilvestrado, bufón macabro, cazarrecompensas, espía traicionero, pilluelo carterista, asesino penitente
+duelista arrogante, carroñera asilvestrada, bufona macabra, cazarrecompensas, espía traicionera, pilluela carterista, asesina penitente
 
 
 <div id="p-74"></div>
@@ -217,11 +217,11 @@ Durante los Desafíos, si llevas armadura ligera o no llevas armadura, puedes **
 
 En cualquier momento, puedes declarar que **te escabulles**. Esto te permite salir de escena con gran dramatismo.
 
-Más tarde, si no estás presente en una escena y es al menos medianamente verosímil que hayas podido colarte allí, gasta un punto de Determinación para hacer una entrada dramática. Si aún no ha empezado un Desafío, esta entrada cuenta como una emboscada ([pág. 110](../07a-the-challenge-phase/#p-110)). Si el combate ya ha empezado, nadie queda sorprendido, porque todo el mundo está en tensión: simplemente, únete al combate como de costumbre.
+Más tarde, si no estás presente en una escena y es al menos medianamente verosímil que hayas podido colarte allí, gasta un punto de Determinación para hacer una entrada dramática. Si aún no ha empezado un Desafío, esta entrada cuenta como una emboscada ([pág. 110](../07a-the-challenge-phase/#p-110)). Si el combate ya ha empezado, esto no sorprende a nadie, porque todo el mundo está en tensión: simplemente, únete al combate como de costumbre.
 
 Si te escabulles y toda la tensión se esfuma, puedes reincorporarte a la escena saliendo sigilosamente de entre las sombras. Esto no cuesta ningún punto de Determinación.
 
-Este talento también te da una nueva Acción de Campamento: **Infiltrarse**. Cuando te Infiltras, investigas un lugar concreto que conozcas de tu nivel actual de la mazmorra. A partir de entonces, puedes apelar al Saber para hacerle al DJ una pregunta concreta de sí o no acerca de algo que sabrías por haberte infiltrado en ese lugar, p. ej.: «¿Esta puerta tiene una trampa?», «¿Esta sala está vigilada?», «¿El dormitorio del mago está en este nivel?», «¿Los bandidos tienen arcos?», «¿Los orcos tenían la piel verde?».
+Este talento también te da una nueva Acción de Campamento: **Infiltrarse**. Cuando te Infiltras, investigas un lugar concreto que conozcas de tu nivel actual de la mazmorra. A partir de entonces, puedes apelar al Saber para hacerle al DJ una pregunta concreta de sí o no acerca de algo que sabrías por haberte infiltrado en ese lugar, p. ej.: «¿Esta puerta tiene una trampa?», «¿Esta sala está vigilada?», «¿El dormitorio de la maga está en este nivel?», «¿Las bandidas tienen arcos?», «¿Los orcos tenían la piel verde?».
 
 #### En la Manga
 
@@ -229,7 +229,7 @@ Puedes declarar que llevabas encima desde el principio un objeto común que ocup
 
 > **Escabúllete con responsabilidad**
 >
-> Ten en cuenta si los demás aventureros quieren de verdad que estés presente en una escena. Que aparezcas para rescatar heroicamente a alguien de una celda puede ser mucho mejor recibido que una intromisión tuya en una escena personal. Un jugador que esté en una escena en solitario tiene derecho a vetar que uses esta habilidad.
+> Ten en cuenta si las demás aventureras quieren de verdad que estés presente en una escena. Que aparezcas para rescatar heroicamente a alguien de una celda puede ser mucho mejor recibido que una intromisión tuya en una escena personal. Un jugador que esté en una escena en solitario tiene derecho a vetar que uses esta habilidad.
 
 
 <div id="p-75"></div>
@@ -245,11 +245,11 @@ Puedes declarar que llevabas encima desde el principio un objeto común que ocup
 
 ## Senda de Copas
 
-Cuando se abrió el Inframundo, fueron tantos los que emprendieron la misión de hallar el Grial de Mythrys que se organizó un enorme sistema de apoyo, tanto secular como religioso. Posadas y tabernas para alojar a los peregrinos, cambistas para los extranjeros, tiendas de suministros y provisiones, herrerías para el armamento, capillas y santuarios para los devotos, charlatanes y buhoneros que vendían mapas y rumores falsos, escribas y abogados para redactar estatutos y testamentos, boticarios para sanar a los que volvían sin haberlo logrado: todo ello brotó casi de la noche a la mañana. El signo de la Copa se ha convertido en sinónimo de este artesanado, además de tener una connotación sagrada, y todavía hoy se usa para anunciar servicios de primera necesidad.
+Cuando se abrió el Inframundo, fueron tantas las que emprendieron la misión de hallar el Grial de Mythrys que se organizó un enorme sistema de apoyo, tanto secular como religioso. Posadas y tabernas para alojar a las peregrinas, cambistas para las extranjeras, tiendas de suministros y provisiones, herrerías para el armamento, capillas y santuarios para las devotas, charlatanas y buhoneras que vendían mapas y rumores falsos, escribas y abogadas para redactar estatutos y testamentos, boticarias para sanar a las que volvían sin haberlo logrado: todo ello brotó casi de la noche a la mañana. El signo de la Copa se ha convertido en sinónimo de este artesanado, además de tener una connotación sagrada, y todavía hoy se usa para anunciar servicios de primera necesidad.
 
 ### Temas habituales:
 
-boticario truculento, cartógrafo intrépido, clérigo jovial, arqueólogo audaz, cirujano barbero hastiado, joven domador de insectos
+boticaria truculenta, cartógrafa intrépida, clériga jovial, arqueóloga audaz, cirujana barbera hastiada, joven domadora de insectos
 
 
 <div id="p-78"></div>
@@ -287,13 +287,13 @@ Tienes un conocimiento casi enciclopédico de todo lo que has leído. Una vez qu
 
 #### Cirujano
 
-Puedes proporcionar curación a tus compañeros. Puedes **gastar una cataplasma para Curar a alguien** ([pág. 12](../01-the-basics/#p-12)). Este efecto no se puede usar para eliminar el estado Estresado.
+Puedes proporcionar curación a tus compañeras. Puedes **gastar una cataplasma para Curar a alguien** ([pág. 12](../01-the-basics/#p-12)). Este efecto no se puede usar para eliminar el estado Estresado.
 
-Además, este talento te da una nueva Acción de Campamento: **Cirugía**. Cuando usas Cirugía en un compañero de gremio que no esté Estresado y que esté usando la Acción de Campamento Descansar y Recuperarse, puedes Curarle todas las Heridas.
+Además, este talento te da una nueva Acción de Campamento: **Cirugía**. Cuando usas Cirugía en una compañera de gremio que no esté Estresada y que esté usando la Acción de Campamento Descansar y Recuperarse, puedes Curarle todas las Heridas.
 
 #### Consejo
 
-En cualquier momento durante un Desafío, puedes **darle un consejo a gritos** a otro aventurero y **entregarle al jugador una carta de tu mano.** El palo de la carta debe corresponderse con la acción que le aconsejas realizar. El otro jugador puede jugar esa carta siempre que la use para seguir tu consejo. En todo lo demás, se trata como una carta de Desafío normal ([pág. 112](../07a-the-challenge-phase/#p-112)).
+En cualquier momento durante un Desafío, puedes **darle un consejo a gritos** a otra aventurera y **entregarle al jugador una carta de tu mano.** El palo de la carta debe corresponderse con la acción que le aconsejas realizar. El otro jugador puede jugar esa carta siempre que la use para seguir tu consejo. En todo lo demás, se trata como una carta de Desafío normal ([pág. 112](../07a-the-challenge-phase/#p-112)).
 
 Si gastas un punto de Determinación cuando usas este talento, el otro jugador puede jugar esta carta como interrupción. De lo contrario, la regla habitual de una carta por turno sigue en vigor ([pág. 113](../07a-the-challenge-phase/#p-113)).
 
@@ -309,7 +309,7 @@ Este talento te da una nueva Acción de Campamento: **Entonar el Canto Elevado.*
 
 #### Maestro del Saber
 
-Eres un estudioso de las lenguas y los saberes antiguos. Este talento otorga tres beneficios:
+Eres una estudiosa de las lenguas y los saberes antiguos. Este talento otorga tres beneficios:
 
 - Conoces muchos idiomas y lenguas. Se da por hecho que te defiendes con cierta soltura en cualquier idioma hablado que puedas encontrarte.
 - Puedes traducir escrituras y runas antiguas. Traducir un pasaje rúnico antiguo y breve que encuentres durante una incursión lleva una o dos guardias. Traducir un texto más largo (como un libro) requiere una Acción de Ciudad.
@@ -325,15 +325,15 @@ Eres un estudioso de las lenguas y los saberes antiguos. Este talento otorga tre
 
 ## Senda de Bastos
 
-La relación entre la Ciudad y la magia lleva mucho tiempo cargada de sangre y dolor. Durante la Era del Primer Imperio, la hechicería era un acto de adoración a la Reina de Cabeza de Cuervo, una de las primeras emperatrices deificadas. Durante la Era de la República, se consideró que la hechicería estaba ligada en lo más hondo tanto a los monárquicos como a los elfos, y se ilegalizó. Aun así, varias cábalas prosperaron en secreto. La Era de la República estuvo marcada por el fanatismo creciente de los cazadores de brujas, empeñados en erradicar a aquellos hechiceros ocultos.
+La relación entre la Ciudad y la magia lleva mucho tiempo cargada de sangre y dolor. Durante la Era del Primer Imperio, la hechicería era un acto de adoración a la Reina de Cabeza de Cuervo, una de las primeras emperatrices deificadas. Durante la Era de la República, se consideró que la hechicería estaba ligada en lo más hondo tanto a las monárquicas como a los elfos, y se ilegalizó. Aun así, varias cábalas prosperaron en secreto. La Era de la República estuvo marcada por el fanatismo creciente de las cazadoras de brujas, empeñadas en erradicar a aquellas hechiceras ocultas.
 
 Con la llegada de la Era de la Mazmorra, prohibir por completo la hechicería resultó imposible. Demasiados retos y enemigos del Inframundo eran de naturaleza esencialmente mística. La práctica de la hechicería se convirtió en un mal necesario, y el Culto empezó a redactar los perdones e indulgencias oportunos.
 
-Hoy en día, quienes practican la hechicería en la Ciudad deben tener licencia y estar registrados ante la corona. La Torre Gnóstica concede varas de mando a los hechiceros oficiales y les permite unirse a gremios para explorar el Inframundo. La hechicería no oficial puede castigarse con multas, pero apenas se regula mientras no se practique en la propia Ciudad. Aun así, el Inquisidor General de Brujas sigue siendo una figura influyente en la política de la Ciudad, y sus templarios ven con mucho peores ojos la hechicería sin regular.
+Hoy en día, quienes practican la hechicería en la Ciudad deben tener licencia y estar registradas ante la corona. La Torre Gnóstica concede varas de mando a las hechiceras oficiales y les permite unirse a gremios para explorar el Inframundo. La hechicería no oficial puede castigarse con multas, pero apenas se regula mientras no se practique en la propia Ciudad. Aun así, el Inquisidor General de Brujas sigue siendo una figura influyente en la política de la Ciudad, y sus templarias ven con mucho peores ojos la hechicería sin regular.
 
 ### Temas habituales:
 
-mago de la corte, astrólogo demente, fabricante artesanal de varitas, charlatán intrigante, mago macabro, sectario del fin del mundo
+maga de la corte, astróloga demente, fabricante artesanal de varitas, charlatana intrigante, maga macabra, sectaria del fin del mundo
 
 
 <div id="p-82"></div>
@@ -345,9 +345,9 @@ mago de la corte, astrólogo demente, fabricante artesanal de varitas, charlatá
 
 Puedes contrarrestar los efectos de la hechicería con un esfuerzo de voluntad. Este talento tiene dos aplicaciones:
 
-- Puedes impedir que los hechiceros enemigos lancen hechizos en combate. Durante los Desafíos, si puedes percibir a un hechicero lanzando un hechizo, puedes **gastar un punto de Determinación para Recitar Conjuro como interrupción.**
-  - Si tu valor de Recitar Conjuro es mayor que el valor total del hechicero enemigo, su hechizo se disipa.
-  - Si tu valor de Recitar Conjuro es igual o menor que el valor total del enemigo, el hechizo se disipa, pero la magia se tuerce y debes robar en la **tabla de maleficios** (apéndice A, [pág. 201](../11a-sorcery/#p-201)).
+- Puedes impedir que las hechiceras enemigas lancen hechizos en combate. Durante los Desafíos, si puedes percibir a una hechicera lanzando un hechizo, puedes **gastar un punto de Determinación para Recitar Conjuro como interrupción.**
+  - Si tu valor de Recitar Conjuro es mayor que el valor total de la hechicera enemiga, su hechizo se disipa.
+  - Si tu valor de Recitar Conjuro es igual o menor que el valor total de la enemiga, el hechizo se disipa, pero la magia se tuerce y debes robar en la **tabla de maleficios** (apéndice A, [pág. 201](../11a-sorcery/#p-201)).
 - Puedes anular un hechizo que ya esté en juego. Puedes gastar un punto de Determinación para poner fin de inmediato a los efectos en curso de un hechizo.
 
 #### Taumaturgia
@@ -358,7 +358,7 @@ Impregnado de las artes arcanas, puedes realizar pequeñas (pero significativas)
 - Puedes conjurar una ilusión vistosa, inofensiva y a todas luces mágica: una lluvia de chispas, un arcoíris de vivos colores tendido entre tus manos, una imagen titilante de tu primer amor.
 - Conjuras una ilusión sencilla de algo que puedas sostener en una mano. Cualquiera que intente interactuar con ese objeto se dará cuenta de que es una ilusión, pero a la vista resulta bastante convincente.
 
-Además, si gastas un punto de Determinación, puedes concentrar tu **segunda visión** durante una guardia. La segunda visión te permite ver cosas invisibles y Veladas. Puedes percibir la verdadera forma de cualquier ilusión. Sabes automáticamente si algo es mágico o está encantado. También sabes si alguien más es hechicero.
+Además, si gastas un punto de Determinación, puedes concentrar tu **segunda visión** durante una guardia. La segunda visión te permite ver cosas invisibles y Veladas. Puedes percibir la verdadera forma de cualquier ilusión. Sabes automáticamente si algo es mágico o está encantado. También sabes si alguien más es hechicera.
 
 Usar este talento durante un Desafío cuenta como una acción diversa.
 
@@ -386,7 +386,7 @@ Puedes lanzar hechizos del Empíreo. El Empíreo es un lugar luminoso y sagrado.
 
 > **Hechicería**
 >
-> Quienes recorren la Senda de Bastos son hechiceros. El lanzamiento de hechizos y la práctica de la hechicería se describen en detalle en el **apéndice A: Hechicería**.
+> Quienes recorren la Senda de Bastos son hechiceras. El lanzamiento de hechizos y la práctica de la hechicería se describen en detalle en el **apéndice A: Hechicería**.
 
 
 <div id="p-83"></div>
@@ -424,7 +424,7 @@ Debes comer más de lo que te toca. Siempre que consumas raciones, debes comer e
 
 #### Ocultar el rostro
 
-Debes ocultar el rostro tras una máscara en todo momento. Los hechiceros pueden elegir máscaras de porcelana, tela, madera, hueso o materiales más exóticos. Llevar máscara te da Desventaja en todas las pruebas sociales, y el DJ adaptará tus encuentros sociales en consecuencia.
+Debes ocultar el rostro tras una máscara en todo momento. Las hechiceras pueden elegir máscaras de porcelana, tela, madera, hueso o materiales más exóticos. Llevar máscara te da Desventaja en todas las pruebas sociales, y el DJ adaptará tus encuentros sociales en consecuencia.
 
 #### Mortificación
 
@@ -444,7 +444,7 @@ No debes mentir a sabiendas. Si lo haces, aunque sea en broma, este pacto se rom
 
 > **Palos si bogas, palos si no bogas…**
 >
-> A veces, los pactos pueden ponerte en situaciones en las que tienes que romper un pacto para cumplir otro. Esto tiene sus raíces en la mitología. Piensa en Cú Chulainn, que no podía rechazar la comida de un desconocido ni tampoco comer carne de perro. Cuando un desconocido le ofrece carne de perro, está pillado por un lado o por el otro.
+> A veces, los pactos pueden ponerte en situaciones en las que tienes que romper un pacto para cumplir otro. Esto tiene sus raíces en la mitología. Piensa en Cú Chulainn, que no podía rechazar la comida de una desconocida ni tampoco comer carne de perro. Cuando una desconocida le ofrece carne de perro, está pillado por un lado o por el otro.
 >
 > Te recomendamos no rehuir estos conflictos. Si la ficción de tu partida exige que dos pactos se contradigan, no pasa nada. Al fin y al cabo, tampoco duele tanto. Deja que la situación se desarrolle y a ver qué pasa.
 
