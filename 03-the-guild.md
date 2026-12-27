@@ -31,17 +31,17 @@ Borrador
 >
 > – Citado en El sueño más salvaje: la biografía de George Mallory, George Mallory
 
-Tras la Primera Cruzada, a la Ciudad se le presentó un problema nuevo: qué hacer con semejante avalancha de dinero. Las cimas de las Agujas boscosas estaban literalmente bañadas en oro. Monstruos horribles velaban antiguos montones de monedas de una dinastía olvidada. La inmensa riqueza que trajeron los cruzados a su regreso fue una gran bendición y un problema terrible.
+Tras la Primera Cruzada, a la Ciudad se le presentó un problema nuevo: qué hacer con semejante avalancha de dinero. Las cimas de las Agujas boscosas estaban literalmente bañadas en oro. Monstruos horribles velaban antiguos montones de monedas de una dinastía olvidada. La inmensa riqueza que trajeron quienes regresaron de la Cruzada fue una gran bendición y un problema terrible.
 
-El Príncipe Mendigo, que de mendigo tenía bien poco, hundió sin querer el precio del cobre y de la plata cuando volvió de la Cruzada. Los precios del Mercado Onfálico se dispararon. Para enderezar el mercado, pidió prestado a los prestamistas, a un interés elevado, todo el oro que pudo almacenar, y así fundó el Banco Centrum.
+El Príncipe Mendigo, que de mendigo tenía bien poco, hundió sin querer el precio del cobre y de la plata cuando volvió de la Cruzada. Los precios del Mercado Onfálico se dispararon. Para enderezar el mercado, pidió prestado a las prestamistas, a un interés elevado, todo el oro que pudo almacenar, y así fundó el Banco Centrum.
 
 Fue el Emperador Tirano quien estableció el impuesto del 50 % sobre todas las monedas que volvían del Inframundo. De cada dos monedas saqueadas, una iría a parar al tesoro real.
 
 Los bienes no líquidos, como las gemas, las ropas elegantes o las obras de arte, podían salir a la superficie sin pagar impuestos: un exceso de belleza para enriquecer la Ciudad.
 
-Para regular mejor el flujo de monedas procedente del Inframundo, el Emperador Tirano quiso además controlar quién bajaba y quién subía. Se decretó que todos los aventureros debían inscribir su nombre ante el Culto, junto con algún signo o símbolo que permitiera identificarlos. Así nacieron los gremios: los aventureros se constituyeron en entidades colectivas y tomaron prestada la costumbre humana de la heráldica.
+Para regular mejor el flujo de monedas procedente del Inframundo, el Emperador Tirano quiso además controlar quién bajaba y quién subía. Se decretó que todas las aventureras debían inscribir su nombre ante el Culto, junto con algún signo o símbolo que permitiera identificarlas. Así nacieron los gremios: las aventureras se constituyeron en entidades colectivas y tomaron prestada la costumbre humana de la heráldica.
 
-Cuando el Rey Grifo llegó al poder, muchos aventureros (riquísimos) le pidieron que derogara los edictos del Tirano o que, como mínimo, bajara el impuesto.
+Cuando el Rey Grifo llegó al poder, muchas aventureras (riquísimas) le pidieron que derogara los edictos del Tirano o que, como mínimo, bajara el impuesto.
 
 No lo hizo.
 
@@ -51,7 +51,7 @@ No lo hizo.
 
 ## El registro del gremio
 
-Durante la Llamada a la Aventura, tú y los demás aventureros formáis un gremio entre todos. Igual que tú anotas los datos de tu aventurero en la hoja de aventurero, la mesa entera anota los del gremio en el **registro del gremio (impreso en las páginas siguientes)**. El registro del gremio se puede descargar en *hismajestytheworm.games*.
+Durante la Llamada a la Aventura, tú y las demás aventureras formáis un gremio entre todas. Igual que tú anotas los datos de tu aventurera en la hoja de aventurera, la mesa entera anota los del gremio en el **registro del gremio (impreso en las páginas siguientes)**. El registro del gremio se puede descargar en *hismajestytheworm.games*.
 
 ### 1 Nombre del gremio
 
@@ -63,9 +63,9 @@ Elegid un nombre que evoque el concepto de vuestro gremio y que represente sus o
 
 ### 2 Cláusulas
 
-El registro del gremio define las reglas de vuestro gremio sobre los derechos de botín. El contrato estándar estipula que todos los miembros del gremio se reparten el botín a partes iguales y que el gremio paga los gastos funerarios.
+El registro del gremio define las reglas de vuestro gremio sobre los derechos de botín. El contrato estándar estipula que todas las miembros del gremio se reparten el botín a partes iguales y que el gremio paga los gastos funerarios.
 
-Mientras rellenáis el registro del gremio, dedicad un momento a hablar de los derechos de botín de vuestro gremio, de quién se lleva más partes, de cómo se organizan los gastos, de qué pasa con el equipo de los aventureros caídos, etc.
+Mientras rellenáis el registro del gremio, dedicad un momento a hablar de los derechos de botín de vuestro gremio, de quién se lleva más partes, de cómo se organizan los gastos, de qué pasa con el equipo de las aventureras caídas, etc.
 
 ### 3 Emblema
 
@@ -83,9 +83,9 @@ El jugador con más talento artístico debería dibujar un emblema o un boceto d
 
 Es importante tener claro en qué orden marcha el gremio.
 
-Por ejemplo, si hay una trampa de placa de presión en un pasillo del Castillo de los Destinos Cruzados, el DJ debería consultar la hoja del registro del gremio. Esta trampa ignora a los aventureros más ligeros, como los medianos o los gnomos, pero se activa cuando la pisa alguien de tamaño humano o mayor. El primer aventurero del orden de marcha que pese lo suficiente para activar la placa sufrirá las consecuencias.
+Por ejemplo, si hay una trampa de placa de presión en un pasillo del Castillo de los Destinos Cruzados, el DJ debería consultar la hoja del registro del gremio. Esta trampa ignora a las aventureras más ligeras, como los medianos o los gnomos, pero se activa cuando la pisa alguien de tamaño humano o mayor. La primera aventurera del orden de marcha que pese lo suficiente para activar la placa sufrirá las consecuencias.
 
-Cada jugador decide qué lugar quiere que ocupe su aventurero en el orden de marcha. Anotad vuestro orden de marcha: quién va en el primer puesto, en el segundo, en el último, etc.
+Cada jugador decide qué lugar quiere que ocupe su aventurera en el orden de marcha. Anotad vuestro orden de marcha: quién va en el primer puesto, en el segundo, en el último, etc.
 
 Si eres **el primero** del orden de marcha, tienes la oportunidad de reaccionar a los peligros a los que se acerca el gremio.
 
@@ -97,7 +97,7 @@ Si eres **el primero** del orden de marcha, tienes la oportunidad de reaccionar 
 
 Si estás **en medio** del orden de marcha, tienes a alguien delante y a alguien detrás. Este puede ser el puesto más seguro (a veces).
 
-Si eres **el último** del orden de marcha, tienes responsabilidades parecidas a las del que va en cabeza.
+Si eres **el último** del orden de marcha, tienes responsabilidades parecidas a las de quien va en cabeza.
 
 - Haces de vigía y tienes que encargarte de las emboscadas (consulta la [pág. 110](../07a-the-challenge-phase/#p-110)).
 - Si el peligro se os acerca por detrás, el DJ te dirá lo que ves y te preguntará qué haces.
@@ -106,42 +106,42 @@ Si eres **el último** del orden de marcha, tienes responsabilidades parecidas a
 
 Decide qué trabajo tienes en el gremio. No hay una lista exhaustiva ni mecánicas ligadas a esta decisión. Lo que te da la función en el gremio que elijas es un hueco propio en el que moverte durante la partida.
 
-Tu función en el gremio puede determinar qué Acción de Campamento ([pág. 137](../08-the-camp-phase/#p-137)) realizas. Por ejemplo, un cartógrafo puede verse obligado a usar la acción de Actualizar Mapas por el bien del gremio, un herrero puede usar sus herramientas de hojalatero para reparar armaduras y un cocinero puede preparar raciones con carne de caza.
+Tu función en el gremio puede determinar qué Acción de Campamento ([pág. 137](../08-the-camp-phase/#p-137)) realizas. Por ejemplo, una cartógrafa puede verse obligada a usar la acción de Actualizar Mapas por el bien del gremio, una herrera puede usar sus herramientas de hojalatero para reparar armaduras y una cocinera puede preparar raciones con carne de caza.
 
-El concepto de vuestro gremio influirá en qué funciones en el gremio hay disponibles. Jugar en un gremio pirata que se dedica al saqueo será muy distinto de hacerlo en un gremio de caza de brujas enviado por el Culto a erradicar a los usuarios de magia corruptos.
+El concepto de vuestro gremio influirá en qué funciones en el gremio hay disponibles. Jugar en un gremio pirata que se dedica al saqueo será muy distinto de hacerlo en un gremio de caza de brujas enviado por el Culto a erradicar a las usuarias de magia corruptas.
 
 Aquí tienes una lista rápida y no exhaustiva de funciones en el gremio para inspirarte:
 
 - guardaespaldas
-- ladrón
-- cartógrafo
-- capitán
-- cirujano
+- ladrona
+- cartógrafa
+- capitana
+- cirujana
 - comandante
-- cocinero
+- cocinera
 - portavoz
-- segundo de a bordo
+- segunda de a bordo
 - guía
 - secuaz
-- perrero
-- cazador
-- portador de antorcha
+- encargada de los perros
+- cazadora
+- portadora de antorcha
 - vigía
-- hombre de armas
+- mujer de armas
 - navegante
-- porteador
-- batidor
-- hojalatero
+- porteadora
+- avanzadilla
+- hojalatera
 - intérprete
-- experto en trampas
+- experta en trampas
 
-Si no se te ocurre nada, escribe «Mercenario» y listo. Para salir del paso, vale.
+Si no se te ocurre nada, escribe «Mercenaria» y listo. Para salir del paso, vale.
 
 
 <div id="p-44"></div>
 
 
-Los Abajo Firmantes Convienen en emprender un viaje al Inframundo y la subsiguiente extracción del mismo de todos y cada uno de los bienes, objetos de valor y enseres (actividades que en lo sucesivo se denominarán colectivamente la Aventura), la cual se llevará a cabo en tiempo oportuno y con toda la diligencia y consideración debidas, según lo estime conveniente la mayoría, a saber, el Gremio, denominado: **1**
+Las Abajo Firmantes Convienen en emprender un viaje al Inframundo y la subsiguiente extracción del mismo de todos y cada uno de los bienes, objetos de valor y enseres (actividades que en lo sucesivo se denominarán colectivamente la Aventura), la cual se llevará a cabo en tiempo oportuno y con toda la diligencia y consideración debidas, según lo estime conveniente la mayoría, a saber, el Gremio, denominado: **1**
 
 **Cláusulas**
 
@@ -192,28 +192,28 @@ En el Inframundo hay monstruos y hay tesoros. Hay gente poderosa, influyente y r
 
 Cuando vuestro gremio acepte un contrato, anotadlo en el espacio «Contratos Vigentes» de la hoja del registro del gremio.
 
-**Cuando cumplís un contrato, todos los miembros del gremio ganan 1 PX.**
+**Cuando cumplís un contrato, todas las miembros del gremio ganan 1 PX.**
 
 Es tarea del DJ crear personajes interesantes que ofrezcan contratos interesantes en la Ciudad; consulta la [página 160](../09b-the-city-phase/#p-160) para más detalles.
 
-Mientras que un gremio solo puede perseguir una misión a la vez, puede tener al mismo tiempo tantos contratos como le parezca prudente. Eso sí, los patrones que no vean resultados pueden retirar el contrato, difamar al gremio o tomar cartas en el asunto.
+Mientras que un gremio solo puede perseguir una misión a la vez, puede tener al mismo tiempo tantos contratos como le parezca prudente. Eso sí, quienes ofrecen un contrato y no ven resultados pueden retirarlo, difamar al gremio o tomar cartas en el asunto.
 
 En general, cumplir un contrato es una tarea más pequeña y concreta que terminar una misión. Una misión puede exigir varios descensos al Inframundo; por lo general, los contratos solo requieren uno o dos.
 
 ### 7 Hazañas Notables y Fama
 
-Cuando se realizan grandes hazañas en el Inframundo, la Ciudad entera es un hervidero. Los aventureros mueven mucho dinero: los gremios que dan golpes sonados empiezan a llamar la atención de gente importante. Cada uno de los logros de vuestro gremio se cataloga como una **hazaña notable**. Las hazañas notables se anotan en el registro del gremio durante el paso 2 de la Fase de Ciudad ([pág. 149](../09a-the-city-phase/#p-149)).
+Cuando se realizan grandes hazañas en el Inframundo, la Ciudad entera es un hervidero. Las aventureras mueven mucho dinero: los gremios que dan golpes sonados empiezan a llamar la atención de gente importante. Cada uno de los logros de vuestro gremio se cataloga como una **hazaña notable**. Las hazañas notables se anotan en el registro del gremio durante el paso 2 de la Fase de Ciudad ([pág. 149](../09a-the-city-phase/#p-149)).
 
 La **Fama** de vuestro gremio es igual al número de hazañas notables que habéis realizado. La Fama es una medida abstracta de cuánto se cotillea sobre vuestro gremio y cuánto se reconoce su nombre. **La Fama se puntúa de 0 a 5.** El DJ enmarca los diálogos de interpretación en el contexto de vuestra puntuación de Fama actual.
 
 | Fama | Reacción |
 | --- | --- |
-| 0 | «¿Y vosotros quiénes erais? ¿Se supone que tengo que haber oído hablar de vosotros?» |
+| 0 | «¿Y vosotras quiénes erais? ¿Se supone que tengo que haber oído hablar de vosotras?» |
 | 1 | Vuestro nombre suena, pero poco más |
-| 2 | Conocidos en general en el Inframundo |
-| 3 | Famosos en el Inframundo |
-| 4 | Conocidos en general en la Ciudad |
-| 5 | Famosos en la Ciudad |
+| 2 | Conocidas en general en el Inframundo |
+| 3 | Famosas en el Inframundo |
+| 4 | Conocidas en general en la Ciudad |
+| 5 | Famosas en la Ciudad |
 
 Tened en cuenta que la Fama no es necesariamente *buena*. Solo significa que la gente ha oído hablar de vuestras hazañas. Si todas vuestras hazañas son canalladas, se os conocerá como canallas. Si la Fama de vuestro gremio es muy alta, la Disposición inicial de un personaje del DJ podría ser más o menos favorable ([pág. 100](../06b-the-crawl-phase/#p-100)).
 
