@@ -28,13 +28,13 @@ Borrador
 >
 > – La serpiente Uróboros, E. R. Eddison
 
-Los alquimistas son ladrones. Ladrones de la peor calaña.
+Las alquimistas son ladronas. Ladronas de la peor calaña.
 
 Roban almas.
 
-El alquimista saca a cuchillo la vesícula, el hígado, la bufonita, y destila la esencia de una criatura. Solo puede hacerse una vez muerta, claro, porque la muerte libera el alma. Al destilar estos reactivos se crea una sustancia alquímicamente reactiva.
+La alquimista saca a cuchillo la vesícula, el hígado, la bufonita, y destila la esencia de una criatura. Solo puede hacerse una vez muerta, claro, porque la muerte libera el alma. Al destilar estos reactivos se crea una sustancia alquímicamente reactiva.
 
-Eso permite al alquimista usar los poderes de los monstruos. Al menos, durante un rato.
+Eso permite a la alquimista usar los poderes de los monstruos. Al menos, durante un rato.
 
 Ya ves por qué esto es un círculo vicioso.
 
@@ -42,9 +42,9 @@ Ya ves por qué esto es un círculo vicioso.
 <div id="p-230"></div>
 
 
-## Las herramientas del alquimista
+## Las herramientas de la alquimista
 
-Hay dos herramientas esenciales que todo alquimista necesita: un **kit de alquimia** y **frascos herméticos.**
+Hay dos herramientas esenciales que toda alquimista necesita: un **kit de alquimia** y **frascos herméticos.**
 
 Un kit de alquimia es un objeto de lujo que ocupa **2 huecos** en la mochila. Es un laboratorio destilado hasta quedarse en lo esencial: atanores, retortas y alambiques, todo recogido en un práctico maletín de viaje. Hace falta un kit de alquimia para la Acción de Campamento **Preparar Alquimia** (consulta la página contigua).
 
@@ -62,7 +62,7 @@ En esencia, puedes llevar tantos reactivos o sustancias como frascos herméticos
 
 Las extrañas criaturas que moran en el Inframundo tienen una gran potencia alquímica. O, al menos, la tienen sus tripas.
 
-Los aventureros con el talento **Alquimia** saben qué vísceras tienen propiedades alquímicas y pueden **gastar una guardia** en extraer estos **reactivos.**
+Las aventureras con el talento **Alquimia** saben qué vísceras tienen propiedades alquímicas y pueden **gastar una guardia** en extraer estos **reactivos.**
 
 Cuando extraigas un reactivo y lo guardes en un frasco hermético, apunta el reactivo y el tipo de criatura de la que procede, así:
 
@@ -78,7 +78,7 @@ Del mismo modo, los reactivos extraídos que se guardan fuera de un entorno herm
 
 #### ¿Qué se puede extraer?
 
-Las criaturas del Inframundo son mágicas por naturaleza. Es esa magia la que explotan los alquimistas. **Solo las criaturas monstruosas proporcionan reactivos.**
+Las criaturas del Inframundo son mágicas por naturaleza. Es esa magia la que explotan las alquimistas. **Solo las criaturas monstruosas proporcionan reactivos.**
 
 Algunos monstruos no dan ningún reactivo. Un espectro, por ejemplo, no tiene tripas. Una estatua animada por magia no tiene tripas. **Sin tripas no hay reactivos.** El DJ decide en los casos dudosos («¿La sangre de un huesos sangrientos es alquímicamente reactiva?»), pero en general será evidente para todos.
 
@@ -118,7 +118,7 @@ Durante los Desafíos, hace falta la acción de Copas **Usar Objeto** para usar 
 
 > **Hacer tragar una poción a la fuerza**
 >
-> Es *dificilísimo* conseguir que alguien se beba algo que no quiere beberse. Una poción tendrá más o menos el tamaño de una copa de vino. Imagina que le sujetas la boca abierta a un amigo e intentas que se trague una copa de vino. ¿Se puede? En las condiciones adecuadas. ¿Es fácil? No.
+> Es *dificilísimo* conseguir que alguien se beba algo que no quiere beberse. Una poción tendrá más o menos el tamaño de una copa de vino. Imagina que le sujetas la boca abierta a una amiga e intentas que se trague una copa de vino. ¿Se puede? En las condiciones adecuadas. ¿Es fácil? No.
 
 
 <div id="p-233"></div>
@@ -130,7 +130,7 @@ La alquimia coge las capacidades de un monstruo y las mete en un frasco. Cuando 
 
 Bébete una poción para obtener la capacidad de una araña gigante de trepar por las paredes.
 
-Lanza una bomba para envenenar a un enemigo con el veneno de la araña.
+Lanza una bomba para envenenar a una enemiga con el veneno de la araña.
 
 Destila su telaraña para conseguir un aceite parecido al pegamento, que une todo lo que toca.
 
@@ -156,7 +156,7 @@ Con las criaturas que se invente el DJ, hay que echarle un poco de cabeza y de i
 
 ##### Roba los poderes de la criatura
 
-Cuando un aventurero extraiga reactivos, mira las estadísticas de la criatura y elige unas cuantas fatalidades mayores que parezcan pertinentes y fáciles de convertir en algo que beneficie a un aventurero.
+Cuando una aventurera extraiga reactivos, mira las estadísticas de la criatura y elige unas cuantas fatalidades mayores que parezcan pertinentes y fáciles de convertir en algo que beneficie a una aventurera.
 
 - Si la criatura tiene un truco esencial, lo lógico es incluir ese truco en forma de poción.
 
@@ -202,13 +202,13 @@ Aun así, leer este libro no revela los efectos alquímicos de los monstruos que
 
 Hay dos excepciones:
 
-- **Apelar al Saber:** Si un aventurero tiene un Tema pertinente (p. ej., Alquimista Superfriki o Apergaminado Devorador de Dragones), puede apelar al Saber para preguntar por las sustancias alquímicas de un monstruo concreto.
+- **Apelar al Saber:** Si una aventurera tiene un Tema pertinente (p. ej., Alquimista Superfriki o Apergaminada Devoradora de Dragones), puede apelar al Saber para preguntar por las sustancias alquímicas de un monstruo concreto.
 
   Cada apelación al Saber es una sola pregunta. Es decir, cada apelación al Saber revela una sola manera de preparar un reactivo: qué efectos tiene la poción de este monstruo, qué efectos tiene la bomba de este monstruo, etc.
 
 - **Mentidero:** Descubrir cosas es divertido; fingir que *no* sabes algo, no. El mentidero ([pág. 87](../06a-the-crawl-phase/#p-87)) garantiza que los jugadores no tengan que perder el tiempo descubriendo algo dos veces. Si un gremio se entera de los efectos alquímicos de X, Y y Z, el mentidero le permite usar esa información dentro del personaje en el futuro.
 
-  Pero ni siquiera en este caso es el *DJ* quien revela la información. Los aventureros simplemente tienen una justificación para saber lo que ya saben fuera del personaje. Los jugadores son los responsables de apuntar y recordar esta información.
+  Pero ni siquiera en este caso es el *DJ* quien revela la información. Las aventureras simplemente tienen una justificación para saber lo que ya saben fuera del personaje. Los jugadores son los responsables de apuntar y recordar esta información.
 
 
 <div id="p-235"></div>
@@ -293,7 +293,7 @@ A continuación encontrarás una lista de sustancias de ejemplo para los monstru
 
 **Poción**: Vomitas y te **curas de cualquier veneno** o **efecto alquímico**. Durante los Desafíos, además, quedas **Agotado** hasta que realices la acción de Recuperarse.
 
-**Bomba**: Mejor que no sepas qué parte del diablillo se usa para crear esta bomba. El objetivo queda cubierto de una peste horrible. Está **Aturdido** mientras se ahoga y tose. Si es un aventurero, también está **Estresado** hasta que pueda lavarse.
+**Bomba**: Mejor que no sepas qué parte del diablillo se usa para crear esta bomba. El objetivo queda cubierto de una peste horrible. Está **Aturdido** mientras se ahoga y tose. Si es una aventurera, también está **Estresada** hasta que pueda lavarse.
 
 **Aceite**: Todo lo que toca este aceite pierde **por completo la fricción.** Si se derrama, crea un charco resbaladizo de 10 pies de diámetro.
 
@@ -358,7 +358,7 @@ A continuación encontrarás una lista de sustancias de ejemplo para los monstru
 
 ### Bestia aulladora
 
-**Poción**: Puedes **preguntarle al DJ** por la **ubicación** de una **persona, lugar** o **cosa** cualquiera. El DJ responderá a tu aventurero con un repentino destello de clarividencia profética.
+**Poción**: Puedes **preguntarle al DJ** por la **ubicación** de una **persona, lugar** o **cosa** cualquiera. El DJ responderá a tu aventurera con un repentino destello de clarividencia profética.
 
 **Aceite**: Todo lo que toca el aceite empieza a **emitir un sonido** como el ladrido de muchos perros. Roba dos veces en la tabla de la Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)). Los encuentros que salgan han oído el ruido y se dirigen a esta zona para ver qué pasa. Este efecto dura una guardia.
 
@@ -395,7 +395,7 @@ A continuación encontrarás una lista de sustancias de ejemplo para los monstru
 **Aceite**: Durante una guardia, el aceite **anula cualquier hechizo activo** que afecte a aquello en lo que se unta.
 
 - Puede suspender los encantamientos permanentes de los objetos durante una guardia (p. ej., la espada llameante es solo una espada normal y corriente).
-- Pone fin al instante a los hechizos activos en los que se estén concentrando los hechiceros.
+- Pone fin al instante a los hechizos activos en los que se estén concentrando las hechiceras.
 
 ### Vampiro
 
