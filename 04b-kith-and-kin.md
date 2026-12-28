@@ -123,7 +123,7 @@ A poca gente le gusta comer tanto como a los medianos les gusta la empanada de s
 
 ##### Talento de los medianos: Sano y Robusto
 
-Si comes dos raciones en vez de una durante el paso 2 de la Fase de Campamento, puedes cargar un Vínculo sin carga.
+Si comes dos raciones en vez de una durante el paso 2 de la Fase de Campamento, puedes recargar un Vínculo sin carga.
 
 #### Trols
 
