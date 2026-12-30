@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Hechizos de la Espesura"
-nav_order: 19
+nav_order: 21
 permalink: /11b-sorcery/
 render_with_liquid: false
 ---

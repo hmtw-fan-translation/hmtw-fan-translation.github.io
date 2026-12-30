@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Apéndice B: Alquimia"
-nav_order: 20
+nav_order: 22
 permalink: /12-alchemy/
 render_with_liquid: false
 ---

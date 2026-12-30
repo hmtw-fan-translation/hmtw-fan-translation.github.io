@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Apéndice A: Hechicería"
-nav_order: 18
+nav_order: 20
 permalink: /11a-sorcery/
 render_with_liquid: false
 ---
