@@ -243,7 +243,7 @@ Cuando el maleficio entra en juego, las cosas se ponen interesantes.
 
 |  |  |
 | --- | --- |
-| I | Aparece un número de diablillos (apéndice C, pág. 266) igual al valor de la carta superior de la pila de descartes de los Arcanos Menores. |
+| I | Aparece un número de diablillos (apéndice C, [pág. 266](../13c-dungeon-denizens/#p-266)) igual al valor de la carta superior de la pila de descartes de los Arcanos Menores. |
 | II | El hechicero vomita una rata preñada, que cae al suelo y explota cuando una profusión de crías de rata se le derrama, sanguinolenta, del vientre. La masa ondulante rezuma enfermedad. |
 | III | El hedor pútrido de una fosa común inunda el lugar. Si los aventureros se quedan en él, todos pasan a estar Estresados por culpa del olor. |
 | IV | Se alza una niebla verde y gélida. Todos los objetos de metal expuestos que lleve el gremio sufren dos Muescas, pues la niebla oxida y corrompe el metal. |

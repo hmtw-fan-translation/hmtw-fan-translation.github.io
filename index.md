@@ -33,6 +33,7 @@ render_with_liquid: false
 - [Apéndice B: Alquimia](12-alchemy/) (borrador)
 - [Apéndice C: Moradores de las Profundidades](13a-dungeon-denizens/) (borrador)
 - [Bestiario](13b-dungeon-denizens/) (borrador)
+- [Diablillo](13c-dungeon-denizens/) (borrador)
 
 ---
 
