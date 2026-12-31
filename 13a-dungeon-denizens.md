@@ -98,7 +98,7 @@ Inventa una o dos **fatalidades** basadas en el aspecto exagerado. Encontrarás 
 
 Usa este método para crear criaturas que den juego y se pillen al vuelo, que a tus jugadoras les resulten familiares y novedosas a la vez.
 
-En este apéndice, a partir de la página 253, tienes un Bestiario de moradores ya creados para tu instrucción y tu comodidad. Úsalos para llenar tus mazmorras. Cámbialos a la medida de tus propósitos y tus predilecciones.
+En este apéndice, a partir de la [página 253](../13b-dungeon-denizens/#p-253), tienes un Bestiario de moradores ya creados para tu instrucción y tu comodidad. Úsalos para llenar tus mazmorras. Cámbialos a la medida de tus propósitos y tus predilecciones.
 
 
 <div id="p-243"></div>
