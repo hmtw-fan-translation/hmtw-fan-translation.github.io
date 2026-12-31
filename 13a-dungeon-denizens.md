@@ -112,7 +112,7 @@ En este apéndice, a partir de la [página 253](../13b-dungeon-denizens/#p-253),
 
 Una criatura se define con un pequeño conjunto de estadísticas que facilitan a la DJ interpretar sus capacidades durante la partida.
 
-Aquí tienes como muestra el bloque de estadísticas del esqueleto de la página 277, con algunas explicaciones. Recuerda que las palabras con mayúscula inicial en las estadísticas de un morador de las profundidades se refieren a efectos. Las reglas de los efectos se enumeran en la [página 12](../01-the-basics/#p-12).
+Aquí tienes como muestra el bloque de estadísticas del esqueleto de la [página 277](../13d-dungeon-denizens/#p-277), con algunas explicaciones. Recuerda que las palabras con mayúscula inicial en las estadísticas de un morador de las profundidades se refieren a efectos. Las reglas de los efectos se enumeran en la [página 12](../01-the-basics/#p-12).
 
 #### Esqueleto
 

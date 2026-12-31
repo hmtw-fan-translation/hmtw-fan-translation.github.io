@@ -34,6 +34,7 @@ render_with_liquid: false
 - [Apéndice C: Moradores de las Profundidades](13a-dungeon-denizens/) (borrador)
 - [Bestiario](13b-dungeon-denizens/) (borrador)
 - [Diablillo](13c-dungeon-denizens/) (borrador)
+- [Esqueleto](13d-dungeon-denizens/) (borrador)
 
 ---
 

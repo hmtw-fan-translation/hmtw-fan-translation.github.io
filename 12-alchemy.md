@@ -405,7 +405,7 @@ A continuación encontrarás una lista de sustancias de ejemplo para los monstru
 - Puedes pasar sin problemas por grietas pequeñas, por debajo de las puertas, por el ojo de las cerraduras, etc.
 - La mayoría de los ataques y de los peligros del entorno no pueden hacerte daño. El DJ puede establecer un criterio si ciertas circunstancias (p. ej., vientos fuertes o temperaturas gélidas) plantean algún problema.
 
-**Bomba**: El objetivo **sufre** todas las **debilidades del vampiro** (apéndice C, pág. 282) durante una guardia. Queda Aturdido cada vez que se expone a la luz del sol, a hierbas benéficas (p. ej., ajo, acónito o rosa silvestre), a la plata o al agua corriente.
+**Bomba**: El objetivo **sufre** todas las **debilidades del vampiro** (apéndice C, [pág. 282](../13d-dungeon-denizens/#p-282)) durante una guardia. Queda Aturdido cada vez que se expone a la luz del sol, a hierbas benéficas (p. ej., ajo, acónito o rosa silvestre), a la plata o al agua corriente.
 
 ### Lobo invernal
 

@@ -267,7 +267,7 @@ Cuando tu aventurera reciba otra Herida después de haber marcado el estado Malh
 
 Si no se le administra ninguna curación en el plazo de una guardia, quien esté a las Puertas de la Muerte **morirá**. Si alguien muere, no hay vuelta atrás. La muerte es la última aventura.
 
-- Quien muere en el Inframundo **se alza como muerto viviente**: como zombi (si su cuerpo está intacto) o como espectro (si su cuerpo ha quedado destruido). Consulta la página 286 para obtener información sobre los zombis y la página 284 para los espectros.
+- Quien muere en el Inframundo **se alza como muerto viviente**: como zombi (si su cuerpo está intacto) o como espectro (si su cuerpo ha quedado destruido). Consulta la [página 286](../13d-dungeon-denizens/#p-286) para obtener información sobre los zombis y la [página 284](../13d-dungeon-denizens/#p-284) para los espectros.
 
 Mientras estás a las Puertas de la Muerte, se te puede aplicar una **cataplasma** ([pág. 168](../09c-the-city-phase/#p-168)) para aplazar tu destino fatal. Si te aplican una cataplasma, puedes hacer una prueba de Bastos para sobrevivir. Esta prueba tiene Ventaja si la persona que aplica la cataplasma tiene un Tema médico pertinente.
 

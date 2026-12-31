@@ -441,7 +441,7 @@ Este hechizo se mantiene con concentración.
 
 **Componente:** *Tinta de mitril*
 
-El hechicero **gasta una guardia** en trazar símbolos arcanos con tinta de mitril alrededor de un cuerpo. Mediante este ritual, el hechicero llama a un diablo del Erial para que se meta en el cadáver y lo liga a su servicio. Esto **crea un zombi** (consulta el apéndice C, pág. 286).
+El hechicero **gasta una guardia** en trazar símbolos arcanos con tinta de mitril alrededor de un cuerpo. Mediante este ritual, el hechicero llama a un diablo del Erial para que se meta en el cadáver y lo liga a su servicio. Esto **crea un zombi** (consulta el apéndice C, [pág. 286](../13d-dungeon-denizens/#p-286)).
 
 - Un zombi no tiene atributos. Es carne podrida. Sin embargo, por lo general conserva todas las capacidades físicas que tenía en vida.
 - El hechicero puede dar órdenes a un zombi ligado durante los Desafíos con la acción de **Ordenar**. El zombi obedecerá la mayoría de las órdenes con auténtica buena fe y con una inteligencia razonable. Los zombis obedecen incluso órdenes suicidas.
