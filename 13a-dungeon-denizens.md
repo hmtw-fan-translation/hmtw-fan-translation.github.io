@@ -460,7 +460,7 @@ Los enemigos de élite son rivales competentes, capaces de medirse ellos solos c
 
 ### Señor de la mazmorra
 
-Cada nivel de la mazmorra del Inframundo está gobernado por un señor de la mazmorra. Estas criaturas ancestrales poseen poderes mágicos, riquezas y esbirros monstruosos. Conocen la historia secreta del Inframundo (pág. 331 del apéndice E).
+Cada nivel de la mazmorra del Inframundo está gobernado por un señor de la mazmorra. Estas criaturas ancestrales poseen poderes mágicos, riquezas y esbirros monstruosos. Conocen la historia secreta del Inframundo ([pág. 331](../15a-underworld-creation/#p-331) del apéndice E).
 
 Los señores de la mazmorra son los enemigos más peligrosos a los que puede enfrentarse un gremio de aventureros, porque son poderosos y, además, hiperinteligentes. Para representar esa inteligencia superior, puedes usar lo que sabes como DJ (por ejemplo, lo que oyes comentar a las jugadoras en la mesa) cuando realices acciones con un señor de la mazmorra.
 

@@ -71,7 +71,7 @@ Antes de jugar, la **Directora de Juego (DJ)** se encarga de usar las herramient
 
 - Un procedimiento para crear monstruos interesantes está en el apéndice C: Moradores de las Profundidades, en la [página 241](../13a-dungeon-denizens/#p-241).
 - Un procedimiento para crear una Ciudad evocadora que sea el hogar de las jugadoras está en el apéndice D: Creación de la Ciudad, en la [página 289](../14a-city-creation/#p-289).
-- Un procedimiento para crear una serie de mazmorras que se conectan para formar el Inframundo está en el apéndice E: Creación del Inframundo, en la página 329.
+- Un procedimiento para crear una serie de mazmorras que se conectan para formar el Inframundo está en el apéndice E: Creación del Inframundo, en la [página 329](../15a-underworld-creation/#p-329).
 
 Durante la partida, la DJ hace de árbitro y juzga las acciones de los aventureros en el contexto de la Ciudad y del Inframundo.
 

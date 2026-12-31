@@ -39,6 +39,7 @@ render_with_liquid: false
 - [Pentáculos](14b-city-creation/) (borrador)
 - [Copas](14c-city-creation/) (borrador)
 - [Bastos](14d-city-creation/) (borrador)
+- [Apéndice E: Creación del Inframundo](15a-underworld-creation/) (borrador)
 
 ---
 
