@@ -45,7 +45,7 @@ Durante el paso 1, roba **3 cartas de Desafío** del **mazo de Arcanos Mayores**
 - +2 cartas si hay una enemiga de élite
 - +3 cartas si hay un señor de la mazmorra
 
-(Las enemigas de élite y los señores de la mazmorra se definen en el apéndice C: Moradores de las Profundidades, página 251).
+(Las enemigas de élite y los señores de la mazmorra se definen en el apéndice C: Moradores de las Profundidades, [página 251](../13a-dungeon-denizens/#p-251)).
 
 **Todas estas cartas adicionales son acumulativas.** Comprueba cuáles corresponden al principio de cada ronda. Por tanto, si el número de enemigas disminuye, robarás menos cartas de Arcanos Mayores.
 

@@ -69,7 +69,7 @@ Las jugadoras asumen el papel de **aventureros**. Los aventureros descienden al 
 
 Antes de jugar, la **Directora de Juego (DJ)** se encarga de usar las herramientas de este libro para crear una serie de mazmorras conectadas entre sí y poblarlas de desafíos interesantes. Este proceso lleva una o dos tardes tontas de domingo.
 
-- Un procedimiento para crear monstruos interesantes está en el apéndice C: Moradores de las Profundidades, en la página 241.
+- Un procedimiento para crear monstruos interesantes está en el apéndice C: Moradores de las Profundidades, en la [página 241](../13a-dungeon-denizens/#p-241).
 - Un procedimiento para crear una Ciudad evocadora que sea el hogar de las jugadoras está en el apéndice D: Creación de la Ciudad, en la página 289.
 - Un procedimiento para crear una serie de mazmorras que se conectan para formar el Inframundo está en el apéndice E: Creación del Inframundo, en la página 329.
 

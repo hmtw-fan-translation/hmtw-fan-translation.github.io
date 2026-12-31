@@ -31,6 +31,7 @@ render_with_liquid: false
 - [Apéndice A: Hechicería](11a-sorcery/) (borrador)
 - [Hechizos de la Espesura](11b-sorcery/) (borrador)
 - [Apéndice B: Alquimia](12-alchemy/) (borrador)
+- [Apéndice C: Moradores de las Profundidades](13a-dungeon-denizens/) (borrador)
 
 ---
 
