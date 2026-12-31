@@ -43,6 +43,7 @@ render_with_liquid: false
 - [Crear salas interesantes](15c-underworld-creation/) (borrador)
 - [Crear la mazmorra tutorial](15d-underworld-creation/) (borrador)
 - [La Tumba de los Fantasmas Dorados](15e-underworld-creation/) (borrador)
+- [Hoja de referencia](16-reference-sheets/) (borrador)
 
 ---
 
