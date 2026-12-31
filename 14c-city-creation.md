@@ -70,7 +70,7 @@ Las gárgolas no son lo que parecen. Algunas son diablos con piel de piedra que 
 
 **Acción de Ciudad especial:**
 
-- **Encargar una gárgola:** Por 50 mo, puedes encargar una gárgola de lo que quieras. Puede ser un busto cómico de tu rival para ridiculizarlo o un retrato tuyo de lo más favorecedor. A partir de entonces, la gente de Piedra querrá y admirará mucho esa gárgola.
+- **Encargar una gárgola:** Por 50 mo, puedes encargar una gárgola de lo que quieras. Puede ser un busto cómico de tu rival para ridiculizarla o un retrato tuyo de lo más favorecedor. A partir de entonces, la gente de Piedra querrá y admirará mucho esa gárgola.
 
 #### IV de Copas: El Hipódromo de Amet
 
@@ -102,7 +102,7 @@ Las historias que más cuentan los humanos, después de las de guerra, son las d
 
 #### VI de Copas: La Madrasa de la Doncella Sabiduría
 
-Fundada por la Reina de Cabeza de Cuervo y rebautizada en honor a la madre de Mythrys, la Madrasa de la Doncella Sabiduría es una institución pública de enseñanza. En la Ciudad hay alrededor de una docena de colegios, pero la Madrasa de la Doncella Sabiduría es el más grande y prestigioso. Es el único que ofrece educación gratuita a cualquiera, sea niño o niña, humano o no humano. De la educación secundaria se encargan las «Casas Menores», y abarca lectura y escritura, aritmética, gramática, música y ética. Las «Casas Mayores» imparten la educación avanzada en filosofía natural, derecho, política, historia, táctica y lógica.
+Fundada por la Reina de Cabeza de Cuervo y rebautizada en honor a la madre de Mythrys, la Madrasa de la Doncella Sabiduría es una institución pública de enseñanza. En la Ciudad hay alrededor de una docena de academias, pero la Madrasa de la Doncella Sabiduría es la más grande y prestigiosa. Es la única que ofrece educación gratuita a cualquiera, sea niño o niña, humano o no humano. De la educación secundaria se encargan las «Casas Menores», y abarca lectura y escritura, aritmética, gramática, música y ética. Las «Casas Mayores» imparten la educación avanzada en filosofía natural, derecho, política, historia, táctica y lógica.
 
 **Sensaciones:**
 

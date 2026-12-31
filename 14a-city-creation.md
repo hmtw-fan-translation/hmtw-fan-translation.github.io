@@ -99,7 +99,7 @@ Los elementos aleatorios de estas reglas te permiten crear experiencias distinta
 
 ## Arqueología inversa
 
-**El DJ coloca cartas de Arcanos Menores al azar para crear la distribución de la Ciudad.** Al final de este procedimiento, tu Ciudad tendrá un **gobernante** y de 4 a 20 **distritos únicos.** El DJ debería hacer un mapa sencillo de la Ciudad para enumerar los distintos distritos y las **acciones especiales** disponibles. El procedimiento básico es el siguiente:
+**El DJ coloca cartas de Arcanos Menores al azar para crear la distribución de la Ciudad.** Al final de este procedimiento, tu Ciudad tendrá una **gobernante** y de 4 a 20 **distritos únicos.** El DJ debería hacer un mapa sencillo de la Ciudad para enumerar los distintos distritos y las **acciones especiales** disponibles. El procedimiento básico es el siguiente:
 
 ### 1. El poder central
 
@@ -239,7 +239,7 @@ Cuando hayas terminado de definir tu Ciudad, con su gobernante, sus distritos y 
 
 ## Los distritos
 
-Cada carta que colocáis para los distritos principales y el extrarradio representa un distrito concreto, con una Acción de Ciudad especial concreta.
+Cada carta que colocas para los distritos principales y el extrarradio representa un distrito concreto, con una Acción de Ciudad especial concreta.
 
 ### Palo
 

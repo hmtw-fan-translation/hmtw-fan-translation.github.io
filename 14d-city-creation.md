@@ -184,7 +184,7 @@ Cuando cayó la estrella, todo el mundo culpó a las hechiceras. Fueron ellas. E
 
 **Acción de Ciudad especial:**
 
-- **Visitar el Cráter:** Si eres tan insensata como para entrar en el cráter, pasa tu hoja de aventurera por la mesa. Cada jugador de la mesa puede alterar o intercambiar una cosa de tu hoja de aventurera, dentro de los límites normales del juego. Por ejemplo, pueden intercambiar tus atributos de Copas y Pentáculos, cambiarte el género, cambiarte la estirpe, etc. Para ti, esto es lo normal. «Yo siempre he sido así», insistirás.
+- **Visitar el Cráter:** Si eres tan insensato como para entrar en el cráter, pasa tu hoja de aventurera por la mesa. Cada jugador de la mesa puede alterar o intercambiar una cosa de tu hoja de aventurera, dentro de los límites normales del juego. Por ejemplo, pueden intercambiar tus atributos de Copas y Pentáculos, cambiarte el género, cambiarte la estirpe, etc. Para ti, esto es lo normal. «Yo siempre he sido así», insistirás.
 
 
 <div id="p-325"></div>
@@ -192,7 +192,7 @@ Cuando cayó la estrella, todo el mundo culpó a las hechiceras. Fueron ellas. E
 
 #### Sota de Bastos: El Distrito de las Sonrisas Rotas
 
-El teatro es un pasatiempo muy popular en la Ciudad, tanto entre las plebeyas como entre la nobleza. El centro del arte teatral es el Distrito de las Sonrisas Rotas (el macabro nombre viene del símbolo del barrio: una máscara mitad comedia, mitad tragedia). Es como si Broadway y el West End hubieran tenido un bebé. Hay teatros por todas partes. Las vecinas son todas las típicas flipadas del grupo de teatro. Les gusta cantar. También son ferozmente territoriales: cada familia apoya a una compañía distinta. Las rivalidades son encarnizadas. Por ejemplo, si eres seguidora de los Hombres del Lord Gobernador, que no te pille la noche más abajo de la Calle del Cisne.
+El teatro es un pasatiempo muy popular en la Ciudad, tanto entre las plebeyas como entre la nobleza. El centro del arte teatral es el Distrito de las Sonrisas Rotas (el macabro nombre viene del símbolo del barrio: una máscara mitad comedia, mitad tragedia). Es como si Broadway y el West End hubieran tenido un bebé. Hay teatros por todas partes. Las vecinas son todas las típicas flipadas del grupo de teatro. Les gusta cantar. También son ferozmente territoriales: cada familia apoya a una compañía distinta. Las rivalidades son encarnizadas. Por ejemplo, si eres seguidor de los Hombres del Lord Gobernador, que no te pille la noche más abajo de la Calle del Cisne.
 
 **Sensaciones:**
 
@@ -247,13 +247,13 @@ El Inframundo se abrió bajo la Ciudad cuando la Torre Gnóstica invocó a un di
 <div id="p-327"></div>
 
 
-#### Rey de Bastos: La Corte de Bastos
+#### Rey de Bastos: La Corte de los Bastos
 
 La Ciudad mantiene una relación tensa con las hechiceras. En cierto modo, es como la energía nuclear. A la gente le gusta tener electricidad, contaminar menos y pagar menos de luz, pero no soporta tener el pedazo de reactor nuclear haciendo tictac al lado de casa. Pues con la magia pasa lo mismo.
 
-La Corte de Bastos es el intento de la Ciudad de controlar a las hechiceras. La Corte castiga los delitos mágicos, como desatar maleficios o lanzar hechizos a las ciudadanas. A las hechiceras renegadas les da caza y las liquida sin piedad. La población hechicera de la Ciudad acepta esta vigilancia porque entiende que un conflicto de verdad con los poderes de la Ciudad sería desastroso.
+La Corte de los Bastos es el intento de la Ciudad de controlar a las hechiceras. La Corte castiga los delitos mágicos, como desatar maleficios o lanzar hechizos a las ciudadanas. A las hechiceras renegadas les da caza y las liquida sin piedad. La población hechicera de la Ciudad acepta esta vigilancia porque entiende que un conflicto de verdad con los poderes de la Ciudad sería desastroso.
 
-El distrito de la Corte de Bastos es austero y vive aislado: una ciudad diminuta dentro de la Ciudad. Casi todas sus habitantes son hechiceras, así que es diverso y raro a más no poder. Pocas personas de fuera se atreven a visitarlo.
+El distrito de la Corte de los Bastos es austero y vive aislado: una ciudad diminuta dentro de la Ciudad. Casi todas sus habitantes son hechiceras, así que es diverso y raro a más no poder. Pocas personas de fuera se atreven a visitarlo.
 
 La mayoría de la población de este distrito habla Tylwyth.
 
@@ -263,7 +263,7 @@ La mayoría de la población de este distrito habla Tylwyth.
 
 **Acción de Ciudad especial:**
 
-- **Unirse a la Corte de Bastos:** Por una cuota de 100 mo, puedes ingresar en las filas de la Corte de Bastos. Te entregan un bastón de archimadera. Sirve como arma de asta ([pág. 170](../09c-the-city-phase/#p-170)) y también para soltar descargas de energía mágica con el talento Gramática Arcana.
+- **Unirse a la Corte de los Bastos:** Por una cuota de 100 mo, puedes ingresar en las filas de la Corte de los Bastos. Te entregan un bastón de archimadera. Sirve como arma de asta ([pág. 170](../09c-the-city-phase/#p-170)) y también para soltar descargas de energía mágica con el talento Gramática Arcana.
 
 
 <div id="p-328"></div>
