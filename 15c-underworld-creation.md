@@ -24,7 +24,7 @@ Borrador
 
 ### Crear salas interesantes
 
-El procedimiento básico para poblar una mazmorra es este: piensa un montón de **ideas interesantes** y **anótalas.** Es tan fácil y tan difícil como suena. Aplica los principios para crear descripciones interesantes de las salas ([p. 335](../15a-underworld-creation/#p-335)) y añade elementos a cada sala. A continuación tienes algunos elementos de ejemplo e inspiración para crear los tuyos. Son veintiuno, así que, si te apetece dejarlo al azar, puedes darle la vuelta a una carta de los Arcanos Mayores para elegir uno rápidamente.
+El procedimiento básico para poblar una mazmorra es este: piensa un montón de **ideas interesantes** y **anótalas.** Es tan fácil y tan difícil como suena. Aplica los principios para crear descripciones interesantes de las salas ([pág. 335](../15a-underworld-creation/#p-335)) y añade elementos a cada sala. A continuación tienes algunos elementos de ejemplo e inspiración para crear los tuyos. Son veintiuno, así que, si te apetece dejarlo al azar, puedes darle la vuelta a una carta de los Arcanos Mayores para elegir uno rápidamente.
 
 #### 1. Círculo de poder
 
@@ -44,7 +44,7 @@ Un altar es una mesa destinada al sacrificio. Los altares se tallan a semejanza 
 
 El altar de la Cabra Negra es una mesa con forma de cabra en pie, cuyo lomo hace de tablero. Encima, sobre cráneos de cabra, las velas se han consumido hasta quedar en charcos de cera. Está manchado de sangre.
 
-Sacrificar una criatura viva en este altar tiene 1 probabilidad entre 4 de curar cualquier dolencia ([p. 97](../06b-the-crawl-phase/#p-97)). Si los celebrantes tienen varias dolencias, comprueba una por una si se curan.
+Sacrificar una criatura viva en este altar tiene 1 probabilidad entre 4 de curar cualquier dolencia ([pág. 97](../06b-the-crawl-phase/#p-97)). Si los celebrantes tienen varias dolencias, comprueba una por una si se curan.
 
 #### 3. Jaula
 
