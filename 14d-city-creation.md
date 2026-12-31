@@ -150,7 +150,7 @@ En el Jardín de las Rosas Voraces, los vampiros (o cualquiera que necesite sang
 
 **Acción de Ciudad especial:**
 
-- **Pícnic:** Puedes hacer un pícnic en el terrible jardín e invitar a otras aventureras a que te acompañen. Igual que el paso 2 (compartir una comida) de la Fase de Campamento puede dar pie a conversaciones interesantes ([pág. 189](../10b-gamemastering/#p-189)), esta es una oportunidad explícita para compartir tu trasfondo y contar algo dramático sobre tu aventurera. Cada persona que participe en el pícnic debe compartir algo desconocido sobre su aventurera.
+- **Pícnic:** Puedes hacer un pícnic en el terrible jardín e invitar a otras aventureras a que te acompañen. Igual que el paso 2 (compartir una comida) de la Fase de Campamento puede dar pie a conversaciones interesantes (pág. 189), esta es una oportunidad explícita para compartir tu trasfondo y contar algo dramático sobre tu aventurera. Cada persona que participe en el pícnic debe compartir algo desconocido sobre su aventurera.
 
 
 <div id="p-324"></div>

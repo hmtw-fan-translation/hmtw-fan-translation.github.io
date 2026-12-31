@@ -27,7 +27,6 @@ render_with_liquid: false
 - [6. Acciones de Ciudad](09b-the-city-phase/) (borrador)
 - [El Mercado Onfálico](09c-the-city-phase/) (borrador)
 - [Capítulo 10: La Sierpe se Revuelve: Dirigir el Juego](10a-gamemastering/) (borrador)
-- [Dirigir la Fase de Desafío](10b-gamemastering/) (borrador)
 - [Apéndice A: Hechicería](11a-sorcery/) (borrador)
 - [Hechizos de la Espesura](11b-sorcery/) (borrador)
 - [Apéndice B: Alquimia](12-alchemy/) (borrador)
@@ -43,6 +42,7 @@ render_with_liquid: false
 - [Semillas de Mazmorra](15b-underworld-creation/) (borrador)
 - [Crear salas interesantes](15c-underworld-creation/) (borrador)
 - [Crear la mazmorra tutorial](15d-underworld-creation/) (borrador)
+- [La Tumba de los Fantasmas Dorados](15e-underworld-creation/) (borrador)
 
 ---
 

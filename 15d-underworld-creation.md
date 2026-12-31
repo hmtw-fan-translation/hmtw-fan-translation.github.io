@@ -30,9 +30,9 @@ Para que veas por dentro el proceso de creación de una megamazmorra, vamos a es
 
 Para ir más rápido, usemos un mapa ya hecho. En concreto, uno de Dyson Logos, especialista en cartografía, cuyo trabajo aparece por todo este libro. ¡Tú también puedes usar sus mapas, porque los tiene tanto gratuitos como de pago!
 
-En este ejemplo, vamos a decir que esta mazmorra es el Nivel 1, así que numeraremos todas las salas como «1xx». Tienes el mapa, con todas las salas numeradas, en la página 379.
+En este ejemplo, vamos a decir que esta mazmorra es el Nivel 1, así que numeraremos todas las salas como «1xx». Tienes el mapa, con todas las salas numeradas, en la [página 379](../15e-underworld-creation/#p-379).
 
-La versión de las jugadoras tiene que ser un poco distinta de la versión de la DJ: no debería mostrar las puertas ni las salas secretas. La copia para tus jugadoras está en la página 389.
+La versión de las jugadoras tiene que ser un poco distinta de la versión de la DJ: no debería mostrar las puertas ni las salas secretas. La copia para tus jugadoras está en la [página 389](../15e-underworld-creation/#p-389).
 
 ### Escribir las descripciones de las salas
 
@@ -104,7 +104,7 @@ Necesitamos una **razón para sorprenderse** y una **razón para tomarse un resp
 
 ### Escribir las tablas de la Trituradora
 
-Cada nivel de la mazmorra debe ir acompañado también de su propia Trituradora. Vamos a repasar paso a paso cómo se escribe la de nuestra mazmorra de ejemplo. El resultado final aparece completo en la página 380.
+Cada nivel de la mazmorra debe ir acompañado también de su propia Trituradora. Vamos a repasar paso a paso cómo se escribe la de nuestra mazmorra de ejemplo. El resultado final aparece completo en la [página 380](../15e-underworld-creation/#p-380).
 
 #### Las antorchas flaquean y rumores de misión
 
@@ -125,11 +125,11 @@ Como el conflicto entre los fantasmas dorados y las arañas cerebrales es el eje
 > **Comentarios de diseño**
 >
 > 1. La indicación [aventureros] significa que las jugadoras se encontrarán con tantas criaturas como jugadoras haya en la mesa. Puedes modificarla (por ejemplo, [aventureros -2]), pero un número igual de antagonistas es un buen punto de partida para un encuentro fácil con esbirros.
-> 2. Daremos a las momias títere las mismas estadísticas que a los zombis, pero indicaremos que en realidad no son muertos vivientes, sino simples cadáveres que se mueven a tirones de telaraña. Consulta la página 387.
+> 2. Daremos a las momias títere las mismas estadísticas que a los zombis, pero indicaremos que en realidad no son muertos vivientes, sino simples cadáveres que se mueven a tirones de telaraña. Consulta la [página 387](../15e-underworld-creation/#p-387).
 > 3. Mostrar a las arañas cerebrales tejiendo telarañas avisará a las jugadoras de que en otras zonas de esta mazmorra puede haber trampas de telaraña.
 > 4. Juega a las películas de verdad con las jugadoras. Los retos fuera del personaje, como este, rompen el ritmo de la partida y dan al encuentro un tono distinto al de otros tipos de interpretación.
 > 5. Los grupos de aventureros rivales son una buena forma de enlazar la Exploración con la Fase de Ciudad. Deja que el gremio forje amistades, rivalidades y relaciones con los personajes de la DJ.
-> 6. Para las estadísticas de los ciempiés gigantes, combinaremos la plantilla de bestia y la plantilla de esbirro del apéndice C. Tienes estas estadísticas en la página 387.
+> 6. Para las estadísticas de los ciempiés gigantes, combinaremos la plantilla de bestia y la plantilla de esbirro del apéndice C. Tienes estas estadísticas en la [página 387](../15e-underworld-creation/#p-387).
 
 
 <div id="p-377"></div>

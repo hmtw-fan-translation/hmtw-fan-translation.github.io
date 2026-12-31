@@ -416,7 +416,7 @@ Así, «Encontrar el Grial de Mythrys» es una buena misión, pero «Hacerme ric
 
 Las jugadoras y la DJ deberían hablar de las misiones durante la sesión 0. La DJ debería dejar claro qué misiones son razonables. Las jugadoras deberían hablar de las aventuras que les parecerían interesantes.
 
-Es tarea de la DJ situar en el Inframundo los objetivos de la misión de cada jugadora y rodearlos de desafíos interesantes y abiertos. Debería salpicar el mundo de juego de pistas, rumores y personajes relacionados para que las jugadoras tengan cosas que explorar y caminos hacia la victoria. Consulta la [página 190](../10b-gamemastering/#p-190) para más información sobre cómo lo hace la DJ.
+Es tarea de la DJ situar en el Inframundo los objetivos de la misión de cada jugadora y rodearlos de desafíos interesantes y abiertos. Debería salpicar el mundo de juego de pistas, rumores y personajes relacionados para que las jugadoras tengan cosas que explorar y caminos hacia la victoria. Consulta la página 190 para más información sobre cómo lo hace la DJ.
 
 Como pasa con los rumores que oyes en la Ciudad, lo que oigas sobre tu misión puede ser cierto o no. Puede que haya giros inesperados. Puede que haya competencia. Puede que haya problemas.
 
