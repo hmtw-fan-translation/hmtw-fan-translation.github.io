@@ -37,6 +37,7 @@ render_with_liquid: false
 - [Esqueleto](13d-dungeon-denizens/) (borrador)
 - [Apéndice D: Creación de la Ciudad](14a-city-creation/) (borrador)
 - [Pentáculos](14b-city-creation/) (borrador)
+- [Copas](14c-city-creation/) (borrador)
 
 ---
 

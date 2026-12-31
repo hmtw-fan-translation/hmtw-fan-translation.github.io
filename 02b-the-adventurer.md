@@ -413,7 +413,7 @@ El talento Señor de las Bestias ([pág. 78](../05-the-four-paths/#p-78)) permit
 
 Si es necesario, las órdenes pueden dar lugar a una prueba del destino. Si el animal es especialmente apto para la prueba (p. ej., a los monos se les da genial trepar y agarrar cosas, y a los caballos se les da genial tirar de cosas), la prueba se hace con Ventaja. De lo contrario, no se suma ningún bonificador a la prueba del destino.
 
-Si nadie de tu gremio tiene el talento Señor de las Bestias, puedes pagar a adiestradores de animales de la Ciudad para que adiestren a tus mascotas por ti (consulta el apéndice D, pág. 313).
+Si nadie de tu gremio tiene el talento Señor de las Bestias, puedes pagar a adiestradores de animales de la Ciudad para que adiestren a tus mascotas por ti (consulta el apéndice D, [pág. 313](../14c-city-creation/#p-313)).
 
 #### Cerdos de guerra
 
