@@ -199,7 +199,7 @@ En la **primera ronda** de un Desafío, siempre que fueras a infligir daño, **i
 
 #### Timador
 
-Si pasas unos minutos observando a una persona mientras conversa o hablando con ella, puedes **apelar al Saber** para pedirle al DJ que te **revele** uno de sus **gustos** o una de sus **aversiones** (tú eliges); consulta la [página 99](../06b-the-crawl-phase/#p-99) para saber más sobre la Disposición y la página 180 para saber más sobre los gustos y las aversiones.
+Si pasas unos minutos observando a una persona mientras conversa o hablando con ella, puedes **apelar al Saber** para pedirle al DJ que te **revele** uno de sus **gustos** o una de sus **aversiones** (tú eliges); consulta la [página 99](../06b-the-crawl-phase/#p-99) para saber más sobre la Disposición y la [página 180](../10a-gamemastering/#p-180) para saber más sobre los gustos y las aversiones.
 
 #### Juego Sucio
 

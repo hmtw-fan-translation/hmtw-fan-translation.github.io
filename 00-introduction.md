@@ -75,7 +75,7 @@ Antes de jugar, la **Directora de Juego (DJ)** se encarga de usar las herramient
 
 Durante la partida, la DJ hace de árbitro y juzga las acciones de los aventureros en el contexto de la Ciudad y del Inframundo.
 
-- Los consejos generales para dirigir el juego están en el capítulo 10: La Sierpe se Revuelve, en la página 175.
+- Los consejos generales para dirigir el juego están en el capítulo 10: La Sierpe se Revuelve, en la [página 175](../10a-gamemastering/#p-175).
 
 El juego (y, de hecho, este mismo libro) contiene temas adultos y fantásticos que pueden ir del humor de instituto a lo explícito. Como adultas que sois, buscad entre todas lo que funciona en vuestro grupo y olvidaos del resto. Sed amables. Todas las personas de la mesa comparten la responsabilidad de que las pruebas, las batallas, los romances, los éxitos y los fracasos del gremio sean divertidos para todas.
 

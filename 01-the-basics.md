@@ -356,7 +356,7 @@ El DJ debería invitar al jugador a recrearse en lo *impresionante*, lo *fácil*
 
 Si el jugador tienta al destino *y* el valor total sigue siendo **13 o menos**, la prueba es un **gran fallo**. El DJ describe un *nuevo* contratiempo importante, una mala situación o una repercusión dañina como resultado. Consulta «Tentar al destino».
 
-En la página 182 hay más consejos para el DJ sobre cómo arbitrar las pruebas del destino.
+En la [página 182](../10a-gamemastering/#p-182) hay más consejos para el DJ sobre cómo arbitrar las pruebas del destino.
 
 > **Acciones de Desafío**
 >

@@ -224,7 +224,7 @@ Entregad los contratos que hayáis cumplido durante la Fase de Exploración. Vis
 
 Entregar un contrato da 1 PX por contrato cumplido. Si no se ha cumplido ningún contrato, saltaos este paso.
 
-**Como parte de este paso, las aventureras pueden vender objetos de arte y ostentación**, como gemas, cuadros y joyas. Al crear el Inframundo, el DJ determina el valor de los objetos que se venden; consulta «¿Cuánto tesoro?» en la página 182. La vendedora recibe los pagos antes de pagar su mantenimiento.
+**Como parte de este paso, las aventureras pueden vender objetos de arte y ostentación**, como gemas, cuadros y joyas. Al crear el Inframundo, el DJ determina el valor de los objetos que se venden; consulta «¿Cuánto tesoro?» en la [página 182](../10a-gamemastering/#p-182). La vendedora recibe los pagos antes de pagar su mantenimiento.
 
 ### 5. Mantenimiento
 

@@ -70,7 +70,7 @@ Mientras el gremio explora cada sala, unos eventos aleatorios llamados la **Trit
 
 **Cada nivel de la mazmorra tiene un mapa y una tabla de la Trituradora, ambos llenos de cosas interesantes por descubrir.** Cuando las jugadoras viajan a una sala nueva, la DJ mira la descripción de la sala. Al mismo tiempo, saca una carta al azar del mazo de Arcanos Mayores y consulta la tabla de la Trituradora. Después describe la sala en la que acaban de entrar en el contexto del encuentro aleatorio de la Trituradora.
 
-Este capítulo detalla lo que las jugadoras necesitan saber sobre la Fase de Exploración. Los consejos para que la DJ dirija la Fase de Exploración están en la página 178. Los procedimientos para que la DJ cree el Inframundo están en el apéndice E: Creación del Inframundo, en la página 330.
+Este capítulo detalla lo que las jugadoras necesitan saber sobre la Fase de Exploración. Los consejos para que la DJ dirija la Fase de Exploración están en la [página 178](../10a-gamemastering/#p-178). Los procedimientos para que la DJ cree el Inframundo están en el apéndice E: Creación del Inframundo, en la página 330.
 
 > **El inframundo mítico**
 >

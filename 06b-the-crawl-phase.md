@@ -191,7 +191,7 @@ Requiere 2 cargas para curarse.
 
 En el Inframundo te encontrarás con los extravagantes moradores de las mazmorras y con los aventureros que hacen todo lo posible por matarlos (o por matarte a ti).
 
-Interpretar a los personajes con los que te encuentras es una de las muchas tareas de la DJ. Para ello cuenta con unas pautas de interpretación llamadas Disposición. En la página 180 hay consejos para que la DJ cree personajes con personalidades interesantes y dirija encuentros sociales.
+Interpretar a los personajes con los que te encuentras es una de las muchas tareas de la DJ. Para ello cuenta con unas pautas de interpretación llamadas Disposición. En la [página 180](../10a-gamemastering/#p-180) hay consejos para que la DJ cree personajes con personalidades interesantes y dirija encuentros sociales.
 
 Cada Disposición tiene tres grados de intensidad: **leve, básico** e **intenso**. Las emociones leves están en el interior del círculo; las intensas, en el exterior. Las emociones relacionadas están agrupadas cerca unas de otras.
 
