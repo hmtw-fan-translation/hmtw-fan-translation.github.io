@@ -38,6 +38,7 @@ render_with_liquid: false
 - [Apéndice D: Creación de la Ciudad](14a-city-creation/) (borrador)
 - [Pentáculos](14b-city-creation/) (borrador)
 - [Copas](14c-city-creation/) (borrador)
+- [Bastos](14d-city-creation/) (borrador)
 
 ---
 
