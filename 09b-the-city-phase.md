@@ -26,7 +26,7 @@ Borrador
 
 Cuando visitas la Ciudad, tienes algo de tiempo libre para dedicarte a tus propios intereses. Puedes relajarte en las termas, buscar respuesta a cuestiones peliagudas o dar de comer a las pobres. Estas actividades se representan con las **Acciones de Ciudad.** En cada viaje a la Ciudad, cada aventurera puede realizar una Acción de Ciudad.
 
-El DJ debería dar a los jugadores una lista de Acciones de Ciudad comunes. Por lo general, elaborará esta lista *combinando* la **lista estándar de acciones** (que tienes más abajo) con una **lista propia de acciones basada en los distritos** de la Ciudad, que se descubren con las reglas del apéndice D: Creación de la Ciudad, en la página 296.
+El DJ debería dar a los jugadores una lista de Acciones de Ciudad comunes. Por lo general, elaborará esta lista *combinando* la **lista estándar de acciones** (que tienes más abajo) con una **lista propia de acciones basada en los distritos** de la Ciudad, que se descubren con las reglas del apéndice D: Creación de la Ciudad, en la [página 296](../14a-city-creation/#p-296).
 
 Sería imposible que la lista de Acciones de Ciudad fuera exhaustiva. La Ciudad es la mayor metrópolis del Ancho Mundo y, como tal, en ella cabe casi cualquier cosa. Jugadores: si se os ocurre una idea rara, preguntadle a vuestro DJ si es posible. DJ: tirad de sentido común y de esta lista para crear acciones nuevas para vuestros jugadores.
 

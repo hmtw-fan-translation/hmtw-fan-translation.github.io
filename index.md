@@ -35,6 +35,7 @@ render_with_liquid: false
 - [Bestiario](13b-dungeon-denizens/) (borrador)
 - [Diablillo](13c-dungeon-denizens/) (borrador)
 - [Esqueleto](13d-dungeon-denizens/) (borrador)
+- [Apéndice D: Creación de la Ciudad](14a-city-creation/) (borrador)
 
 ---
 
