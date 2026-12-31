@@ -200,7 +200,7 @@ El Rey de Amarillo tiene los siguientes poderes mientras lleva la corona.
 
 **Fatalidades mayores**
 
-- **Día de Lágrimas y Duelo.** Mientras lleva la corona, el Rey de Amarillo puede lanzar cualquier **hechizo** del apéndice A sin componentes. Para lanzar un hechizo, juega una fatalidad menor como acción de Recitar Conjuro y descarta una carta de fatalidad mayor en lugar de gastar Determinación. Cada carta de fatalidad mayor adicional que descartes cuenta como +1 de Determinación adicional.
+- **Día de Lágrimas y Duelo.** Mientras lleva la corona, el Rey de Amarillo puede lanzar cualquier **hechizo** del apéndice A sin componentes. Para lanzar un hechizo, juega una carta de fatalidad menor como acción de Recitar Conjuro y descarta una carta de fatalidad mayor en lugar de gastar Determinación. Cada carta de fatalidad mayor adicional que descartes cuenta como +1 de Determinación adicional.
 
 
 <div id="p-271"></div>

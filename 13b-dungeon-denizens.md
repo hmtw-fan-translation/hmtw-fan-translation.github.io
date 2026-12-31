@@ -213,7 +213,7 @@ Un huesos sangrientos no tiene fatalidades menores ni mayores específicas. Usa 
 **Fatalidades menores**
 
 - **Mordisco.** El diablo puede Forcejear para intentar **morder** a un enemigo. Mientras está mordido, un aventurero queda **Inmovilizado,** pero se mueve con el diablo. El diablo puede morder hasta a cuatro aventureros a la vez.
-  - Mientras está mordido, un enemigo puede ser engullido (consulta más abajo).
+  - Mientras está mordido, un enemigo puede ser engullido (ver más abajo).
   - Mientras haya un enemigo mordido, cualquier Ataque que falle contra el diablo le da *automáticamente* a un enemigo mordido en su lugar.
 
 **Fatalidades mayores**

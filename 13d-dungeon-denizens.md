@@ -54,7 +54,7 @@ Borrador
 
 **Fatalidades mayores**
 
-- **Absorber Huesos.** Si hay una fuente de huesos a mano en la zona del esqueleto (p. ej., un esqueleto derrotado), juega una fatalidad mayor para que se apodere de ellos. Esto **Cura** al esqueleto.
+- **Absorber Huesos.** Si hay una fuente de huesos a mano en la zona del esqueleto (p. ej., un esqueleto derrotado), juega una carta de fatalidad mayor para que se apodere de ellos. Esto **Cura** al esqueleto.
 
 
 <div id="p-278"></div>
@@ -151,7 +151,7 @@ Si las Piernas del Coloso de Esporas son derrotadas, este se desploma de rodilla
 
 **Fatalidades mayores**
 
-- **Arrasar.** El Coloso de Esporas puede jugar una fatalidad mayor como Iniciativa.
+- **Arrasar.** El Coloso de Esporas puede jugar una carta de fatalidad mayor como Iniciativa.
 
 #### Brazo Izquierdo / Brazo Derecho
 
@@ -166,7 +166,7 @@ Si las Piernas del Coloso de Esporas son derrotadas, este se desploma de rodilla
 
 **Fatalidades mayores**
 
-- **Aplastar.** El Coloso de Esporas puede jugar una fatalidad mayor como acción de Ataque.
+- **Aplastar.** El Coloso de Esporas puede jugar una carta de fatalidad mayor como acción de Ataque.
 - **Estrujar.** Juega una carta de fatalidad mayor para **estrujar** a todos los aventureros agarrados e infligirles automáticamente una Herida.
 
 #### Torso
@@ -389,7 +389,7 @@ El Coloso de Esporas no morirá hasta que la sección del Torso sea derrotada.
 
 **Fatalidades mayores**
 
-- **Último Zarpazo.** Cuando el zombi vaya a sufrir una Herida, descarta una fatalidad mayor en su lugar. El zombi no sufre ninguna Herida, pero se le cercena un miembro. El miembro sigue atacando por su cuenta. Esto añade un enemigo nuevo al combate. Esta acción no cuenta para el límite de una carta por turno.
+- **Último Zarpazo.** Cuando el zombi vaya a sufrir una Herida, descarta una carta de fatalidad mayor en su lugar. El zombi no sufre ninguna Herida, pero se le cercena un miembro. El miembro sigue atacando por su cuenta. Esto añade un enemigo nuevo al combate. Esta acción no cuenta para el límite de una carta por turno.
   - El miembro cercenado tiene la misma Iniciativa que el zombi. El miembro cercenado puede sufrir 1 Herida antes de dejar de moverse. El miembro cercenado no puede usar la acción Último Zarpazo.
 
 

@@ -152,7 +152,7 @@ Cuando los aventureros vayan a compartir una comida (paso 2), puedes ofrecer alg
 
 Cada vez que las jugadoras improvisan a partir de estas preguntas, te están regalando ideas. Toma notas de lo que cuentan en el campamento. ¡Úsalas para sembrar el contenido de la Fase de Ciudad!
 
-- ¿Una jugadora ha improvisado una historia sobre su amor de la infancia? Crea un Evento de Ciudad especial en el que reciba una invitación a la boda de esa persona. ¿Aceptará?
+- ¿Una jugadora ha improvisado una historia sobre su amor de la infancia? Crea un evento de Ciudad especial en el que reciba una invitación a la boda de esa persona. ¿Aceptará?
 - ¿Una jugadora ha mencionado la famosa tarta de limón de su madre? Cuando vuelva a la Ciudad, resulta que su madre le ha enviado una por correo: ¡una ración gratis para la próxima exploración!
 - ¿Una jugadora ha mencionado a un viejo enemigo? Pon a ese enemigo en la Ciudad. La próxima vez que ella salga a la superficie, él la aborda en la calle y le propone enterrar el hacha de guerra. ¿Cómo reaccionará?
 

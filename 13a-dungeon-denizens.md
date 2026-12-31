@@ -146,7 +146,7 @@ Aquí tienes como muestra el bloque de estadísticas del esqueleto de la [págin
 
 **7** **Fatalidades mayores**
 
-- **Absorber Huesos.** Si hay una fuente de huesos a mano en la zona del esqueleto (p. ej., un esqueleto derrotado), juega una fatalidad mayor para que se apodere de ellos. Esto **Cura** al esqueleto.
+- **Absorber Huesos.** Si hay una fuente de huesos a mano en la zona del esqueleto (p. ej., un esqueleto derrotado), juega una carta de fatalidad mayor para que se apodere de ellos. Esto **Cura** al esqueleto.
 
 
 <div id="p-245"></div>
@@ -420,7 +420,7 @@ Los estrategas son débiles físicamente, pero tremendamente astutos. Llévalos 
 
 - **Tácticas.** Descarta una carta de fatalidad mayor para convertir una Acción de Desafío estándar en una **interrupción** ([pág. 114](../07a-the-challenge-phase/#p-114)). Esta acción no cuenta para el límite de una carta por turno.
 - **Retirada Cautelosa.** Descarta una carta de fatalidad mayor para que el estratega pueda **destrabarse** automáticamente de un solo aventurero ([pág. 109](../07a-the-challenge-phase/#p-109)). Esta acción no cuenta para el límite de una carta por turno.
-- **Hechicería.** El estratega puede lanzar hechizos con las reglas del apéndice A. Tiene unos cuantos componentes a su disposición. Para lanzar un hechizo, juega una fatalidad menor como acción de Recitar Conjuro y descarta una carta de fatalidad mayor en lugar de gastar Determinación. Cada carta de fatalidad mayor adicional que descartes cuenta como +1 de Determinación adicional.
+- **Hechicería.** El estratega puede lanzar hechizos con las reglas del apéndice A. Tiene unos cuantos componentes a su disposición. Para lanzar un hechizo, juega una carta de fatalidad menor como acción de Recitar Conjuro y descarta una carta de fatalidad mayor en lugar de gastar Determinación. Cada carta de fatalidad mayor adicional que descartes cuenta como +1 de Determinación adicional.
 
 
 <div id="p-251"></div>
@@ -482,7 +482,7 @@ Por ejemplo, el Rey de Amarillo solo será derrotado si destruyes su filacteria,
 
 (Elige 1 atributo y auméntalo a 6)
 
-**SD**: Especial (consulta más arriba)
+**SD**: Especial (ver más arriba)
 
 Los señores de la mazmorra no tienen ninguna fatalidad mayor por defecto. En este capítulo se incluyen dos señores de la mazmorra de ejemplo para que te hagas una idea de cómo sus poderes pueden cambiar el paradigma del combate: el Titán Coloso de Esporas y el Rey de Amarillo.
 
