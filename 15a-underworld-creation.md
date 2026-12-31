@@ -208,7 +208,7 @@ Cada sala de cada nivel de la mazmorra debería tener *al menos una* de las sigu
 - Una razón para sorprenderse
 - Una razón para volver
 
-Usa estos elementos como lista de comprobación cuando escribas tus propias descripciones de las salas. A partir de la página 365 tienes ejemplos de **elementos de la mazmorra** y **trampas** que puedes usar.
+Usa estos elementos como lista de comprobación cuando escribas tus propias descripciones de las salas. A partir de la [página 365](../15c-underworld-creation/#p-365) tienes ejemplos de **elementos de la mazmorra** y **trampas** que puedes usar.
 
 > **Crear notas útiles**
 >
@@ -393,7 +393,7 @@ Los eventos de viaje (XI-XV) representan el lento y monótono desgaste de los re
 
 - Los recursos de un aventurero al azar se resienten: se pierden raciones, la armadura queda con Muescas, una caída rompe frascos herméticos, etc.
 - El gremio debe tomar una decisión difícil para avanzar: ir por X y sufrir Y, o ir por A y sufrir B… o dar media vuelta.
-- Uno o más aventureros deben idear una solución o hacer una prueba del destino para evitar algún peligro traicionero. El ejemplo clásico es una trampa. En la página 370 tienes un tratado sobre el uso de trampas en tus partidas.
+- Uno o más aventureros deben idear una solución o hacer una prueba del destino para evitar algún peligro traicionero. El ejemplo clásico es una trampa. En la [página 370](../15c-underworld-creation/#p-370) tienes un tratado sobre el uso de trampas en tus partidas.
 
 #### Encuentro aleatorio
 
