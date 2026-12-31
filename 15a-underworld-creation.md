@@ -70,7 +70,7 @@ Crea una Trituradora ([pág. 91](../06a-the-crawl-phase/#p-91)) para cada nivel 
 
 Los pasos 1 y 2 se hacen una sola vez para todo el Inframundo. Los pasos 3-5 se repiten para cada nivel de la mazmorra. Empieza a pequeña escala y repite, una y otra vez, hasta que tu Inframundo sea verdaderamente mítico.
 
-Además, te ofrecemos **semillas de mazmorra** que sirven de inspiración para los distintos niveles de tu Inframundo: consulta la página 343. Puedes usar estas semillas de mazmorra para poner en marcha la imaginación o crear un Inframundo que sea por completo de tu propia cosecha.
+Además, te ofrecemos **semillas de mazmorra** que sirven de inspiración para los distintos niveles de tu Inframundo: consulta la [página 343](../15b-underworld-creation/#p-343). Puedes usar estas semillas de mazmorra para poner en marcha la imaginación o crear un Inframundo que sea por completo de tu propia cosecha.
 
 
 <div id="p-331"></div>
@@ -106,7 +106,7 @@ Al final, puede que las jugadoras pasen de todo esto y lo vean como un simple to
 
 ### 2. Generar la Distribución del Inframundo
 
-Para generar al azar la distribución de tu Inframundo, coge el mazo de Arcanos Mayores y saca unas cuantas cartas. Los valores de las cartas pueden corresponder a las semillas de mazmorra de la página 343. Este procedimiento te da a la vez una instantánea y un corte transversal de tu Inframundo:
+Para generar al azar la distribución de tu Inframundo, coge el mazo de Arcanos Mayores y saca unas cuantas cartas. Los valores de las cartas pueden corresponder a las semillas de mazmorra de la [página 343](../15b-underworld-creation/#p-343). Este procedimiento te da a la vez una instantánea y un corte transversal de tu Inframundo:
 
 1. **Saca** tantas **cartas de Arcanos Mayores** como mazmorras quieras que tenga tu Inframundo.
    - Deberías tener al menos **tres mazmorras**, pero el límite máximo solo lo marca tu ambición. **Cinco** es un número bueno y asequible.

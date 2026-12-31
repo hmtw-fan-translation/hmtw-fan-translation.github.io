@@ -40,6 +40,7 @@ render_with_liquid: false
 - [Copas](14c-city-creation/) (borrador)
 - [Bastos](14d-city-creation/) (borrador)
 - [Apéndice E: Creación del Inframundo](15a-underworld-creation/) (borrador)
+- [Semillas de Mazmorra](15b-underworld-creation/) (borrador)
 
 ---
 
