@@ -42,6 +42,7 @@ render_with_liquid: false
 - [Apéndice E: Creación del Inframundo](15a-underworld-creation/) (borrador)
 - [Semillas de Mazmorra](15b-underworld-creation/) (borrador)
 - [Crear salas interesantes](15c-underworld-creation/) (borrador)
+- [Crear la mazmorra tutorial](15d-underworld-creation/) (borrador)
 
 ---
 
