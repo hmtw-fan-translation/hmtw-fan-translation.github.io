@@ -209,7 +209,7 @@ Cada **compañero animal** debe consumir también **1 pienso.** Los compañeros 
 
 En esencia, las raciones son el combustible de toda la Fase de Campamento y, por tanto, lo que hace posible curarse y recuperarse. Por eso es crucial gestionar bien el inventario y encontrar el equilibrio entre un número adecuado de raciones y el resto del equipo de aventuras.
 
-La DJ puede aprovechar este paso para introducir una propuesta de interpretación; consulta la página 188.
+La DJ puede aprovechar este paso para introducir una propuesta de interpretación; consulta la [página 188](../10b-gamemastering/#p-188).
 
 ### 3. No hay descanso para los malvados
 

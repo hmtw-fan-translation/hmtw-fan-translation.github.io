@@ -42,7 +42,7 @@ Como la piel, está hecha de capas plegadas unas sobre otras. Cada era de la Ciu
 
 ## El desarrollo de la Fase de Ciudad
 
-Cuando el gremio regresa a la civilización, cargado de tesoros y escaso de provisiones, empieza la Fase de Ciudad. La Fase de Ciudad es la ocasión de perseguir objetivos a largo plazo, investigar los siguientes pasos de la misión y reponer provisiones antes de volver a las profundidades estigias. Este capítulo detalla lo que los jugadores necesitan saber sobre la Fase de Ciudad. Los consejos para que el DJ dirija la Fase de Ciudad están en la página 190. Los procedimientos para que el DJ dé cuerpo a una Ciudad están en el apéndice D: Creación de la Ciudad.
+Cuando el gremio regresa a la civilización, cargado de tesoros y escaso de provisiones, empieza la Fase de Ciudad. La Fase de Ciudad es la ocasión de perseguir objetivos a largo plazo, investigar los siguientes pasos de la misión y reponer provisiones antes de volver a las profundidades estigias. Este capítulo detalla lo que los jugadores necesitan saber sobre la Fase de Ciudad. Los consejos para que el DJ dirija la Fase de Ciudad están en la [página 190](../10b-gamemastering/#p-190). Los procedimientos para que el DJ dé cuerpo a una Ciudad están en el apéndice D: Creación de la Ciudad.
 
 Este es el resumen de la Fase de Ciudad:
 
